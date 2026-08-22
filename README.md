@@ -52,6 +52,24 @@ Rscript FIG6.R
 Rscript SFIG13.R
 ```
 
+For an interactive, troubleshooting-oriented Supplementary Figure 13 run,
+source the script and call its renderer with debug mode enabled:
+
+```r
+source("SFIG13.R")
+render_SFIG13(debug = TRUE)
+```
+
+Debug mode reports the title of each page before drawing it. If an error occurs,
+the PDF graphics device is deliberately left open so that the current device and
+partially rendered figure can be inspected; close it manually with `dev.off()`
+after troubleshooting. A command-line debug run is also available as
+`Rscript SFIG13.R --debug`, although an Rscript process exits after an error and
+therefore cannot preserve an interactive graphics device.
+
+The ordinary `Rscript SFIG13.R` batch run uses guarded cleanup for its own PDF
+device if rendering fails. It does not close unrelated graphics devices.
+
 The RNA-seq scripts write:
 
 ```text
@@ -65,6 +83,12 @@ The existing Figure 1–5 and Supplementary Figure S1–S12 scripts are run in t
 Rscript FIG1.R
 Rscript SFIG1.R
 ```
+
+Thermotolerance point jitter is deterministic by default. Within each heat-shock
+duration and plotted group, points are spaced evenly and ordered by assay `date`.
+This encodes date order, but not the elapsed distance between dates. Pass
+`jitter_by = "random"` to `plot_thermo()` only when conventional random jitter is
+specifically desired.
 
 ## Software requirements
 

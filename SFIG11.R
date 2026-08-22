@@ -157,6 +157,7 @@ colnames(data)[5:6] <- c("alive", "dead")
 strains <- c("N2", "DHL107")
 temp <- plot_thermo(dt = data, control = "strain", orderlabel = strains, trim = TRUE, hours = c(2, 2.5, 3, 3.5), 
                     colorset = c("gray50", "firebrick2"), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
+                    jitter_by = "date_timelapse",
                     show_legend = TRUE, legendlabel = c("WT", expression("sma-9")), inset = c(0, 0.03))
 mtext(expression('Image-based scoring'), line = 0.7, side = 3, cex = cex.text) #, col = "green4")
 mtext(expression("(NGM thin lawn — Sync L1)"), line = 0, side = 3, cex = cex.text) #, col = "green4")
@@ -181,6 +182,7 @@ colnames(data)[5:6] <- c("alive", "dead")
 strains <- c("N2", "DHL107")
 temp <- plot_thermo(dt = data, control = "strain", orderlabel = strains, trim = TRUE, show_legend = TRUE, 
                     hours = 3, jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
+                    jitter_by = "date_timelapse",
                     colorset = c("gray50", "firebrick2"), legend_pos = "topleft", 
                     offset_range = 0.1, jitter_factor = 1, xlab = FALSE, legendlabel = c("WT", expression("sma-9")))
 
@@ -338,6 +340,7 @@ colnames(data)[5:6] <- c("alive", "dead")
 strains <- c("N2", "DHL107")
 temp <- plot_thermo(dt = data, control = "strain", orderlabel = strains, trim = TRUE, colorset = c("gray50", "firebrick2"), 
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
+                    jitter_by = "date_timelapse",
                     show_legend = TRUE, legendlabel = c("WT", expression("sma-9")), inset = c(0, -0.04))
 
 ####

@@ -173,6 +173,25 @@
   out
 }
 
+# Deterministic alternative to base::jitter(). Within each x position, spread
+# points evenly across the requested width and order them by an experimental
+# key (normally assay date). Equal keys retain their original row order.
+.ordered_jitter <- function(x, key, factor = 0.8) {
+  stopifnot(length(x) == length(key), length(factor) == 1L,
+            is.finite(factor), factor >= 0)
+  half <- factor / 20
+  out <- x
+  for (v in unique(x)) {
+    idx <- which(x == v)
+    n <- length(idx)
+    if (n > 1L) {
+      ord <- order(key[idx], idx, na.last = TRUE)
+      out[idx[ord]] <- v + seq(-half, half, length.out = n)
+    }
+  }
+  out
+}
+
 # build_ital_label ----
 build_ital_label <- function(txt,
                              italicize   = "all",
@@ -654,6 +673,7 @@ plot_thermo <- function(
     offset_means = FALSE,
     offset_range = 0.15,   # half-width for group offsets
     jitter_factor = 0.8,   # passed to jitter(); ~spread in user units
+    jitter_by = "date",    # column used for deterministic spread; use "random" for base::jitter()
     xpad = NULL,           # NULL = auto from offsets & jitter
     ypad = 6,              # extra headroom for p-value stars
     #cex = 1,               # used to shrink legend labels if necessary
@@ -869,7 +889,20 @@ plot_thermo <- function(
         if (isTRUE(jitter)) {
           subset_raw <- dt[dt$orderlabel == lab, , drop = FALSE]
           x_ <- subset_raw$hours + offsets[i]
-          points(jitter(x_, factor = jitter_factor),
+          if (identical(jitter_by, "random")) {
+            x_plot <- jitter(x_, factor = jitter_factor)
+          } else if (is.character(jitter_by) && length(jitter_by) == 1L &&
+                     jitter_by %in% names(subset_raw)) {
+            x_plot <- .ordered_jitter(
+              x_, subset_raw[[jitter_by]], factor = jitter_factor
+            )
+          } else {
+            stop(
+              "jitter_by must be 'random' or the name of a column in dt; got: ",
+              paste(jitter_by, collapse = ", ")
+            )
+          }
+          points(x_plot,
                  subset_raw$survival * 100,
                  xaxt = "n", yaxt = "n", xlab = "", ylab = "", bty = "n",
                  col = colorset[i], pch = jitterset[i], cex = 0.2)

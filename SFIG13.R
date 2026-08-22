@@ -1,7 +1,34 @@
-source("prep_rnaseq_2026Aug22_zeroFDR.R")
-source("plot_functions_2026Jul15.R")
-source("build_page_matrices_modular.R")
-source("base_heatmap_NES_trimmed2.R")
+render_SFIG13 <- function(
+  debug = interactive(),
+  output_file = file.path("figure_outputs", "SFIG13.pdf")
+) {
+  stopifnot(length(debug) == 1L, !is.na(debug))
+  debug <- isTRUE(debug)
+  stopifnot(is.character(output_file), length(output_file) == 1L,
+            !is.na(output_file), nzchar(output_file))
+
+  render_env <- environment()
+  for (helper_script in c(
+    "prep_rnaseq_2026Aug22_zeroFDR.R",
+    "plot_functions_2026Jul15.R",
+    "build_page_matrices_modular.R",
+    "base_heatmap_NES_trimmed2.R"
+  )) {
+    sys.source(helper_script, envir = render_env)
+  }
+
+  dir.create(dirname(output_file), recursive = TRUE, showWarnings = FALSE)
+  out_dir <- file.path(dirname(output_file), "rnaseq_intermediate")
+  dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
+
+  announce_page <- function(page) {
+    if (debug) {
+      message(sprintf(
+        "Rendering SFIG13 page %d of %d: %s",
+        page, length(pagetitles), paste(deparse(pagetitles[[page]]), collapse = "")
+      ))
+    }
+  }
 
 base_par <- function() {
   par(las = 1, font = 1, cex = 1,
@@ -14,7 +41,16 @@ cex.label.small <- 0.65
 mgp.x <- c(3, 0.1, 0)
 mgp.y <- c(3, 0.3, 0)
 
-  cairo_pdf(file.path("figure_outputs", "SFIG13.pdf"), width = 7.2, height = 8.4, onefile = TRUE)
+  cairo_pdf(output_file, width = 7.2, height = 8.4, onefile = TRUE)
+  pdf_device <- dev.cur()
+  if (!debug) {
+    on.exit({
+      open_devices <- dev.list()
+      if (!is.null(open_devices) && pdf_device %in% open_devices) {
+        dev.off(pdf_device)
+      }
+    }, add = TRUE)
+  }
   
   maintitle <- expression(bold("Supplementary Figure 13. RNA-seq expression, GO/WormCat enrichment, and GO annotation bias"))
   pagetitles <- c(expression(bold("(Page 1) Design and principal component analysis")),
@@ -31,6 +67,7 @@ mgp.y <- c(3, 0.3, 0)
   page_number <- 1
   
   # page 1 ---- 
+  announce_page(1)
   layout(matrix(c(1,1, 2,2, 3,4), ncol = 2, byrow = TRUE), heights = c(0.4, 4, 4))
   base_par()
   
@@ -223,6 +260,7 @@ mgp.y <- c(3, 0.3, 0)
   )
   
   # page 2 ---- 
+  announce_page(2)
   
   layout(matrix(c(1,2,3), ncol = 1, byrow = TRUE), heights = c(0.4, 4, 4))
   base_par()
@@ -273,6 +311,7 @@ mgp.y <- c(3, 0.3, 0)
   title(main = expression(italic("sma-9")~"vs N2 (heat)"), line = 0.3)
   
   # page 3 ---- 
+  announce_page(3)
   
   par(mar = c(0,0,0,0)) #  c(bottom,left,top,right)
   plot.new()
@@ -530,6 +569,7 @@ mgp.y <- c(3, 0.3, 0)
   page_number <- 4
   
   for (pg in seq_along(page_defs)) {
+    announce_page(page_number)
     
     pd <- page_defs[[pg]]
     
@@ -910,6 +950,7 @@ mgp.y <- c(3, 0.3, 0)
   
   
   # page 7 ----
+  announce_page(7)
   
   layout(matrix(c(1, 2, 3), ncol = 1), heights = c(0.4, 6.5, 1.5))
   base_par()
@@ -1136,6 +1177,7 @@ mgp.y <- c(3, 0.3, 0)
     ifelse(fdr < 0.001, "***", ifelse(fdr < 0.01, "**", ifelse(fdr < 0.05, "*", "")))
   }
   
+  announce_page(8)
   layout(matrix(1:4, nrow = 4), heights = c(0.4, 2.7, 2.8, 2.5))
   base_par()
   
@@ -1165,7 +1207,8 @@ mgp.y <- c(3, 0.3, 0)
   mtext("Annotation depth bias: GO:BP terms among annotated genes", side = 3, font = 2, cex = cex.text)
   fig_label("C", cex = 1.5, font = 2)
   
-  # --- Page 2: sma9 contrasts ---
+  # --- Page 9: strong-DE annotation asymmetry ---
+  announce_page(9)
   layout(matrix(c(1:3), nrow = 3), heights = c(0.4, 4, 4))
   base_par()
   
@@ -1186,4 +1229,13 @@ mgp.y <- c(3, 0.3, 0)
   mtext("Interaction contrast omitted (24 negative- and 6 positive-interaction genes met the |LFC| ≥ 0.5 threshold)", 
         side = 1, line = 2.9, cex = cex.legend, font = 2, xpd = NA, adj = 0.5)
   
-dev.off()
+  dev.off(pdf_device)
+  if (!debug) on.exit(NULL, add = FALSE)
+  message("Finished SFIG13: ", output_file)
+  invisible(output_file)
+}
+
+if (sys.nframe() == 0L) {
+  debug_arg <- "--debug" %in% commandArgs(trailingOnly = TRUE)
+  render_SFIG13(debug = debug_arg)
+}
