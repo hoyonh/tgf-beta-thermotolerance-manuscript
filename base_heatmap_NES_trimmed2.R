@@ -83,7 +83,7 @@ base_heatmap_NES <- function(
     gap_line_lwd = 1,
     
     # padj dot tiers
-    padj_tiers = c(0.05, 1e-10, 1e-30),
+    padj_tiers = c(rnaseq_sig$fdr, 1e-10, 1e-30),
     tier_pch = c(1, 16, 16),
     tier_cex = c(0.5, 0.5, 1.0),
     tier_col = c("black", "black", "black"),
@@ -365,9 +365,9 @@ base_heatmap_NES <- function(
   
   if (!is.null(P)) {
     t1 <- padj_tiers[1]; t2 <- padj_tiers[2]; t3 <- padj_tiers[3]
-    m1 <- (P < t1) & !is.na(P)
-    m2 <- (P < t2) & !is.na(P)
-    m3 <- (P < t3) & !is.na(P)
+    m1 <- (P <= t1) & !is.na(P)
+    m2 <- (P <= t2) & !is.na(P)
+    m3 <- (P <= t3) & !is.na(P)
     
     plot_mask <- function(mask, pch, cex, col) {
       idx <- which(mask, arr.ind = TRUE)
@@ -384,9 +384,9 @@ base_heatmap_NES <- function(
     
     if (isTRUE(show_padj_legend)) {
       legend(padj_legend_pos, inset = padj_legend_inset,
-             legend = c(sprintf("FDR < %g", t1),
-                        sprintf("FDR < %g", t2),
-                        sprintf("FDR < %g", t3)),
+             legend = c(sprintf("FDR <= %g", t1),
+                        sprintf("FDR <= %g", t2),
+                        sprintf("FDR <= %g", t3)),
              pch = tier_pch, pt.cex = tier_cex, col = tier_col,
              bty = "n", cex = cex.text, xpd = NA)
     }

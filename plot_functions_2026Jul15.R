@@ -2162,7 +2162,7 @@ plot_go_breadth <- function(
   for (i in seq_len(nb)) {
     df  <- full_tbls[[ contrast_names[i] ]]
     ok  <- is.finite(df$NES) & is.finite(df$padj)
-    sig <- ok & df$padj < fdr_cut
+    sig <- ok & df$padj <= fdr_cut
     n_total[i] <- sum(ok)
     n_up[i]    <- sum(sig & df$NES > 0)
     n_dn[i]    <- sum(sig & df$NES < 0)
@@ -2299,8 +2299,8 @@ plot_go_breadth <- function(
   ## ---- 12. Legend ----------------------------------------------------
   legend(legend_position,
          legend = c(
-           paste0("positive NES (FDR < ", fdr_cut, ")"),
-           paste0("negative NES (FDR < ", fdr_cut, ")")
+           paste0("positive NES (FDR <= ", fdr_cut, ")"),
+           paste0("negative NES (FDR <= ", fdr_cut, ")")
          ),
          fill   = c(fill_up, fill_dn),
          border = c(col_up,  col_dn),

@@ -1,3 +1,9 @@
+# Shared RNA-seq significance thresholds and predicates. Load them into the
+# current evaluation environment when this preparation file is used alone.
+if (!exists("rnaseq_sig", inherits = TRUE)) {
+  sys.source("rnaseq_figure_config.R", envir = environment())
+}
+
 # staggered_axis ----
 staggered_axis <- function(side, at, labels = format(at),
                            line_offset = 0.8, ...) {
@@ -221,8 +227,6 @@ plot_pca_panel_from_csv <- function(pca_obj, meta, main, labels_df = NULL, panel
 # load more files ----
 cache_dir <- file.path(rna_data_dir, "pca")
 work_dir  <- file.path(rna_data_dir, "pca")
-out_dir <- file.path("figure_outputs", "rnaseq_intermediate")
-dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 
 p_raw <- read.csv(file.path(work_dir, "PCA_scores_raw.csv"))
 p_bc <- read.csv(file.path(work_dir, "PCA_scores_batchAdjusted.csv"))
@@ -248,8 +252,8 @@ neglog10_finite <- function(p) {
 # write_volcano_points_png ----
 write_volcano_points_png <- function(res, pngfile,
                                      xlim, ylim,
-                                     lfc_thr = 0.5,
-                                     fdr = 0.05,
+                                     lfc_thr = rnaseq_sig$abs_lfc,
+                                     fdr = rnaseq_sig$fdr,
                                      width_in, height_in,
                                      res_dpi = 300,
                                      col_ns = "gray70",
@@ -306,8 +310,8 @@ write_volcano_points_png <- function(res, pngfile,
 # select_volcano_labels ----
 select_volcano_labels <- function(res,
                                   lfc_col, padj_col, gene_col,
-                                  lfc_thr  = 0.5,
-                                  fdr      = 0.05,
+                                  lfc_thr  = rnaseq_sig$abs_lfc,
+                                  fdr      = rnaseq_sig$fdr,
                                   top_n_lfc = 10,
                                   top_n_fdr =  5,
                                   col_up = "#d73027",
@@ -457,8 +461,8 @@ add_volcano_labels <- function(label_df,
 draw_volcano_panel_points_png <- function(res, pngfile,
                                           title = "",
                                           xlim = NULL, ylim = NULL,
-                                          lfc_thr = 0.5,
-                                          fdr = 0.05,
+                                          lfc_thr = rnaseq_sig$abs_lfc,
+                                          fdr = rnaseq_sig$fdr,
                                           xticks = NULL, yticks = NULL,
                                           show_xlab = FALSE, show_ylab = FALSE,
                                           xlab = "", ylab = "",
@@ -590,7 +594,7 @@ gse_full_files <- c(
 
 # Plot controls
 wrap_width <- 55
-padj_tiers <- c(0.05, 1e-10, 1e-30)
+padj_tiers <- c(rnaseq_sig$fdr, 1e-10, 1e-30)
 
 # ----------------------------
 # Helpers
@@ -732,7 +736,7 @@ contrast_files <- c(
   interaction = file.path(de_dir, "DE_interaction_(107-N2)_diff_in_heat_effect_apeglm.csv")
 )
 
-padj_cutoff  <- 0.05
+padj_cutoff  <- rnaseq_sig$fdr
 baseMean_min <- NULL  # e.g. 5 or 10; set NULL to disable
 
 # ----------------------------
@@ -816,9 +820,11 @@ summarize_one_contrast <- function(label, path, padj_cutoff, baseMean_min,
   }
   
   universe <- df$gene[!is.na(df$pvalue)]
-  de_all   <- df$gene[!is.na(df$padj) & df$padj < padj_cutoff & abs(df$log2FoldChange) >= 0.5]
-  de_up    <- df$gene[!is.na(df$padj) & df$padj < padj_cutoff & df$log2FoldChange >= 0.5]
-  de_down  <- df$gene[!is.na(df$padj) & df$padj < padj_cutoff & df$log2FoldChange <= -0.5]
+  sig <- is_de_significant(df$padj, df$log2FoldChange,
+                           fdr = padj_cutoff, abs_lfc = rnaseq_sig$abs_lfc)
+  de_all   <- df$gene[sig]
+  de_up    <- df$gene[sig & df$log2FoldChange > 0]
+  de_down  <- df$gene[sig & df$log2FoldChange < 0]
   
   gene_lists <- list(Universe = universe, DE_all = de_all, DE_up = de_up, DE_down = de_down)
   

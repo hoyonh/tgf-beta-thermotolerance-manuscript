@@ -1,8 +1,23 @@
-source("plot_functions_2026Jul15.R")
-source("base_heatmap_NES_trimmed2.R")
+render_FIG6 <- function(
+  output_file = file.path("figure_outputs", "FIG6.pdf"),
+  de_directory = file.path("RNAseq_data", "results_de_shrunk_apeglm_ann")
+) {
+  stopifnot(is.character(output_file), length(output_file) == 1L,
+            !is.na(output_file), nzchar(output_file))
+  stopifnot(is.character(de_directory), length(de_directory) == 1L,
+            !is.na(de_directory), nzchar(de_directory))
 
-out_dir <- normalizePath("figure_outputs", mustWork = FALSE)
-dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
+  render_env <- environment()
+  for (helper_script in c(
+    "rnaseq_figure_config.R",
+    "plot_functions_2026Jul15.R",
+    "base_heatmap_NES_trimmed2.R"
+  )) {
+    sys.source(helper_script, envir = render_env)
+  }
+
+  out_dir <- dirname(output_file)
+  dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 
 base_par <- function() {
   par(las = 1, font = 1, cex = 1,
@@ -19,15 +34,20 @@ mgp.y <- c(3, 0.3, 0)
 col_pos <- "#993C1D"
 col_neg <- "#0C447C"
 
-cairo_pdf(file.path(out_dir, "FIG6.pdf"), width = 7.3, height = 8.2) 
+cairo_pdf(output_file, width = 7.3, height = 8.2)
+pdf_device <- dev.cur()
+on.exit({
+  open_devices <- dev.list()
+  if (!is.null(open_devices) && pdf_device %in% open_devices) {
+    dev.off(pdf_device)
+  }
+}, add = TRUE)
 
-layout(matrix(c(1,1,2,2, 3,3,5,6, 4,4,5,6, 7,8,8,8), ncol = 4, byrow = TRUE), 
-       widths = c(0.8, 0.2, 0.9, 0.1), heights = c(1.7, 3.7, 0.7, 2.4))
 layout(matrix(c(1,2,2, 7,7,7, 3,5,6, 4,5,6), ncol = 3, byrow = TRUE),
        widths = c(1, 0.9, 0.1), heights = c(1.7, 3.2, 3.7, 0.7))
 base_par()
 
-draw_fig5_panelA_design <- function(cex_panel_label = 1.2) {
+draw_fig6_panelA_design <- function(cex_panel_label = 1.2) {
   par(mar = c(0,0,0,0))
   plot(NA, NA, xlim = c(0, 10), ylim = c(0, 10), axes = FALSE, xlab = "", ylab = "",
        xaxs = "i", yaxs = "i")
@@ -77,11 +97,52 @@ draw_fig5_panelA_design <- function(cex_panel_label = 1.2) {
   
 }
 
-draw_fig5_panelB_degcounts <- function(cex_panel_label = 1.2, sqrt_scale = FALSE) {
+de_files <- c(
+  baseline = "DE_baseline_107_vs_N2_control_apeglm.csv",
+  at_heat = "DE_107_vs_N2_at_heat_apeglm.csv",
+  heat_N2 = "DE_N2_heat_vs_control_apeglm.csv",
+  heat_107 = "DE_107_heat_vs_control_apeglm.csv",
+  interaction = "DE_interaction_(107-N2)_diff_in_heat_effect_apeglm.csv"
+)
+de_dir <- de_directory
+
+read_de_counts <- function(files, directory = de_dir) {
+  required <- c("WBGene", "log2FoldChange", "padj")
+  counts <- vapply(names(files), function(contrast) {
+    path <- file.path(directory, files[[contrast]])
+    if (!file.exists(path)) stop("Missing DE table: ", path)
+    d <- read.csv(path, stringsAsFactors = FALSE, check.names = FALSE)
+    missing <- setdiff(required, names(d))
+    if (length(missing)) {
+      stop("DE table missing required column(s) ", paste(missing, collapse = ", "),
+           ": ", path)
+    }
+    if (anyDuplicated(d$WBGene)) stop("Duplicate WBGene IDs in DE table: ", path)
+    if (!is.numeric(d$log2FoldChange) || !is.numeric(d$padj)) {
+      stop("DE table log2FoldChange and padj columns must be numeric: ", path)
+    }
+    sig <- is_de_significant(d$padj, d$log2FoldChange)
+    c(
+      down = sum(sig & d$log2FoldChange < 0),
+      up = sum(sig & d$log2FoldChange > 0)
+    )
+  }, numeric(2))
+  counts
+}
+
+deg_counts <- read_de_counts(de_files)
+
+draw_fig6_panelB_degcounts <- function(counts = deg_counts,
+                                       cex_panel_label = 1.2,
+                                       sqrt_scale = FALSE) {
   contrasts <- c("genotype\n(ctrl)", "genotype\n(heat)", "heat\n(N2)",
                  "heat\n(sma-9)", "interaction")
-  down <- c(1155, 1468, 3474, 3930, 24)
-  up   <- c(1699, 1722, 1927, 1949, 6)
+  if (!identical(colnames(counts), names(de_files)) ||
+      !identical(rownames(counts), c("down", "up"))) {
+    stop("Unexpected DEG count matrix structure.")
+  }
+  down <- unname(counts["down", ])
+  up   <- unname(counts["up", ])
   
   tform  <- if (sqrt_scale) sqrt else identity
   up_h   <- tform(up)
@@ -114,9 +175,9 @@ draw_fig5_panelB_degcounts <- function(cex_panel_label = 1.2, sqrt_scale = FALSE
   text(0.55, -ylim_max * 0.60, "down", cex = cex.legend, col = col_neg, font = 2, adj = c(0,0.5), xpd = NA)
 }
 
-draw_fig5_panelA_design()
+draw_fig6_panelA_design()
 fig_label("A", font = 2, cex = 1.5)
-draw_fig5_panelB_degcounts()
+draw_fig6_panelB_degcounts()
 fig_label("B", font = 2, cex = 1.5)
 
 # panel D ----
@@ -163,7 +224,8 @@ select_wormcat_rows <- function(wc_data, contrasts, top_n = 6,
   list(categories = categories, top_lists = top_lists)
 }
 
-order_wormcat_rows <- function(categories, wc_data, real_contrasts, fdr_cut = 0.05) {
+order_wormcat_rows <- function(categories, wc_data, real_contrasts,
+                               fdr_cut = rnaseq_sig$fdr) {
   breadth <- numeric(length(categories)); best <- numeric(length(categories))
   names(breadth) <- categories; names(best) <- categories
   for (cat in categories) {
@@ -171,13 +233,14 @@ order_wormcat_rows <- function(categories, wc_data, real_contrasts, fdr_cut = 0.
       bp <- best_stat_one_contrast(d$up, d$down, stat_col = "padj")
       if (cat %in% names(bp)) bp[[cat]] else NA_real_
     }, numeric(1))
-    breadth[cat] <- sum(ps < fdr_cut, na.rm = TRUE)
+    breadth[cat] <- sum(is_fdr_significant(ps, fdr_cut))
     best[cat]    <- suppressWarnings(min(ps, na.rm = TRUE))
   }
   categories[order(-breadth, best)]
 }
 
-build_wormcat_matrices <- function(categories, wc_data, contrasts, fdr_cut = 0.05) {
+build_wormcat_matrices <- function(categories, wc_data, contrasts,
+                                   fdr_cut = rnaseq_sig$fdr) {
   n_row <- length(categories); n_cp <- length(contrasts)
   score   <- matrix(NA_real_, n_row, n_cp, dimnames = list(categories, contrasts))
   sig     <- matrix(FALSE,    n_row, n_cp, dimnames = list(categories, contrasts))
@@ -191,7 +254,7 @@ build_wormcat_matrices <- function(categories, wc_data, contrasts, fdr_cut = 0.0
       if (is.na(ou)) ou <- 0; if (is.na(od)) od <- 0
       if (pu <= pd) { p <- pu; d <- 1; ov <- ou } else { p <- pd; d <- -1; ov <- od }
       score[cat, cn]   <- d * -log10(p)
-      sig[cat, cn]     <- p < fdr_cut
+      sig[cat, cn]     <- is_fdr_significant(p, fdr_cut)
       overlap[cat, cn] <- ov
     }
   }
@@ -279,7 +342,7 @@ wormcat_bubble_legend_panel <- function(scale) {
          bg = c(col_neg, col_pos, "white", NA), col = c("grey30", "grey30", "grey55", "grey70"),
          cex = c(1.4, 1.4, 1.4, 0.9), lwd = c(0.7, 0.7, 0.7, 0.9))
   text(c(12, 12, 12, 12), c(5.6, 3.1, 0.6, -1.9),
-       c("down, FDR < 0.05", "up, FDR < 0.05", "present, not significant",
+       c("down, FDR <= 0.05", "up, FDR <= 0.05", "present, not significant",
          "zero overlapping genes"),
        adj = c(0, 0.5), cex = cex.legend)
   
@@ -378,7 +441,8 @@ base_heatmap_NES_legend(scaleD, mar_legend = c(2.2, 0.4, 3.5, 0.7), axis_line = 
 # panel E ----
 
 plot_volcano_pos <- function(res, label_csv = NULL,
-                             lfc_cut = 1, padj_cut = 0.05,
+                             lfc_cut = rnaseq_sig$abs_lfc,
+                             padj_cut = rnaseq_sig$fdr,
                              symbol_col = "Symbol",
                              main = "Volcano",
                              ylabline = 1.5, mainline = 1.3,
@@ -408,7 +472,8 @@ plot_volcano_pos <- function(res, label_csv = NULL,
     xlim <- rng + c(-1, 1) * 0.04 * diff(rng)
   }
   
-  sig  <- df$padj <= padj_cut & abs(df$log2FoldChange) >= lfc_cut
+  sig  <- is_de_significant(df$padj, df$log2FoldChange,
+                            fdr = padj_cut, abs_lfc = lfc_cut)
   cols <- ifelse(sig & df$log2FoldChange >  0, adjustcolor(col_up,   alpha.f = alpha_pt),
                  ifelse(sig & df$log2FoldChange <  0, adjustcolor(col_down, alpha.f = alpha_pt),
                         adjustcolor(col_nsig, alpha.f = alpha_pt)))
@@ -429,8 +494,8 @@ plot_volcano_pos <- function(res, label_csv = NULL,
     abline(v = c(-lfc_cut, lfc_cut), lty = 3, lwd = 0.7, col = "gray55")
   
   if (isTRUE(show_counts)) {
-    n_up   <- sum(sig & df$log2FoldChange >  lfc_cut, na.rm = TRUE)
-    n_down <- sum(sig & df$log2FoldChange < -lfc_cut, na.rm = TRUE)
+    n_up   <- sum(sig & df$log2FoldChange > 0, na.rm = TRUE)
+    n_down <- sum(sig & df$log2FoldChange < 0, na.rm = TRUE)
     legend(counts_pos,
            legend = c(sprintf("positive interaction: %d",   n_up),
                       sprintf("negative interaction: %d", n_down)),
@@ -484,7 +549,7 @@ par(mar = c(1.9, 3, 1, 0.5))
 plot_volcano_pos(
   res_interaction,
   label_csv  = file.path("RNAseq_data", "labels_interaction_man_curated.csv"),
-  lfc_cut    = 0.5, padj_cut = 0.05, 
+  lfc_cut    = rnaseq_sig$abs_lfc, padj_cut = rnaseq_sig$fdr,
   main       = "", mainline = 0.2, ylabline = 1.0,
   symbol_col = "Symbol"
 )
@@ -492,4 +557,12 @@ mtext_ital("Differential heat responses in sma-9 and N2 (DHL107 vs N2 \u00d7 hea
            side = 3, font = 2, line = 0.3, cex = par("cex.main"))
 
 fig_label("C", font = 2, cex = 1.5)
-dev.off()
+dev.off(pdf_device)
+on.exit(NULL, add = FALSE)
+message("Finished FIG6: ", output_file)
+invisible(output_file)
+}
+
+if (sys.nframe() == 0L) {
+  render_FIG6()
+}

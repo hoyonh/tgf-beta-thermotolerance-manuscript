@@ -9,7 +9,7 @@
 ##     of v4_S12_GO.R is unchanged
 ##
 ## Algorithm (per focal contrast):
-##   1. Retain terms with padj < fdr_cut
+##   1. Retain terms with padj <= fdr_cut
 ##   2. Build leading-edge gene incidence matrix
 ##   3. Connect pairs with Jaccard >= jaccard_thr AND overlap >= min_overlap
 ##   4. Connected components = modules; founder = lowest padj in module
@@ -26,7 +26,7 @@
 ##                   (already in scope; used for all-5-contrast matrix fill)
 ## focal           : character vector of contrast names for this page
 ## top_n           : max founder terms to select per focal contrast
-## fdr_cut         : significance threshold (default 0.05)
+## fdr_cut         : inclusive significance threshold from rnaseq_sig
 ## jaccard_thr     : Jaccard similarity threshold for edge (default 0.3)
 ## min_overlap     : minimum shared leading-edge genes for edge (default 3)
 ## all_contrasts   : all 5 contrast names (for matrix column order)
@@ -156,7 +156,7 @@ build_page_matrices_modular <- function(
     full_tbls,
     focal,
     top_n        = 25,
-    fdr_cut      = 0.05,
+    fdr_cut      = rnaseq_sig$fdr,
     jaccard_thr  = 0.3,
     min_overlap  = 3,
     all_contrasts = names(full_tbls)
@@ -170,11 +170,11 @@ build_page_matrices_modular <- function(
     df_all <- .read_gse_with_le(path)
     
     ## Significant terms, sorted by padj for cluster ranking
-    df_sig <- df_all[is.finite(df_all$padj) & df_all$padj < fdr_cut, ]
+    df_sig <- df_all[is_fdr_significant(df_all$padj, fdr_cut), ]
     df_sig <- df_sig[order(df_sig$padj, -abs(df_sig$NES), df_sig$GO_ID), ]
     
     if (nrow(df_sig) == 0) {
-      message("No significant terms in ", fc, " at FDR < ", fdr_cut)
+      message("No significant terms in ", fc, " at FDR <= ", fdr_cut)
       founder_ids_per_contrast[[fc]] <- character(0)
       next
     }

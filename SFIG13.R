@@ -9,6 +9,7 @@ render_SFIG13 <- function(
 
   render_env <- environment()
   for (helper_script in c(
+    "rnaseq_figure_config.R",
     "prep_rnaseq_2026Aug22_zeroFDR.R",
     "plot_functions_2026Jul15.R",
     "build_page_matrices_modular.R",
@@ -18,8 +19,8 @@ render_SFIG13 <- function(
   }
 
   dir.create(dirname(output_file), recursive = TRUE, showWarnings = FALSE)
-  out_dir <- file.path(dirname(output_file), "rnaseq_intermediate")
-  dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
+  intermediate_dir <- file.path(dirname(output_file), "rnaseq_intermediate")
+  dir.create(intermediate_dir, recursive = TRUE, showWarnings = FALSE)
 
   announce_page <- function(page) {
     if (debug) {
@@ -284,7 +285,7 @@ mgp.y <- c(3, 0.3, 0)
   )
   
   draw_volcano_panel_points_png(res_baseline,
-                                pngfile = file.path(out_dir, "volcano_baseline_points.png"),
+                                pngfile = file.path(intermediate_dir, "volcano_baseline_points.png"),
                                 title = "", pt_cex = 0.40, cex.text = cex.text,
                                 legend_inset1 = c(-0.01, -0.01), legend_inset2 = c(-0.01, -0.01), 
                                 label_genes = TRUE, top_n_lfc = 7, top_n_fdr = 5, 
@@ -301,7 +302,7 @@ mgp.y <- c(3, 0.3, 0)
     dy   = c(7,   7,    7,   2)
   )
   draw_volcano_panel_points_png(res_107_at_heat,
-                                pngfile = file.path(out_dir, "volcano_atheat_points.png"),
+                                pngfile = file.path(intermediate_dir, "volcano_atheat_points.png"),
                                 title = "", pt_cex = 0.40, cex.text = cex.text,
                                 legend_inset1 = c(-0.01, -0.01), legend_inset2 = c(-0.01, -0.01), 
                                 label_genes = TRUE, top_n_lfc = 7, top_n_fdr = 7,
@@ -331,7 +332,7 @@ mgp.y <- c(3, 0.3, 0)
   )
   
   draw_volcano_panel_points_png(res_N2,
-                                pngfile = file.path(out_dir, "volcano_heatN2_points.png"),
+                                pngfile = file.path(intermediate_dir, "volcano_heatN2_points.png"),
                                 title = "", pt_cex = 0.40, cex.text = cex.text,
                                 legend_inset1 = c(-0.01, -0.01), legend_inset2 = c(-0.01, -0.01), 
                                 label_genes = TRUE, top_n_lfc = 7, top_n_fdr = 5, 
@@ -348,7 +349,7 @@ mgp.y <- c(3, 0.3, 0)
     dy   = c( 15,  -10,   -10,                 25,      20,   30, 0, -13, -13)
   )
   draw_volcano_panel_points_png(res_107,
-                                pngfile = file.path(out_dir, "volcano_heat107_points.png"),
+                                pngfile = file.path(intermediate_dir, "volcano_heat107_points.png"),
                                 title = "", pt_cex = 0.40, cex.text = cex.text,
                                 legend_inset1 = c(-0.01, -0.01), legend_inset2 = c(-0.01, -0.01), 
                                 label_genes = TRUE, top_n_lfc = 7, top_n_fdr = 5,
@@ -399,7 +400,7 @@ mgp.y <- c(3, 0.3, 0)
   ## =======================================================================
   ## SECTION 3: Row selection parameters
   ## =======================================================================
-  fdr_cut     <- 0.05
+  fdr_cut     <- rnaseq_sig$fdr
   page_top_n  <- c(25, 25, 25)   # rows per heatmap per page; tune after first render
   row_method  <- "modular"        # "modular" = Jaccard module founders (recommended)
   # "abs_nes"  = top N by mean |NES| across focal contrasts
@@ -469,7 +470,7 @@ mgp.y <- c(3, 0.3, 0)
     sig_ids <- character(0)
     for (fc in focal) {
       df  <- full_tbls[[fc]]
-      ok  <- is.finite(df$NES) & is.finite(df$padj) & df$padj < fdr_cut
+      ok  <- is.finite(df$NES) & is_fdr_significant(df$padj, fdr_cut)
       sig_ids <- union(sig_ids, df$GO_ID[ok])
     }
     if (!length(sig_ids))
@@ -669,7 +670,7 @@ mgp.y <- c(3, 0.3, 0)
   
   prep_wormcat_matrix <- function(long,
                                   comparisons     = unique(long$comparison),
-                                  padj_cutoff     = 0.05,
+                                  padj_cutoff     = rnaseq_sig$fdr,
                                   parent_filter   = NULL,
                                   max_categories  = NULL,
                                   group_by_parent = FALSE,
@@ -682,7 +683,7 @@ mgp.y <- c(3, 0.3, 0)
       if (nrow(long) == 0) stop("parent_filter matched no categories -- check spelling against the 'category' column.")
     }
     
-    sig_cats <- unique(long$category[long$padj < padj_cutoff])
+    sig_cats <- unique(long$category[is_fdr_significant(long$padj, padj_cutoff)])
     if (length(sig_cats) == 0) stop("No categories pass padj_cutoff = ", padj_cutoff, ".")
     
     ## direction-collapsed padj per category x comparison (min of up, down) --
@@ -750,7 +751,7 @@ mgp.y <- c(3, 0.3, 0)
   plot_wormcat_matrix <- function(prepped,
                                   col_labels    = { cl <- prepped$comparisons; cl[5] <- ""; cl },
                                   col_groups    = NULL,
-                                  color_breaks  = c(1e-20, 1e-10, 1e-5, 0.05),
+                                  color_breaks  = c(1e-20, 1e-10, 1e-5, rnaseq_sig$fdr),
                                   up_palette    = c("#4A1B0C", "#993C1D", "#D85A30", "#F0997B", "#F1EFE8"),
                                   down_palette  = c("#042C53", "#0C447C", "#378ADD", "#85B7EB", "#F1EFE8"),
                                   cex_range     = c(0.3, 2.6),
@@ -777,7 +778,10 @@ mgp.y <- c(3, 0.3, 0)
     
     max_overlap <- max(prepped$overlap_up, prepped$overlap_down)
     cex_of  <- function(ov) cex_range[1] + diff(cex_range) * sqrt(ov / max_overlap)
-    bin_of  <- function(p, palette) palette[pmin(findInterval(p, color_breaks) + 1, length(palette))]
+    bin_of  <- function(p, palette) {
+      palette[pmin(findInterval(p, color_breaks, left.open = TRUE) + 1,
+                   length(palette))]
+    }
     
     left_in    <- max(strwidth(cats, units = "inches", cex = cex_row))
     left_lines <- left_in / par("cin")[1] - 1.5
@@ -872,9 +876,9 @@ mgp.y <- c(3, 0.3, 0)
                    down_palette = down_palette, cex_range = cex_range))
   }
   
-  ## Formats FDR-bin labels like "< 1e-20" as a real exponent ("<= 10^-20")
+  ## Formats FDR-bin labels like "<= 1e-20" as a real exponent ("<= 10^-20")
   ## for plotting with text()/mtext(); labels that aren't in scientific
-  ## notation (e.g. "< 0.05", "NS") pass through unchanged. Returns an
+  ## notation (e.g. "<= 0.05", "NS") pass through unchanged. Returns an
   ## expression() vector, since that's what plotmath needs to draw the
   ## superscript.
   .format_fdr_labels <- function(labels) {
@@ -891,7 +895,7 @@ mgp.y <- c(3, 0.3, 0)
   
   wormcat_legend_panel <- function(scale,
                                    overlap_values = c(10, 100, 500, 1500),
-                                   color_labels = c("< 1e-20", "< 1e-10", "< 1e-5", "< 0.05", "NS"),
+                                   color_labels = c("<= 1e-20", "<= 1e-10", "<= 1e-5", "<= 0.05", "NS"),
                                    cex_label = 0.7) {
     
     stopifnot(length(color_labels) == length(scale$up_palette))
@@ -1076,7 +1080,8 @@ mgp.y <- c(3, 0.3, 0)
   
   # ── Panel D (GO): strong-DE tail grouped bars ─────────────────────────────────
   
-  draw_go_tail <- function(conds_show, title_txt = "", show_legend = TRUE) {
+  draw_go_tail <- function(conds_show, title_txt = "", show_legend = TRUE,
+                           bottom_mar = 3.9) {
     # Groups (x-axis positions) = condition x direction  (n_cond * 2)
     # Bars within each group    = 3 metrics
     # barplot(mat, beside=TRUE): rows = bars within group, cols = groups
@@ -1108,7 +1113,7 @@ mgp.y <- c(3, 0.3, 0)
       }
     }
     
-    par(mar = c(3.9, 3.5, 2.0, 0.5), mgp = mgp.y)
+    par(mar = c(bottom_mar, 3.5, 2.0, 0.5), mgp = mgp.y)
     ylim <- c(0, max(mat, na.rm = TRUE) * 1.30)
     
     bp <- barplot(mat, beside = TRUE,
@@ -1174,7 +1179,8 @@ mgp.y <- c(3, 0.3, 0)
   col_pos <- "#e6550d"
   
   sig_star <- function(fdr) {
-    ifelse(fdr < 0.001, "***", ifelse(fdr < 0.01, "**", ifelse(fdr < 0.05, "*", "")))
+    ifelse(fdr < 0.001, "***", ifelse(fdr < 0.01, "**",
+           ifelse(is_fdr_significant(fdr), "*", "")))
   }
   
   announce_page(8)
@@ -1220,14 +1226,16 @@ mgp.y <- c(3, 0.3, 0)
        labels = pagetitles[page_number])
   
   draw_go_tail(conds_show = c("sma9_vs_N2_control","sma9_vs_N2_heat"), title_txt = "")
-  mtext("Strong-DE tail: genotype contrasts (|LFC| ≥ 0.5, FDR < 0.05)", side = 3, font = 2, cex = cex.text, line = 1.0)
+  mtext("Strong-DE tail: genotype contrasts (|LFC| >= 0.5, FDR <= 0.05)", side = 3, font = 2, cex = cex.text, line = 1.0)
   
   draw_go_tail(conds_show = c("heat_vs_control_N2","heat_vs_control_sma9"), title_txt = "",
-               show_legend = FALSE)
-  mtext("Strong-DE tail: heat-response contrasts (|LFC| ≥ 0.5, FDR < 0.05)", side = 3, font = 2, cex = cex.text, line = 1.0)
+               show_legend = FALSE, bottom_mar = 5.1)
+  mtext("Strong-DE tail: heat-response contrasts (|LFC| >= 0.5, FDR <= 0.05)", side = 3, font = 2, cex = cex.text, line = 1.0)
   
-  mtext("Interaction contrast omitted (24 negative- and 6 positive-interaction genes met the |LFC| ≥ 0.5 threshold)", 
-        side = 1, line = 2.9, cex = cex.legend, font = 2, xpd = NA, adj = 0.5)
+  mtext("Interaction contrast omitted (24 negative- and 6 positive-interaction genes met the |LFC| >= 0.5 threshold)",
+        side = 1, line = 2.8, cex = cex.legend, font = 2, xpd = NA, adj = 0.5)
+  mtext("Page 9 uses the original GO/CelEsT summaries (DESeq2 independent filtering at alpha = 0.10); Figure 6 uses alpha = 0.05.",
+        side = 1, line = 3.8, cex = 0.55, xpd = NA, adj = 0.5)
   
   dev.off(pdf_device)
   if (!debug) on.exit(NULL, add = FALSE)

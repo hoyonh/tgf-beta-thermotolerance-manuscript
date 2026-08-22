@@ -28,6 +28,8 @@ The adaptations replace machine-specific absolute paths with package-relative pa
 ### Shared code
 
 - `plot_functions_2026Jul15.R`: shared plotting and statistical functions.
+- `rnaseq_figure_config.R`: shared RNA-seq significance settings used by
+  Figures 6 and S13.
 - `get_subset_TGFbeta_data.R`: modifier-analysis data loader.
 - `prep_rnaseq_2026Aug22_zeroFDR.R`: loads and prepares the supplied RNA-seq result, PCA, GO, and annotation objects used by Supplementary Figure S13. This dated package-only version retains adjusted P values that underflowed to zero when plotting and counting significant genes; the historical root-level `prep_rnaseq_06Jul.R` remains unchanged.
 - `build_page_matrices_modular.R` and `base_heatmap_NES_trimmed2.R`: RNA-seq enrichment-matrix and heatmap helpers.
@@ -108,9 +110,23 @@ The RNA-seq figures additionally require:
 ## RNA-seq analysis conventions represented in these figures
 
 - The supplied differential-expression tables contain apeglm-shrunken log2 fold changes and DESeq2 adjusted P values.
-- DEG summaries use FDR 0.05 and absolute apeglm-shrunken log2 fold change at least 0.5.
-- The corrected Figure 6 DEG counts include 1,927 positive N2 heat-response genes and 1,949 positive `sma-9` heat-response genes under this criterion.
+- DEG summaries use FDR <= 0.05 and absolute apeglm-shrunken log2 fold change
+  at least 0.5, as defined once in `rnaseq_figure_config.R`.
+- Figure 6 reads all five packaged DE tables, validates their required columns
+  and unique WBGene IDs, and calculates its ten directional DEG counts at render
+  time. The current inputs yield 1,927 positive N2 heat-response genes and 1,949
+  positive `sma-9` heat-response genes under this criterion.
 - Figure 6 displays the interaction contrast and enrichment summaries; Supplementary Figure S13 contains the design/PCA overview, genotype- and heat-effect volcano plots, GO and WormCat enrichment, and GO-annotation-bias analyses.
+
+Supplementary Figure S13 page 9 is a documented historical exception. Its
+precomputed GO/CelEsT annotation-bias summaries were generated from DESeq2 MLE
+tables whose independent filtering was optimized at `alpha = 0.10`, while the
+current Figure 6 tables use `alpha = 0.05`. This accounts for page-9 counts of
+1,467/1,721 for `sma-9` versus N2 at heat and 3,925/1,947 for the `sma-9` heat
+response, versus 1,468/1,722 and 3,930/1,949 in Figure 6. N2 agrees at
+3,474/1,927. The page-9 counts and annotation percentages remain internally
+matched to their original `alpha = 0.10` gene sets; changing only the displayed
+denominators would make those percentages inconsistent.
 
 ## Reproducibility boundary
 
