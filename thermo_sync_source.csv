@@ -1,0 +1,121 @@
+date_timelapse,hours,strain,genotype,mobile,immobile,format,note,start_time_hs,time_seedfeed,time_egg
+2025-03-20,2.5,DHL107,sma-9(wk55),29,5,small_starve,,01:05:00 PM,07:28:00 PM,05:28:00 PM
+2025-03-20,3,DHL107,sma-9(wk55),23,13,small_starve,,01:05:00 PM,07:28:00 PM,05:28:00 PM
+2025-03-20,3.5,DHL107,sma-9(wk55),6,27,small_starve,,01:05:00 PM,07:28:00 PM,05:28:00 PM
+2025-03-20,2.5,N2,wild type,20,22,small_starve,,01:05:00 PM,09:34:00 PM,05:28:00 PM
+2025-03-20,3,N2,wild type,6,37,small_starve,,01:05:00 PM,09:34:00 PM,05:28:00 PM
+2025-03-20,3.5,N2,wild type,0,48,small_starve,,01:05:00 PM,09:34:00 PM,05:28:00 PM
+2025-03-20,3,DHL107,sma-9(wk55),27,30,big_starve,,01:05:00 PM,07:28:00 PM,05:28:00 PM
+2025-03-20,3,N2,wild type,12,35,big_starve,,01:05:00 PM,09:34:00 PM,05:28:00 PM
+2025-03-21,3,DHL107,sma-9(wk55),18,29,small_starve,,02:45:00 PM,07:38:00 PM,05:40:00 PM
+2025-03-21,3,N2,wild type,2,43,small_starve,,02:45:00 PM,10:19:00 PM,05:40:00 PM
+2025-03-21,3,DHL107,sma-9(wk55),44,90,small_no_starve,,02:45:00 PM,01:38:00 PM,
+2025-03-21,3,N2,wild type,0,74,small_no_starve,,02:45:00 PM,01:38:00 PM,
+2025-03-21,3,DHL107,sma-9(wk55),32,32,big_starve,,02:45:00 PM,07:38:00 PM,05:49:00 PM
+2025-03-21,3,N2,wild type,30,29,big_starve,,02:45:00 PM,10:19:00 PM,05:49:00 PM
+2025-03-22,2.5,DHL107,sma-9(wk55),70,10,small_starve,,05:10:00 PM,06:32:00 PM,01:38:00 PM
+2025-03-22,3,DHL107,sma-9(wk55),36,53,small_starve,,05:10:00 PM,06:32:00 PM,01:38:00 PM
+2025-03-22,3.5,DHL107,sma-9(wk55),24,68,small_starve,,05:10:00 PM,06:32:00 PM,01:38:00 PM
+2025-03-22,2.5,N2,wild type,18,20,small_starve,,05:10:00 PM,09:48:00 PM,01:38:00 PM
+2025-03-22,3,N2,wild type,2,40,small_starve,,05:10:00 PM,09:48:00 PM,01:38:00 PM
+2025-03-22,3.5,N2,wild type,0,77,small_starve,,05:10:00 PM,09:48:00 PM,01:38:00 PM
+2025-03-22,3,DHL107,sma-9(wk55),62,24,big_starve,,05:10:00 PM,06:32:00 PM,01:43:00 PM
+2025-03-22,3,N2,wild type,57,50,big_starve,,05:10:00 PM,09:48:00 PM,01:43:00 PM
+2025-03-23,2.5,DHL107,sma-9(wk55),18,13,small_starve,,03:00:00 PM,07:13:00 PM,02:36:00 PM
+2025-03-23,3,DHL107,sma-9(wk55),14,19,small_starve,,03:00:00 PM,07:13:00 PM,02:36:00 PM
+2025-03-23,3.5,DHL107,sma-9(wk55),2,50,small_starve,,03:00:00 PM,07:13:00 PM,02:36:00 PM
+2025-03-23,2.5,N2,wild type,35,41,small_starve,,03:00:00 PM,10:40:00 PM,02:36:00 PM
+2025-03-23,3,N2,wild type,9,65,small_starve,,03:00:00 PM,10:40:00 PM,02:36:00 PM
+2025-03-23,3.5,N2,wild type,0,98,small_starve,,03:00:00 PM,10:40:00 PM,02:36:00 PM
+2025-03-23,3,DHL107,sma-9(wk55),33,3,big_starve,,03:00:00 PM,07:13:00 PM,02:40:00 PM
+2025-03-23,3,N2,wild type,54,116,big_starve,,03:00:00 PM,10:40:00 PM,02:40:00 PM
+2025-03-23,3,N2,wild type,1,124,small_no_starve,,03:00:00 PM,11:24:00 AM,
+2025-03-23,3,DHL107,sma-9(wk55),14,75,small_no_starve,,03:00:00 PM,11:24:00 AM,
+2025-03-24,3,N2,wild type,20,83,small_starve,,05:00:00 PM,09:36:00 PM,02:36:00 PM
+2025-03-24,3,N2,wild type,5,210,small_no_starve,more than 150,05:00:00 PM,11:14:00 AM,
+2025-03-24,3,DHL107,sma-9(wk55),50,38,small_starve,,05:00:00 PM,07:10:00 PM,02:36:00 PM
+2025-03-24,3,DHL107,sma-9(wk55),26,59,small_no_starve,,05:00:00 PM,11:14:00 AM,
+2025-03-24,3,DHL107,sma-9(wk55),36,13,big_starve,,05:00:00 PM,07:10:00 PM,02:40:00 PM
+2025-03-24,3,N2,wild type,10,11,big_starve,,05:00:00 PM,09:36:00 PM,02:40:00 PM
+2025-03-26,2.5,N2,wild type,6,53,small_starve,,04:40:00 PM,08:34:00 PM,11:37:00 AM
+2025-03-26,3,N2,wild type,0,42,small_starve,,04:40:00 PM,08:34:00 PM,11:37:00 AM
+2025-03-26,3.5,N2,wild type,0,39,small_starve,,04:40:00 PM,08:34:00 PM,11:37:00 AM
+2025-03-26,3,N2,wild type,0,130,small_no_starve,estimated,04:40:00 PM,11:58:00 AM,
+2025-03-26,3,DHL107,sma-9(wk55),2,68,small_no_starve,,04:40:00 PM,11:58:00 AM,
+2025-03-26,2.5,DHL107,sma-9(wk55),11,24,small_starve,,04:40:00 PM,05:16:00 PM,11:37:00 AM
+2025-03-26,3,DHL107,sma-9(wk55),15,37,small_starve,,04:40:00 PM,05:16:00 PM,11:37:00 AM
+2025-03-26,3.5,DHL107,sma-9(wk55),1,40,small_starve,,04:40:00 PM,05:16:00 PM,11:37:00 AM
+2025-03-27,2.5,N2,wild type,33,68,small_starve,,04:00:00 PM,08:43:00 PM,11:58:00 AM
+2025-03-27,3,N2,wild type,11,81,small_starve,,04:00:00 PM,08:43:00 PM,11:58:00 AM
+2025-03-27,3.5,N2,wild type,0,39,small_starve,,04:00:00 PM,08:43:00 PM,11:58:00 AM
+2025-03-27,3,N2,wild type,0,92,small_no_starve,,04:00:00 PM,11:50:00 AM,
+2025-03-27,2.5,DHL107,sma-9(wk55),65,55,small_starve,,04:00:00 PM,05:50:00 PM,11:58:00 AM
+2025-03-27,3,DHL107,sma-9(wk55),16,150,small_starve,,04:00:00 PM,05:50:00 PM,11:58:00 AM
+2025-03-27,3.5,DHL107,sma-9(wk55),15,219,small_starve,,04:00:00 PM,05:50:00 PM,11:58:00 AM
+2025-03-27,3,DHL107,sma-9(wk55),17,69,small_no_starve,,04:00:00 PM,11:50:00 AM,
+2025-03-28,3,N2,wild type,34,86,small_starve,,04:20:00 PM,10:54:00 PM,11:50:00 AM
+2025-03-28,3,N2,wild type,51,42,small_no_starve,,04:20:00 PM,12:31:00 PM,
+2025-03-28,3,DHL107,sma-9(wk55),24,29,small_starve,,04:20:00 PM,07:40:00 PM,11:50:00 AM
+2025-03-28,3,DHL107,sma-9(wk55),37,19,small_no_starve,,04:20:00 PM,12:31:00 PM,
+2025-03-28,3,DHL107,sma-9(wk55),29,32,big_starve,,04:20:00 PM,07:40:00 PM,11:59:00 AM
+2025-03-28,3,N2,wild type,83,98,big_starve,,04:20:00 PM,10:54:00 PM,11:59:00 AM
+2025-03-29,3,DHL107,sma-9(wk55),26,37,big_starve,,04:30:00 PM,06:04:00 PM,12:39:00 PM
+2025-03-29,3,N2,wild type,28,45,big_starve,,04:30:00 PM,09:00:00 PM,12:39:00 PM
+2025-03-30,3,DHL107,sma-9(wk55),29,38,big_starve,,05:30:00 PM,06:40:00 PM,11:17:00 AM
+2025-03-30,3,N2,wild type,22,60,big_starve,,05:30:00 PM,08:58:00 PM,11:17:00 AM
+2025-03-29,2.5,N2,wild type,33,44,small_starve,,04:30:00 PM,09:00:00 PM,12:31:00 PM
+2025-03-29,3,N2,wild type,3,73,small_starve,,04:30:00 PM,09:00:00 PM,12:31:00 PM
+2025-03-29,3.5,N2,wild type,0,39,small_starve,,04:30:00 PM,09:00:00 PM,12:31:00 PM
+2025-03-29,3,N2,wild type,10,92,small_no_starve,,04:30:00 PM,11:09:00 AM,12:31:00 PM
+2025-03-29,2.5,DHL107,sma-9(wk55),34,6,small_starve,,04:30:00 PM,06:04:00 PM,12:31:00 PM
+2025-03-29,3,DHL107,sma-9(wk55),41,34,small_starve,,04:30:00 PM,06:04:00 PM,12:31:00 PM
+2025-03-29,3.5,DHL107,sma-9(wk55),12,37,small_starve,,04:30:00 PM,06:04:00 PM,12:31:00 PM
+2025-03-29,3,DHL107,sma-9(wk55),38,21,small_no_starve,,04:30:00 PM,11:09:00 AM,
+2025-03-30,2.5,N2,wild type,15,28,small_starve,,05:30:00 PM,08:58:00 PM,11:09:00 AM
+2025-03-30,3,N2,wild type,2,59,small_starve,,05:30:00 PM,08:58:00 PM,11:09:00 AM
+2025-03-30,3.5,N2,wild type,1,70,small_starve,,05:30:00 PM,08:58:00 PM,11:09:00 AM
+2025-03-30,2.5,DHL107,sma-9(wk55),27,6,small_starve,,05:30:00 PM,06:40:00 PM,11:09:00 AM
+2025-03-30,3,DHL107,sma-9(wk55),28,19,small_starve,,05:30:00 PM,06:40:00 PM,11:09:00 AM
+2025-03-30,3.5,DHL107,sma-9(wk55),9,50,small_starve,,05:30:00 PM,06:40:00 PM,11:09:00 AM
+2025-03-31,2.5,N2,wild type,23,36,small_starve,,05:10:00 PM,08:32:00 PM,12:24:00 PM
+2025-03-31,3,N2,wild type,10,36,small_starve,,05:10:00 PM,08:32:00 PM,12:24:00 PM
+2025-03-31,3.5,N2,wild type,0,69,small_starve,,05:10:00 PM,08:32:00 PM,12:24:00 PM
+2025-03-31,3,N2,wild type,4,176,small_no_starve,,05:10:00 PM,11:57:00 AM,
+2025-03-31,2.5,DHL107,sma-9(wk55),35,17,small_starve,,05:10:00 PM,05:32:00 PM,12:24:00 PM
+2025-03-31,3,DHL107,sma-9(wk55),18,39,small_starve,,05:10:00 PM,05:32:00 PM,12:24:00 PM
+2025-03-31,3.5,DHL107,sma-9(wk55),2,68,small_starve,,05:10:00 PM,05:32:00 PM,12:24:00 PM
+2025-03-31,3,DHL107,sma-9(wk55),26,56,small_no_starve,,05:10:00 PM,11:57:00 AM,
+2025-03-31,3,N2,wild type,18,46,big_starve,,05:10:00 PM,08:32:00 PM,12:32:00 PM
+2025-03-31,3,DHL107,sma-9(wk55),32,51,big_starve,,05:10:00 PM,05:32:00 PM,12:32:00 PM
+2025-04-01,2.5,N2,wild type,18,44,small_starve,,05:30:00 PM,08:37:00 PM,11:57:00 AM
+2025-04-01,3,N2,wild type,14,39,small_starve,,05:30:00 PM,08:37:00 PM,11:57:00 AM
+2025-04-01,3.5,N2,wild type,1,58,small_starve,,05:30:00 PM,08:37:00 PM,11:57:00 AM
+2025-04-01,3,N2,wild type,3,52,small_no_starve,,05:30:00 PM,11:48:00 AM,
+2025-04-01,2.5,DHL107,sma-9(wk55),38,13,small_starve,,05:30:00 PM,05:15:00 PM,11:57:00 AM
+2025-04-01,3,DHL107,sma-9(wk55),33,34,small_starve,,05:30:00 PM,05:15:00 PM,11:57:00 AM
+2025-04-01,3.5,DHL107,sma-9(wk55),10,40,small_starve,,05:30:00 PM,05:15:00 PM,11:57:00 AM
+2025-04-01,3,DHL107,sma-9(wk55),21,51,small_no_starve,,05:30:00 PM,11:48:00 AM,
+2025-04-01,3,N2,wild type,2,70,big_starve,,05:30:00 PM,08:37:00 PM,12:03:00 PM
+2025-04-01,3,DHL107,sma-9(wk55),43,44,big_starve,,05:30:00 PM,05:15:00 PM,12:03:00 PM
+2025-04-02,2.5,N2,wild type,19,32,small_starve,,02:35:00 PM,08:25:00 PM,11:43:00 AM
+2025-04-02,3,N2,wild type,8,64,small_starve,,02:35:00 PM,08:25:00 PM,11:43:00 AM
+2025-04-02,3.5,N2,wild type,0,71,small_starve,,02:35:00 PM,08:25:00 PM,11:43:00 AM
+2025-04-02,3,N2,wild type,2,53,small_no_starve,,02:35:00 PM,12:30:00 PM,
+2025-04-02,2.5,DHL107,sma-9(wk55),57,17,small_starve,,02:35:00 PM,05:45:00 PM,11:43:00 AM
+2025-04-02,3,DHL107,sma-9(wk55),24,31,small_starve,,02:35:00 PM,05:45:00 PM,11:43:00 AM
+2025-04-02,3.5,DHL107,sma-9(wk55),9,35,small_starve,,02:35:00 PM,05:45:00 PM,11:43:00 AM
+2025-04-02,3,DHL107,sma-9(wk55),20,52,small_no_starve,,02:35:00 PM,12:30:00 PM,
+2025-04-02,3,N2,wild type,29,34,big_starve,,02:35:00 PM,08:25:00 PM,11:48:00 AM
+2025-04-02,3,DHL107,sma-9(wk55),41,37,big_starve,,02:35:00 PM,05:45:00 PM,11:48:00 AM
+2025-04-03,3,N2,wild type,1,55,small_no_starve,,02:55:00 PM,01:01:00 PM,
+2025-04-03,3,DHL107,sma-9(wk55),33,68,small_no_starve,,02:55:00 PM,01:01:00 PM,
+2025-04-04,2.5,N2,wild type,18,46,small_starve,,04:00:00 PM,08:55:00 PM,12:27:00 PM
+2025-04-04,3,N2,wild type,5,71,small_starve,,04:00:00 PM,08:55:00 PM,12:27:00 PM
+2025-04-04,3.5,N2,wild type,0,80,small_starve,,04:00:00 PM,08:55:00 PM,12:27:00 PM
+2025-04-04,3,N2,wild type,0,70,small_no_starve,,04:00:00 PM,12:21:00 PM,
+2025-04-04,2.5,DHL107,sma-9(wk55),28,28,small_starve,,04:00:00 PM,05:15:00 PM,12:27:00 PM
+2025-04-04,3,DHL107,sma-9(wk55),12,43,small_starve,,04:00:00 PM,05:15:00 PM,12:27:00 PM
+2025-04-04,3.5,DHL107,sma-9(wk55),5,49,small_starve,,04:00:00 PM,05:15:00 PM,12:27:00 PM
+2025-04-04,3,DHL107,sma-9(wk55),14,28,small_no_starve,,04:00:00 PM,12:21:00 PM,
+2025-04-04,3,N2,wild type,3,78,big_starve,,04:00:00 PM,08:55:00 PM,12:31:00 PM
+2025-04-04,3,DHL107,sma-9(wk55),11,94,big_starve,,04:00:00 PM,05:15:00 PM,12:31:00 PM

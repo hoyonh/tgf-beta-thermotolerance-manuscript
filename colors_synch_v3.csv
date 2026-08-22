@@ -1,0 +1,25 @@
+﻿"config","note","sample_size","colN2","colSma9","pchN2","pchSma9","label1"
+"DSS s-NGM NGM-1","major",7,"steelblue1","darkorange1",23,4,"Sync L1 (dry-liquid)"
+"NS s-NGM EPJS-0","no",0.5,,,,,
+"NS s-NGM EPJS-1","major",7.5,"turquoise1","salmon1",23,3,"1-day lawn (E-JS)"
+"NS s-NGM EPJS-5","major",7,"turquoise4","salmon4",25,9,"5-day lawn (E-JS)"
+"NS s-NGM EPSK-0","no",0.5,,,,,
+"NS s-NGM EPSK-1","major",5.5,"seagreen2","gold2",23,10,"1-day lawn (E-SK)"
+"NS s-NGM EPSK-5","major",7,"seagreen4","gold4",25,12,"5-day lawn (E-SK)"
+"NS s-NGM EPSK-Kan","major",6.7,"springgreen2","coral2",4,2,"“no lawn” (E-SK + Kanamycin)"
+"NS s-NGM NGM-1","major",9,"skyblue1","goldenrod1",23,3,"Sync eggs (baseline)"
+"NS s-NGM NGM-5","major",7.5,"skyblue4","goldenrod4",25,8,"5-day lawn"
+"NS s-NGM EPSK-Cu","major",5,"dodgerblue2","firebrick1",24,10,"Cold-storage (4°C)"
+"NS s-NGM EPSK-10+","no",2.5,"dodgerblue4","firebrick4",8,6,"10+ days?"
+"SS b-EPSK-Cu NGM-1","major",8.7,"cyan4","chocolate2",25,3,"Sync L1 E-SK + NGM 1-day"
+"SS s-NGM EPJS-1","no",1,,,,,
+"SS s-NGM EPSK-1","no",1,,,,,
+"SS s-NGM NGM-1","major",8.7,"royalblue1","tomato1",21,3,"Sync L1 (dry)"
+"WSS s-NGM EPJS-1","major",7,"dodgerblue3","firebrick3",22,10,"Sync L1 (liquid) (E-JS)"
+"WSS s-NGM EPSK-Kan","no",1,,,,,
+"WSS s-NGM NGM-1","major",9,"steelblue4","darkorange3",22,9,"Sync L1 (liquid)"
+"standard","major",7.5,"black","firebrick4",21,4,"Standard"
+"DSS s-NGM EPSK-C2m","major",7,"royalblue3","tomato4",22,10,"Cold-store 2+ month"
+"small_starve",,,"turquoise4","salmon4",25,9,"small starve"
+"big_starve",,,"turquoise1","salmon1",23,3,"big starve"
+"small_no_starve",,,"turquoise4","salmon4",25,9,"small no starve"

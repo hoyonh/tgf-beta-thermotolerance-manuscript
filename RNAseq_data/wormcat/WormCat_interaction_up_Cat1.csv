@@ -1,0 +1,35 @@
+"category","size","overlap","pval","padj"
+"Unassigned",6288,3,0.135261867202719,1
+"Signaling",1182,1,0.230552338508179,1
+"Metabolism",1592,1,0.299340000593714,1
+"Non-coding RNA",8060,1,0.873453830648165,1
+"Cell cycle",171,0,1,1
+"Chaperone",92,0,1,1
+"Cilia",60,0,1,1
+"Cytoskeleton",369,0,1,1
+"Development",294,0,1,1
+"DNA",175,0,1,1
+"Extracellular material",491,0,1,1
+"Globin",36,0,1,1
+"Lysosome",91,0,1,1
+"Major sperm protein",31,0,1,1
+"mRNA functions",406,0,1,1
+"Muscle function",62,0,1,1
+"Neuronal function",307,0,1,1
+"Nuclear pore",36,0,1,1
+"Nucleic acid",228,0,1,1
+"Peroxisome",15,0,1,1
+"Protein modification",269,0,1,1
+"Proteolysis general",387,0,1,1
+"Proteolysis proteasome",723,0,1,1
+"Pseudogene",7,0,1,1
+"Ribosome",223,0,1,1
+"Stress response",827,0,1,1
+"Trafficking",204,0,1,1
+"Transcription factor",579,0,1,1
+"Transcription: chromatin",200,0,1,1
+"Transcription: dosage compensation",10,0,1,1
+"Transcription: general machinery",153,0,1,1
+"Transcription: unassigned",15,0,1,1
+"Transmembrane protein",3181,0,1,1
+"Transmembrane transport",894,0,1,1

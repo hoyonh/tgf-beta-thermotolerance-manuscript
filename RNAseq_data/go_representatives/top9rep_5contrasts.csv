@@ -1,0 +1,46 @@
+"contrast","cluster_id","rep_GO_ID","rep_term","rep_padj","rep_NES"
+"baseline",1,"GO:0006082","organic acid metabolic process",8.31981435163197e-27,-2.43067991843667
+"baseline",2,"GO:0006955","immune response",2.5932973512851e-22,-2.39217618439387
+"baseline",3,"GO:0022402","cell cycle process",1.30788794866007e-19,2.22359376028079
+"baseline",4,"GO:0072521","purine-containing compound metabolic process",1.15178723092051e-17,-2.44374050372534
+"baseline",5,"GO:0006468","protein phosphorylation",1.16785620304347e-17,2.21617706377727
+"baseline",6,"GO:0006470","protein dephosphorylation",2.71705900957891e-15,2.71393127760883
+"baseline",7,"GO:0006091","generation of precursor metabolites and energy",3.41402591607678e-14,-2.4135898994931
+"baseline",8,"GO:0006412","translation",4.30487845354261e-14,-2.12037576477679
+"baseline",9,"GO:0008610","lipid biosynthetic process",1.54163026025065e-13,-2.22754122914851
+"at_heat",1,"GO:0006082","organic acid metabolic process",5.37830805088278e-25,-2.30458422648916
+"at_heat",2,"GO:0006955","immune response",2.26367684234858e-22,-2.30354867501933
+"at_heat",3,"GO:0072521","purine-containing compound metabolic process",8.49001935173697e-19,-2.37913521396618
+"at_heat",4,"GO:0000280","nuclear division",3.01100212280405e-15,2.43813174329828
+"at_heat",5,"GO:0006468","protein phosphorylation",1.83855676123115e-14,2.05214079661666
+"at_heat",6,"GO:0006470","protein dephosphorylation",2.29615693925714e-14,2.62326266157057
+"at_heat",7,"GO:0006091","generation of precursor metabolites and energy",2.16786079261234e-11,-2.26061793657624
+"at_heat",8,"GO:0042592","homeostatic process",3.12493636802421e-11,-2.11988336328067
+"at_heat",9,"GO:0006790","sulfur compound metabolic process",6.22795816204321e-11,-2.1285548204808
+"heat_N2",1,"GO:0006412","translation",2.98537125735786e-55,3.15243861646724
+"heat_N2",2,"GO:0022613","ribonucleoprotein complex biogenesis",2.20481886367599e-42,3.10674011975357
+"heat_N2",3,"GO:0007218","neuropeptide signaling pathway",1.2502477416055e-37,-2.87273531869353
+"heat_N2",4,"GO:0022402","cell cycle process",1.91512841759107e-26,2.46950194573913
+"heat_N2",5,"GO:0016071","mRNA metabolic process",3.58923021024898e-23,2.58438087687173
+"heat_N2",6,"GO:0006399","tRNA metabolic process",1.77519727782286e-16,2.70001973732503
+"heat_N2",7,"GO:0098660","inorganic ion transmembrane transport",5.43330110259211e-16,-2.13136851382317
+"heat_N2",8,"GO:0006325","chromatin organization",3.30600160620436e-15,2.3916465350978
+"heat_N2",9,"GO:0006457","protein folding",2.0298590947475e-14,2.59300991936586
+"heat_107",1,"GO:0006412","translation",1.06237793093884e-61,3.24499838887495
+"heat_107",2,"GO:0022613","ribonucleoprotein complex biogenesis",1.92788563551188e-48,3.25087584091139
+"heat_107",3,"GO:0007218","neuropeptide signaling pathway",3.38349146659454e-36,-2.79761093052822
+"heat_107",4,"GO:0016071","mRNA metabolic process",1.91169513795056e-28,2.72465763886471
+"heat_107",5,"GO:0022402","cell cycle process",4.86311036459994e-23,2.36081880762882
+"heat_107",6,"GO:0006399","tRNA metabolic process",5.26251140679375e-19,2.82486879168549
+"heat_107",7,"GO:0006812","monoatomic cation transport",1.5038942622478e-16,-2.14724331757272
+"heat_107",8,"GO:0007268","chemical synaptic transmission",3.13108332999055e-15,-2.25936500293587
+"heat_107",9,"GO:0006325","chromatin organization",4.49652856072176e-15,2.37879949562395
+"interaction",1,"GO:0042254","ribosome biogenesis",5.68766489785291e-11,2.32574648533777
+"interaction",2,"GO:0006412","translation",2.699378440997e-10,1.98523758642288
+"interaction",3,"GO:0007399","nervous system development",2.58090690693343e-08,-1.81188847062123
+"interaction",4,"GO:0006812","monoatomic cation transport",7.51698909258853e-08,-1.79961626536709
+"interaction",5,"GO:0002119","nematode larval development",6.58373328586403e-07,-1.72807555532685
+"interaction",6,"GO:0042303","molting cycle",2.64282665969038e-06,-2.05724405721962
+"interaction",7,"GO:0009607","response to biotic stimulus",7.42430741190325e-06,-1.64413557378671
+"interaction",8,"GO:0051094","positive regulation of developmental process",2.13105125803499e-05,-1.75011958865071
+"interaction",9,"GO:0040011","locomotion",3.34489391594973e-05,-1.60868612710212

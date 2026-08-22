@@ -1,0 +1,35 @@
+"category","size","overlap","pval","padj"
+"Unassigned",6288,750,3.87536945550454e-93,1.31762561487154e-91
+"Major sperm protein",31,29,1.88514990481846e-33,3.20475483819138e-32
+"Signaling",1182,170,3.39907506855382e-26,3.85228507769433e-25
+"Cytoskeleton",369,77,8.97913378337278e-22,7.63226371586686e-21
+"Transmembrane protein",3181,292,1.75354869613062e-13,1.19241311336882e-12
+"Proteolysis general",387,27,0.259743646017155,1
+"Development",294,20,0.33758229678411,1
+"Protein modification",269,17,0.473849533165035,1
+"Transmembrane transport",894,53,0.603025944317596,1
+"Transcription: unassigned",15,1,0.610584577357791,1
+"Proteolysis proteasome",723,40,0.759838002105294,1
+"Stress response",827,45,0.806103665081245,1
+"Globin",36,1,0.896102280495113,1
+"Cell cycle",171,7,0.902024429407053,1
+"Lysosome",91,3,0.92117235293933,1
+"Chaperone",92,3,0.924611777523967,1
+"Transcription: chromatin",200,8,0.92541984762073,1
+"Metabolism",1592,81,0.965087917137965,1
+"Muscle function",62,1,0.979790573589863,1
+"Transcription factor",579,24,0.984791086931081,1
+"Nucleic acid",228,4,0.999622544996395,1
+"Trafficking",204,3,0.999735819506043,1
+"Neuronal function",307,6,0.999869873777341,1
+"Extracellular material",491,11,0.999986486813648,1
+"mRNA functions",406,7,0.999995776041934,1
+"Ribosome",223,1,0.999999229019397,1
+"Cilia",60,0,1,1
+"DNA",175,0,1,1
+"Non-coding RNA",8060,4,1,1
+"Nuclear pore",36,0,1,1
+"Peroxisome",15,0,1,1
+"Pseudogene",7,0,1,1
+"Transcription: dosage compensation",10,0,1,1
+"Transcription: general machinery",153,0,1,1
