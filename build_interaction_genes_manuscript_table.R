@@ -12,12 +12,11 @@ script_directory <- function() {
 }
 
 script_dir <- script_directory()
-project_dir <- normalizePath(file.path(script_dir, ".."))
 
 quantitative_path <- file.path(
   script_dir, "interaction_genes_table_no_CelEsT.tsv"
 )
-annotation_path <- file.path(project_dir, "interaction_genes_annotated2.csv")
+annotation_path <- file.path(script_dir, "interaction_genes_annotated2.csv")
 
 if (!file.exists(quantitative_path)) stop("Missing input: ", quantitative_path)
 if (!file.exists(annotation_path)) stop("Missing input: ", annotation_path)
