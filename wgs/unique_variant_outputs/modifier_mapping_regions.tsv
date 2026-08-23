@@ -1,0 +1,4 @@
+strain	modifier	candidate_gene	chromosome	interval_start	interval_end	interval_basis
+DHL109	ldh101	rbm-17	IV	10269267	13037787	PCR-defined mapping interval
+DHL132	ldh102	dpy-18	III	10579270	11828116	PCR-defined mapping interval
+DHL161	ldh103	zip-3	II	13478360	15279421	Best mapped region: right of II:13,478,359

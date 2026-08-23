@@ -273,7 +273,7 @@ write_volcano_points_png <- function(res, pngfile,
   x <- x[ok]
   y <- neglog10_finite(p[ok])
   
-  sig <- (p[ok] <= fdr) & (abs(x) >= lfc_thr)
+  sig <- (p[ok] < fdr) & (abs(x) >= lfc_thr)
   up  <- sig & (x > 0)
   dn  <- sig & (x < 0)
   
@@ -306,7 +306,7 @@ write_volcano_points_png <- function(res, pngfile,
 #   2. top_n_fdr  genes by padj   among significant rows
 #   Union of those two sets, deduplicated.
 #
-# Significance = padj <= fdr & |lfc| >= lfc_thr  (same thresholds as plot)
+# Significance = padj < fdr & |lfc| >= lfc_thr  (same thresholds as plot)
 # select_volcano_labels ----
 select_volcano_labels <- function(res,
                                   lfc_col, padj_col, gene_col,
@@ -326,8 +326,8 @@ select_volcano_labels <- function(res,
   x <- x[ok]; p <- p[ok]; g <- g[ok]
   y <- neglog10_finite(p)
   
-  sig_up <- p <= fdr & x >=  lfc_thr
-  sig_dn <- p <= fdr & x <= -lfc_thr
+  sig_up <- p < fdr & x >=  lfc_thr
+  sig_dn <- p < fdr & x <= -lfc_thr
   
   pick <- function(mask, decreasing_lfc) {
     if (!any(mask)) return(integer(0))

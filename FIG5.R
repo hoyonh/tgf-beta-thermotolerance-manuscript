@@ -16,6 +16,7 @@ par(cex.lab=0.85)
 par(cex.main=0.90)              #  main title size
 cex.text <- 0.85
 cex.legend <- 0.75
+cex.label.small <- 0.65
 par(lwd=0.8)                    #  line thickness (default = 1)
 par(mgp=c(3,0.5,0))             #  c(label,tick mark label,tick mark) = these are positions
 par(tck=-0.02)                  #  length of tick marks (default = -0.1)  ## must use separate axis line

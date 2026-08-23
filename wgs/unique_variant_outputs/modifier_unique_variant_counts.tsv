@@ -1,0 +1,4 @@
+strain	modifier	candidate_gene	unique_variants	high_impact	moderate_impact	low_impact	modifier_impact	candidate_gene_rows
+DHL109	ldh101	rbm-17	367	4	27	13	323	1
+DHL132	ldh102	dpy-18	202	3	6	11	182	1
+DHL161	ldh103	zip-3	289	2	33	12	242	0

@@ -38,6 +38,28 @@ The adaptations replace machine-specific absolute paths with package-relative pa
 
 - The top-level CSV files supply the modifier and thermotolerance analyses.
 - `RNAseq_data/` contains the analysis-ready RNA-seq inputs required by `FIG6.R` and `SFIG13.R`. See `RNAseq_data/README.md` for their organization and provenance.
+- `wgs/` contains the four processed, SnpEff-annotated small-variant VCFs,
+  the base-R script used to identify strain-specific variants, and the
+  resulting genome-wide and mapped-region tables. See `wgs/README_wgs.md`.
+- `worm_size_measurement/` contains the Cellpose-based L4 body-size
+  measurement script, its Conda environment, and usage documentation.
+
+### Manuscript-facing supplementary table
+
+- `build_interaction_genes_manuscript_table.R` combines the frozen interaction
+  results and project annotations to generate
+  `interaction_genes_manuscript_table_annotated.tsv`, the current Table S3
+  candidate, together with its reference PDF.
+- `rebuild_sfig13_page9_strong_de_summary.R` regenerates the strong-DE
+  annotation summary used on Supplementary Figure S13 page 9.
+
+### Historical interaction-table reconstruction
+
+- `reconstruct_interaction_genes_table_SFIG14.R` and the files named
+  `interaction_genes_table_*` preserve the historical 32-gene table
+  reconstruction at interaction FDR < 0.05 and absolute apeglm interaction LFC
+  at least 0.25. The `with_CelEsT` versions are archival only; CelEsT is not
+  part of the current manuscript-facing Table S3.
 
 ### Reference output
 
@@ -86,6 +108,24 @@ Rscript FIG1.R
 Rscript SFIG1.R
 ```
 
+Rebuild the manuscript-facing interaction-gene table and the Supplementary
+Figure S13 page-9 source table with:
+
+```bash
+Rscript build_interaction_genes_manuscript_table.R
+Rscript rebuild_sfig13_page9_strong_de_summary.R
+```
+
+Rebuild the WGS strain-specific and mapped-region variant tables with:
+
+```bash
+cd wgs
+Rscript collect_modifier_unique_variants.R
+```
+
+Instructions for constructing the Python environment and running the L4
+body-size measurement script are in `worm_size_measurement/README.md`.
+
 Thermotolerance point jitter is deterministic by default. Within each heat-shock
 duration and plotted group, points are spaced evenly and ordered by assay `date`.
 This encodes date order, but not the elapsed distance between dates. Pass
@@ -107,10 +147,14 @@ The RNA-seq figures additionally require:
 - `igraph`
 - `png`
 
+The WGS table builder uses base R only. The body-size measurement environment
+is specified separately in `worm_size_measurement/environment.yml` and uses
+Python 3.9 with Cellpose 2.2.2.
+
 ## RNA-seq analysis conventions represented in these figures
 
 - The supplied differential-expression tables contain apeglm-shrunken log2 fold changes and DESeq2 adjusted P values.
-- DEG summaries use FDR <= 0.05 and absolute apeglm-shrunken log2 fold change
+- DEG summaries use FDR < 0.05 and absolute apeglm-shrunken log2 fold change
   at least 0.5, as defined once in `rnaseq_figure_config.R`.
 - Figure 6 reads all five packaged DE tables, validates their required columns
   and unique WBGene IDs, and calculates its ten directional DEG counts at render
@@ -118,15 +162,17 @@ The RNA-seq figures additionally require:
   positive `sma-9` heat-response genes under this criterion.
 - Figure 6 displays the interaction contrast and enrichment summaries; Supplementary Figure S13 contains the design/PCA overview, genotype- and heat-effect volcano plots, GO and WormCat enrichment, and GO-annotation-bias analyses.
 
-Supplementary Figure S13 page 9 is a documented historical exception. Its
-precomputed GO/CelEsT annotation-bias summaries were generated from DESeq2 MLE
-tables whose independent filtering was optimized at `alpha = 0.10`, while the
-current Figure 6 tables use `alpha = 0.05`. This accounts for page-9 counts of
-1,467/1,721 for `sma-9` versus N2 at heat and 3,925/1,947 for the `sma-9` heat
-response, versus 1,468/1,722 and 3,930/1,949 in Figure 6. N2 agrees at
-3,474/1,927. The page-9 counts and annotation percentages remain internally
-matched to their original `alpha = 0.10` gene sets; changing only the displayed
-denominators would make those percentages inconsistent.
+Supplementary Figure S13 page 9 now selects strong DE genes from the same five
+packaged DESeq2/apeglm result tables used by Figure 6 (`alpha = 0.05`, FDR <
+0.05, and absolute shrunken LFC at least 0.5). The page-9 summary is rebuilt by
+`rebuild_sfig13_page9_strong_de_summary.R`, which joins those selected genes to
+the frozen project-local GO/CelEsT annotation version and unshrunken Wald
+statistics in
+`RNAseq_data/go_annotation_bias/GO_CelEsT_gene_level_annotation_stat_input.csv`.
+The resulting counts therefore match Figure 6 exactly: 1,155/1,699 for
+`sma-9` versus N2 in control, 1,468/1,722 at heat, 3,474/1,927 for the N2 heat
+response, 3,930/1,949 for the `sma-9` heat response, and 24/6 for the omitted
+interaction contrast (down/up).
 
 ## Reproducibility boundary
 

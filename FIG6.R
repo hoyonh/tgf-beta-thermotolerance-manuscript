@@ -342,7 +342,7 @@ wormcat_bubble_legend_panel <- function(scale) {
          bg = c(col_neg, col_pos, "white", NA), col = c("grey30", "grey30", "grey55", "grey70"),
          cex = c(1.4, 1.4, 1.4, 0.9), lwd = c(0.7, 0.7, 0.7, 0.9))
   text(c(12, 12, 12, 12), c(5.6, 3.1, 0.6, -1.9),
-       c("down, FDR <= 0.05", "up, FDR <= 0.05", "present, not significant",
+       c("down, FDR < 0.05", "up, FDR < 0.05", "present, not significant",
          "zero overlapping genes"),
        adj = c(0, 0.5), cex = cex.legend)
   

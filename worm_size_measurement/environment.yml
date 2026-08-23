@@ -1,0 +1,15 @@
+name: omniposeworms-pub
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.9.23
+  - numpy=1.25.2
+  - scipy=1.9.3
+  - scikit-image=0.21.0
+  - opencv=4.12.0
+  - matplotlib
+  - pip
+  - pip:
+      - cellpose==2.2.2

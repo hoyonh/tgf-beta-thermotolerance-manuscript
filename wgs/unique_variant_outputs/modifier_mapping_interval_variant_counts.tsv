@@ -1,0 +1,4 @@
+strain	modifier	candidate_gene	chromosome	interval_start	interval_end	all_unique_vcf_calls	unique_calls_AF_ge_0.80	high_impact_AF_ge_0.80	moderate_impact_AF_ge_0.80	candidate_gene_rows_AF_ge_0.80
+DHL109	ldh101	rbm-17	IV	10269267	13037787	22	16	0	1	1
+DHL132	ldh102	dpy-18	III	10579270	11828116	1	1	1	0	1
+DHL161	ldh103	zip-3	II	13478360	15279421	4	2	0	0	0

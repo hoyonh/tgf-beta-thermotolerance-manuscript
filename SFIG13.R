@@ -779,7 +779,7 @@ mgp.y <- c(3, 0.3, 0)
     max_overlap <- max(prepped$overlap_up, prepped$overlap_down)
     cex_of  <- function(ov) cex_range[1] + diff(cex_range) * sqrt(ov / max_overlap)
     bin_of  <- function(p, palette) {
-      palette[pmin(findInterval(p, color_breaks, left.open = TRUE) + 1,
+      palette[pmin(findInterval(p, color_breaks) + 1,
                    length(palette))]
     }
     
@@ -796,8 +796,8 @@ mgp.y <- c(3, 0.3, 0)
     
     ## bubbles: up sub-column, then down sub-column, per comparison.
     ## Zero-overlap cells get an explicit gray x (not a dot) -- same
-    ## "absent" convention used in the CelEsT cross-method matrix (page 9)
-    ## and now in Fig 5 Panel C, rather than a minimum-size, palest-tier dot
+    ## "absent" convention used in the historical CelEsT cross-method matrix
+    ## and current Figure 6 panel C, rather than a minimum-size, palest-tier dot
     ## that reads as "tested, not significant" when there was really nothing
     ## to test.
     for (j in seq_len(n_cp)) {
@@ -876,9 +876,9 @@ mgp.y <- c(3, 0.3, 0)
                    down_palette = down_palette, cex_range = cex_range))
   }
   
-  ## Formats FDR-bin labels like "<= 1e-20" as a real exponent ("<= 10^-20")
+  ## Formats FDR-bin labels like "< 1e-20" as a real exponent ("< 10^-20")
   ## for plotting with text()/mtext(); labels that aren't in scientific
-  ## notation (e.g. "<= 0.05", "NS") pass through unchanged. Returns an
+  ## notation (e.g. "< 0.05", "NS") pass through unchanged. Returns an
   ## expression() vector, since that's what plotmath needs to draw the
   ## superscript.
   .format_fdr_labels <- function(labels) {
@@ -886,7 +886,7 @@ mgp.y <- c(3, 0.3, 0)
       m <- regmatches(s, regexec("1e-([0-9]+)", s))[[1]]
       if (length(m) == 2) {
         e <- as.numeric(m[2])
-        bquote("" <= 10^.(-e))
+        bquote("" < 10^.(-e))
       } else {
         bquote(.(s))
       }
@@ -895,7 +895,7 @@ mgp.y <- c(3, 0.3, 0)
   
   wormcat_legend_panel <- function(scale,
                                    overlap_values = c(10, 100, 500, 1500),
-                                   color_labels = c("<= 1e-20", "<= 1e-10", "<= 1e-5", "<= 0.05", "NS"),
+                                   color_labels = c("< 1e-20", "< 1e-10", "< 1e-5", "< 0.05", "NS"),
                                    cex_label = 0.7) {
     
     stopifnot(length(color_labels) == length(scale$up_palette))
@@ -1226,15 +1226,15 @@ mgp.y <- c(3, 0.3, 0)
        labels = pagetitles[page_number])
   
   draw_go_tail(conds_show = c("sma9_vs_N2_control","sma9_vs_N2_heat"), title_txt = "")
-  mtext("Strong-DE tail: genotype contrasts (|LFC| >= 0.5, FDR <= 0.05)", side = 3, font = 2, cex = cex.text, line = 1.0)
+  mtext("Strong-DE tail: genotype contrasts (|LFC| >= 0.5, FDR < 0.05)", side = 3, font = 2, cex = cex.text, line = 1.0)
   
   draw_go_tail(conds_show = c("heat_vs_control_N2","heat_vs_control_sma9"), title_txt = "",
                show_legend = FALSE, bottom_mar = 5.1)
-  mtext("Strong-DE tail: heat-response contrasts (|LFC| >= 0.5, FDR <= 0.05)", side = 3, font = 2, cex = cex.text, line = 1.0)
+  mtext("Strong-DE tail: heat-response contrasts (|LFC| >= 0.5, FDR < 0.05)", side = 3, font = 2, cex = cex.text, line = 1.0)
   
   mtext("Interaction contrast omitted (24 negative- and 6 positive-interaction genes met the |LFC| >= 0.5 threshold)",
         side = 1, line = 2.8, cex = cex.legend, font = 2, xpd = NA, adj = 0.5)
-  mtext("Page 9 uses the original GO/CelEsT summaries (DESeq2 independent filtering at alpha = 0.10); Figure 6 uses alpha = 0.05.",
+  mtext("Page 9 and Figure 6 use the same DESeq2 result universe (independent filtering at alpha = 0.05).",
         side = 1, line = 3.8, cex = 0.55, xpd = NA, adj = 0.5)
   
   dev.off(pdf_device)

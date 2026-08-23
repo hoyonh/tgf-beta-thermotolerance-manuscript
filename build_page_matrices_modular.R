@@ -9,7 +9,7 @@
 ##     of v4_S12_GO.R is unchanged
 ##
 ## Algorithm (per focal contrast):
-##   1. Retain terms with padj <= fdr_cut
+##   1. Retain terms with padj < fdr_cut
 ##   2. Build leading-edge gene incidence matrix
 ##   3. Connect pairs with Jaccard >= jaccard_thr AND overlap >= min_overlap
 ##   4. Connected components = modules; founder = lowest padj in module
@@ -174,7 +174,7 @@ build_page_matrices_modular <- function(
     df_sig <- df_sig[order(df_sig$padj, -abs(df_sig$NES), df_sig$GO_ID), ]
     
     if (nrow(df_sig) == 0) {
-      message("No significant terms in ", fc, " at FDR <= ", fdr_cut)
+      message("No significant terms in ", fc, " at FDR < ", fdr_cut)
       founder_ids_per_contrast[[fc]] <- character(0)
       next
     }

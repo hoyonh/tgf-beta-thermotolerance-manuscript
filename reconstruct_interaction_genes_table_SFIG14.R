@@ -12,7 +12,6 @@ script_directory <- function() {
 }
 
 script_dir <- script_directory()
-project_dir <- normalizePath(file.path(script_dir, ".."))
 
 input_paths <- list(
   interaction = file.path(
@@ -28,10 +27,10 @@ input_paths <- list(
     "DE_107_heat_vs_control_apeglm.csv"
   ),
   annotation_master = file.path(
-    project_dir, "RNAseq", "GO_CelEsT_supplement_data4",
-    "GO_CelEsT_gene_level_master.csv"
+    script_dir, "RNAseq_data", "go_annotation_bias",
+    "GO_CelEsT_gene_level_annotation_stat_input.csv"
   ),
-  historical_reference = file.path(project_dir, "interaction_genes_annotated2.csv")
+  historical_reference = file.path(script_dir, "interaction_genes_annotated2.csv")
 )
 
 missing_inputs <- names(input_paths)[!file.exists(unlist(input_paths))]
@@ -162,7 +161,7 @@ annotation <- read.csv(
   stringsAsFactors = FALSE,
   check.names = FALSE
 )
-required_annotation <- c("WBGene", "Symbol", "has_GOBP", "in_CelEsT")
+required_annotation <- c("WBGene", "has_GOBP", "in_CelEsT")
 missing_annotation <- setdiff(required_annotation, names(annotation))
 if (length(missing_annotation)) {
   stop("Annotation master missing column(s): ",
