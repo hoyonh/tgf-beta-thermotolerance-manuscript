@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these data or analysis scripts, please cite this repository and the associated manuscript."
+title: "Branch-specific and context-dependent effects of TGF-beta signaling on acute thermotolerance in Caenorhabditis elegans: data and analysis code"
+type: software
+authors:
+  - family-names: Hwang
+    given-names: Ho-Yon
+    affiliation: "Department of Biological Sciences, Sungkyunkwan University"
+  - family-names: Lee
+    given-names: Daehan
+    affiliation: "Department of Biological Sciences, Sungkyunkwan University"
+repository-code: "https://github.com/hoyonh/tgf-beta-thermotolerance-manuscript"
+keywords:
+  - Caenorhabditis elegans
+  - TGF-beta signaling
+  - thermotolerance
+  - RNA-seq
+  - whole-genome sequencing
