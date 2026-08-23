@@ -1,0 +1,70 @@
+# RNA-seq analysis-ready inputs
+
+The `data/rnaseq/` directory contains the processed inputs required for Main
+Figure 6, Supplementary Figure S13, and Supplementary Table S3.
+
+## Differential-expression contrasts
+
+`differential_expression/` contains five annotated DESeq2 result tables with
+apeglm-shrunken log2 fold changes and DESeq2 adjusted P values:
+
+1. DHL107 `sma-9(wk55)` versus N2 under control conditions;
+2. DHL107 `sma-9(wk55)` versus N2 after heat;
+3. heat versus control in N2;
+4. heat versus control in DHL107 `sma-9(wk55)`; and
+5. the strain-by-heat interaction, defined as the `sma-9` heat response minus
+   the N2 heat response.
+
+The result tables were generated with DESeq2 independent filtering at
+`alpha = 0.05`. Figure-level DEG summaries use adjusted P value `< 0.05` and
+absolute apeglm-shrunken log2 fold change `>= 0.5`.
+
+## Other RNA-seq inputs
+
+- `pca/`: raw and batch-adjusted PCA scores and the saved variance-stabilized
+  expression object `vsd.rds`.
+- `go_enrichment/`: complete GO Biological Process GSEA tables for all five
+  contrasts.
+- `wormcat_enrichment/`: WormCat Category 1 enrichment results for up- and
+  down-regulated genes in all five contrasts.
+- `go_representatives/`: representative GO terms displayed in Figure S13.
+- `plotting_metadata/`: manually curated PCA and interaction-volcano labels.
+- `annotations/interaction_gene_annotations.csv`: frozen gene symbols,
+  descriptions, GO:BP terms, and WormCat categories used for Table S3.
+
+## GO annotation-bias inputs
+
+`go_annotation_bias/` contains GO-only inputs for Figure S13 pages 8–9:
+
+- `gene_level_go_annotation_and_wald_statistics.csv`: gene-level GO annotation
+  indicators/counts and unshrunken Wald statistics for the five contrasts.
+- `go_rank_bin_summary.csv`: GO annotation coverage across Wald-statistic bins.
+- `go_coverage_models.csv`: expression/stat-adjusted GO coverage models.
+- `go_depth_models.csv`: adjusted GO:BP annotation-depth models.
+- `strong_de_go_summary.csv`: GO annotation summaries for strong DE genes.
+
+The strong-DE summary is rebuilt by
+`scripts/data_processing/build_sfig13_go_annotation_summary.R`. Its down/up
+counts are:
+
+| Contrast | Down / up |
+|---|---:|
+| `sma-9` versus N2, control | 1,155 / 1,699 |
+| `sma-9` versus N2, heat | 1,468 / 1,722 |
+| heat versus control, N2 | 3,474 / 1,927 |
+| heat versus control, `sma-9` | 3,930 / 1,949 |
+| strain-by-heat interaction | 24 / 6 |
+
+These counts and the corresponding GO percentages use the same gene universe
+as Figure 6.
+
+## Supplementary Table S3
+
+`scripts/tables/build_table_s3_interaction_genes.R` reads the interaction and
+strain-specific heat-response DE tables directly, then joins the frozen project
+annotations. Table S3 includes genes with interaction adjusted P value `< 0.05`
+and absolute apeglm-shrunken interaction log2 fold change `>= 0.25`. The
+canonical output is
+`outputs/supplementary_tables/Table_S3_interaction_genes.tsv`.
+
+Raw RNA-seq data are available from GEO under accession `GSE338100`.

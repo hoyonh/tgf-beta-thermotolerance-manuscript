@@ -1,179 +1,120 @@
-# TGF-beta thermotolerance manuscript: combined modifiers and RNA-seq figure package
+# TGF-beta signaling and thermotolerance in *Caenorhabditis elegans*
 
-## Scope and status
+This repository contains analysis-ready data, code, and reference outputs for
+the manuscript “Branch-specific and context-dependent effects of TGF-beta
+signaling on acute thermotolerance in *Caenorhabditis elegans*.”
 
-This is the combined, self-contained figure-generation package for the manuscript version that retains the modifier analyses and adds the revised RNA-seq section.
+The repository reproduces Main Figures 1–6, the data-driven pages of
+Supplementary Figures S1–S13, Supplementary Table S3, and the processed
+whole-genome variant tables. Figure S5 page 4 is a separately prepared genomic
+context schematic and is not generated programmatically here.
 
-It reproduces:
+## Repository layout
 
-- Main Figures 1–6; and
-- the data-driven pages of Supplementary Figures S1–S13.
+- `data/phenotypes/`: plate-level thermotolerance and individual-animal L4
+  body-size data.
+- `data/plotting_metadata/`: genotype labels, colors, symbols, and related
+  plotting metadata.
+- `data/rnaseq/`: differential-expression, PCA, GO, WormCat, annotation, and
+  figure-label inputs. See `docs/rnaseq.md`.
+- `data/wgs/annotated_vcfs/`: processed SnpEff-annotated small-variant VCFs.
+- `scripts/figures/`: main and supplementary figure builders.
+- `scripts/common/`: shared R functions and RNA-seq figure preparation code.
+- `scripts/tables/`: Supplementary Table S3 builder.
+- `scripts/data_processing/`: builder for the Figure S13 GO annotation summary.
+- `scripts/wgs/`: processed variant-table builder.
+- `scripts/worm_size/`: Cellpose-based L4 body-size measurement program.
+- `outputs/figures/`: reference main and supplementary figure PDFs.
+- `outputs/supplementary_tables/`: canonical manuscript-facing Table S3 TSV.
+- `outputs/wgs/`: genome-wide and mapped-region variant tables.
+- `environments/`: software environment definitions.
+- `docs/`: focused RNA-seq, WGS, and body-size workflow documentation.
 
-Figures 1–5 and Supplementary Figures S1–S12 were copied without analytical changes from the authoritative Aug 4/5 submission package in `with_modifiers/Supplementary_Data/thermotolerance_L4size_analysis/`. See `README_TGFbeta_data_and_scripts.md` for detailed documentation of those figures.
+## Reproducing manuscript outputs
 
-The RNA-seq additions are based on the active manuscript scripts:
-
-- `with_modifiers/FIG6_0821.R`, adapted here as `FIG6.R`; and
-- `with_modifiers/SFIG13_0822_nonrender.R`, adapted here as `SFIG13.R`.
-
-The adaptations replace machine-specific absolute paths with package-relative paths, give the outputs stable manuscript filenames, and keep intermediate RNA-seq graphics inside this package. They do not rerun or alter the upstream DESeq2 analysis.
-
-## Directory contents
-
-### Figure scripts
-
-- `FIG1.R` through `FIG6.R`: Main Figures 1–6.
-- `SFIG1.R` through `SFIG13.R`: Supplementary Figures S1–S13, subject to the separately prepared Figure S5 genomic-context schematic described in `README_TGFbeta_data_and_scripts.md`.
-
-### Shared code
-
-- `plot_functions_2026Jul15.R`: shared plotting and statistical functions.
-- `rnaseq_figure_config.R`: shared RNA-seq significance settings used by
-  Figures 6 and S13.
-- `get_subset_TGFbeta_data.R`: modifier-analysis data loader.
-- `prep_rnaseq_2026Aug22_zeroFDR.R`: loads and prepares the supplied RNA-seq result, PCA, GO, and annotation objects used by Supplementary Figure S13. This dated package-only version retains adjusted P values that underflowed to zero when plotting and counting significant genes; the historical root-level `prep_rnaseq_06Jul.R` remains unchanged.
-- `build_page_matrices_modular.R` and `base_heatmap_NES_trimmed2.R`: RNA-seq enrichment-matrix and heatmap helpers.
-
-### Input data
-
-- The top-level CSV files supply the modifier and thermotolerance analyses.
-- `RNAseq_data/` contains the analysis-ready RNA-seq inputs required by `FIG6.R` and `SFIG13.R`. See `RNAseq_data/README.md` for their organization and provenance.
-- `wgs/` contains the four processed, SnpEff-annotated small-variant VCFs,
-  the base-R script used to identify strain-specific variants, and the
-  resulting genome-wide and mapped-region tables. See `wgs/README_wgs.md`.
-- `worm_size_measurement/` contains the Cellpose-based L4 body-size
-  measurement script, its Conda environment, and usage documentation.
-
-### Manuscript-facing supplementary table
-
-- `build_interaction_genes_manuscript_table.R` combines the frozen interaction
-  results and project annotations to generate
-  `interaction_genes_manuscript_table_annotated.tsv`, the current Table S3
-  candidate, together with its reference PDF.
-- `rebuild_sfig13_page9_strong_de_summary.R` regenerates the strong-DE
-  annotation summary used on Supplementary Figure S13 page 9.
-
-### Historical interaction-table reconstruction
-
-- `reconstruct_interaction_genes_table_SFIG14.R` and the files named
-  `interaction_genes_table_*` preserve the historical 32-gene table
-  reconstruction at interaction FDR < 0.05 and absolute apeglm interaction LFC
-  at least 0.25. The `with_CelEsT` versions are archival only; CelEsT is not
-  part of the current manuscript-facing Table S3.
-
-### Reference output
-
-- `figure_outputs/` contains the reference PDFs.
-- `figure_outputs/rnaseq_intermediate/` receives four temporary volcano-point PNG files when `SFIG13.R` is run. These files are used to rasterize the dense point layers while retaining vector text and labels in the PDF.
-
-## Running the scripts
-
-Run scripts from this package directory so that relative paths resolve correctly. Use a separate R session for each figure.
+Run all commands from the repository root, using a separate R session for each
+figure. For example:
 
 ```bash
-cd with_modifiers_and_RNAseq
-Rscript FIG6.R
-Rscript SFIG13.R
+Rscript scripts/figures/main/FIG1.R
+Rscript scripts/figures/main/FIG6.R
+Rscript scripts/figures/supplementary/SFIG1.R
+Rscript scripts/figures/supplementary/SFIG13.R
 ```
 
-For an interactive, troubleshooting-oriented Supplementary Figure 13 run,
-source the script and call its renderer with debug mode enabled:
+The complete figure sets are `FIG1.R` through `FIG6.R` and `SFIG1.R` through
+`SFIG13.R` in their respective directories.
+
+Rebuild Supplementary Table S3 and the Figure S13 page-9 GO summary with:
+
+```bash
+Rscript scripts/tables/build_table_s3_interaction_genes.R
+Rscript scripts/data_processing/build_sfig13_go_annotation_summary.R
+```
+
+Rebuild the processed WGS tables with:
+
+```bash
+Rscript scripts/wgs/collect_modifier_unique_variants.R
+```
+
+The ordinary Figure S13 builder closes its PDF device safely if batch rendering
+fails. For interactive troubleshooting, debug mode reports the current page and
+leaves the graphics device open at the point of failure:
 
 ```r
-source("SFIG13.R")
+source("scripts/figures/supplementary/SFIG13.R")
 render_SFIG13(debug = TRUE)
 ```
 
-Debug mode reports the title of each page before drawing it. If an error occurs,
-the PDF graphics device is deliberately left open so that the current device and
-partially rendered figure can be inspected; close it manually with `dev.off()`
-after troubleshooting. A command-line debug run is also available as
-`Rscript SFIG13.R --debug`, although an Rscript process exits after an error and
-therefore cannot preserve an interactive graphics device.
-
-The ordinary `Rscript SFIG13.R` batch run uses guarded cleanup for its own PDF
-device if rendering fails. It does not close unrelated graphics devices.
-
-The RNA-seq scripts write:
-
-```text
-figure_outputs/FIG6.pdf
-figure_outputs/SFIG13.pdf
-```
-
-The existing Figure 1–5 and Supplementary Figure S1–S12 scripts are run in the same way. For example:
-
-```bash
-Rscript FIG1.R
-Rscript SFIG1.R
-```
-
-Rebuild the manuscript-facing interaction-gene table and the Supplementary
-Figure S13 page-9 source table with:
-
-```bash
-Rscript build_interaction_genes_manuscript_table.R
-Rscript rebuild_sfig13_page9_strong_de_summary.R
-```
-
-Rebuild the WGS strain-specific and mapped-region variant tables with:
-
-```bash
-cd wgs
-Rscript collect_modifier_unique_variants.R
-```
-
-Instructions for constructing the Python environment and running the L4
-body-size measurement script are in `worm_size_measurement/README.md`.
-
-Thermotolerance point jitter is deterministic by default. Within each heat-shock
-duration and plotted group, points are spaced evenly and ordered by assay `date`.
-This encodes date order, but not the elapsed distance between dates. Pass
-`jitter_by = "random"` to `plot_thermo()` only when conventional random jitter is
-specifically desired.
+Close a preserved debugging device manually with `dev.off()` when finished.
 
 ## Software requirements
 
-The package requires R with Cairo PDF support. Requirements for Figures 1–5 and Supplementary Figures S1–S12 are documented in `README_TGFbeta_data_and_scripts.md`.
+The figure scripts require R with Cairo PDF support. Figures 1–5 and S1–S12 use
+base R graphics with `dplyr`, `brglm`, `png`, and `jpeg`. The RNA-seq figures
+additionally require `SummarizedExperiment`, `DESeq2`, `AnnotationDbi`,
+`org.Ce.eg.db`, `Matrix`, and `igraph`.
 
-The RNA-seq figures additionally require:
+The WGS table builder uses base R only. The body-size environment and usage are
+documented in `environments/worm_size_cellpose.yml` and
+`docs/worm_size_measurement.md`.
 
-- `SummarizedExperiment`
-- `DESeq2`
-- `dplyr`
-- `AnnotationDbi`
-- `org.Ce.eg.db`
-- `Matrix`
-- `igraph`
-- `png`
+## Analysis conventions
 
-The WGS table builder uses base R only. The body-size measurement environment
-is specified separately in `worm_size_measurement/environment.yml` and uses
-Python 3.9 with Cellpose 2.2.2.
+- Each row of `data/phenotypes/thermotolerance.csv` represents one assay plate.
+  Records are retained when the recorded total is at least 15 and `note` is not
+  exactly `10 total`.
+- Thermotolerance survival is calculated as `alive / (alive + dead)`; animals
+  recorded as ruptured, missing, or in other censored categories are excluded
+  from that denominator.
+- Normalized area under the survival curve is calculated by trapezoidal
+  integration of mean survival divided by the elapsed time interval. Bootstrap
+  confidence intervals use 2,000 resamples and a fixed seed of 1.
+- Each row of `data/phenotypes/l4_body_size.csv` represents one reviewed imaged
+  animal; `length` and `width` are the final calibrated measurements in
+  micrometers.
+- Thermotolerance point placement is deterministic. Within each duration and
+  plotted group, points are ordered by assay date and spaced evenly.
+- RNA-seq figure DEG summaries use FDR `< 0.05` and absolute
+  apeglm-shrunken log2 fold change `>= 0.5`.
+- The strain-by-heat interaction is the DHL107 `sma-9(wk55)` heat response
+  minus the N2 heat response.
+- Table S3 uses interaction FDR `< 0.05` and absolute apeglm-shrunken
+  interaction log2 fold change `>= 0.25`.
+- Figure S13 page 9 selects genes from the same five DE tables and thresholds
+  used for the Figure 6 DEG counts.
 
-## RNA-seq analysis conventions represented in these figures
+Additional figure-specific filters are explicit in the figure code. RNA-seq
+conventions and input provenance are described in `docs/rnaseq.md`.
 
-- The supplied differential-expression tables contain apeglm-shrunken log2 fold changes and DESeq2 adjusted P values.
-- DEG summaries use FDR < 0.05 and absolute apeglm-shrunken log2 fold change
-  at least 0.5, as defined once in `rnaseq_figure_config.R`.
-- Figure 6 reads all five packaged DE tables, validates their required columns
-  and unique WBGene IDs, and calculates its ten directional DEG counts at render
-  time. The current inputs yield 1,927 positive N2 heat-response genes and 1,949
-  positive `sma-9` heat-response genes under this criterion.
-- Figure 6 displays the interaction contrast and enrichment summaries; Supplementary Figure S13 contains the design/PCA overview, genotype- and heat-effect volcano plots, GO and WormCat enrichment, and GO-annotation-bias analyses.
+## Reproducibility boundary and accessions
 
-Supplementary Figure S13 page 9 now selects strong DE genes from the same five
-packaged DESeq2/apeglm result tables used by Figure 6 (`alpha = 0.05`, FDR <
-0.05, and absolute shrunken LFC at least 0.5). The page-9 summary is rebuilt by
-`rebuild_sfig13_page9_strong_de_summary.R`, which joins those selected genes to
-the frozen project-local GO/CelEsT annotation version and unshrunken Wald
-statistics in
-`RNAseq_data/go_annotation_bias/GO_CelEsT_gene_level_annotation_stat_input.csv`.
-The resulting counts therefore match Figure 6 exactly: 1,155/1,699 for
-`sma-9` versus N2 in control, 1,468/1,722 at heat, 3,474/1,927 for the N2 heat
-response, 3,930/1,949 for the `sma-9` heat response, and 24/6 for the omitted
-interaction contrast (down/up).
+The repository starts from analysis-ready phenotype data, processed variant
+calls, and processed RNA-seq results. It does not contain raw microscopy images,
+raw sequencing reads, read alignment, count generation, or the complete
+upstream DESeq2 fitting workflow.
 
-## Reproducibility boundary
-
-This package is self-contained for reproducing the manuscript figures from the supplied analysis-ready data. It does not include raw sequencing reads, read alignment, count generation, or the complete upstream DESeq2 fitting workflow. Those upstream steps are outside the scope of these figure-generation scripts.
+Whole-genome sequencing reads are available under NCBI BioProject
+`PRJNA1496814`. Raw RNA-seq data are available from GEO under accession
+`GSE338100`.
