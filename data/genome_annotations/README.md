@@ -1,8 +1,9 @@
 # Figure S5 page-4 annotation subset
 
-`SFIG5_page4_WS298_gene_models.tsv` contains the 86 WormBase WS298 annotation
-records needed to draw the three gene-model panels on Figure S5 page 4. It was
-selected directly from `WS298_cache.rds` (SHA-256
+[`SFIG5_page4_WS298_gene_models.tsv`](SFIG5_page4_WS298_gene_models.tsv)
+contains the 86 WormBase WS298 annotation records needed to draw the three
+gene-model panels on Figure S5 page 4. It was selected directly from
+`WS298_cache.rds` (SHA-256
 `61e1d514d4aef72ac4bff782400005bb496d12b4e6f6552688790c9987c7d676`), a
 537,077-record parsed cache made from the WormBase-source records in
 `c_elegans.PRJNA13758.WS298.annotations.gff3.gz` (SHA-256
@@ -19,6 +20,11 @@ The nine retained fields are exactly those required by the gene-model plotting
 code: chromosome, feature type, start, end, strand, gene identifier, transcript
 identifier, gene name, and gene biotype. Coordinates and annotation values were
 not recalculated or updated from an external database.
+
+The full `WS298_cache.rds` and WS298 GFF3 are not included. The repository
+instead contains the exact minimal historical annotation subset required by
+the current [SFIG5 builder](../../scripts/figures/supplementary/SFIG5.R) to
+reproduce page 4 of the [four-page SFIG5 PDF](../../outputs/figures/supplementary/SFIG5.pdf).
 
 The regenerated four-page `SFIG5.pdf` uses the repository's current
 deterministic plotting functions. Its pages 1–3 therefore differ slightly at

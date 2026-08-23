@@ -9,28 +9,31 @@ Supplementary Table S3, and the processed whole-genome variant tables.
 
 ## Repository layout
 
-- `data/phenotypes/`: plate-level thermotolerance and individual-animal L4
+- [`data/phenotypes/`](data/phenotypes/): plate-level thermotolerance and individual-animal L4
   body-size data.
-- `data/plotting_metadata/`: genotype labels, colors, symbols, and related
+- [`data/plotting_metadata/`](data/plotting_metadata/): genotype labels, colors, symbols, and related
   plotting metadata.
-- `data/genome_annotations/`: a minimal WormBase WS298 annotation subset used
+- [`data/genome_annotations/`](data/genome_annotations/): a minimal WormBase WS298 annotation subset used
   to reproduce the three gene-model panels on Figure S5 page 4. The subset was
   derived without coordinate or annotation changes from the larger WS298
   annotation cache and contains only the records and fields used by that page.
-- `data/rnaseq/`: differential-expression, PCA, GO, WormCat, annotation, and
-  figure-label inputs. See `docs/rnaseq.md`.
-- `data/wgs/annotated_vcfs/`: processed SnpEff-annotated small-variant VCFs.
-- `scripts/figures/`: main and supplementary figure builders.
-- `scripts/common/`: shared R functions and RNA-seq figure preparation code.
-- `scripts/tables/`: Supplementary Table S3 builder.
-- `scripts/data_processing/`: builder for the Figure S13 GO annotation summary.
-- `scripts/wgs/`: processed variant-table builder.
-- `scripts/worm_size/`: Cellpose-based L4 body-size measurement program.
-- `outputs/figures/`: reference main and supplementary figure PDFs.
-- `outputs/supplementary_tables/`: canonical manuscript-facing Table S3 TSV.
-- `outputs/wgs/`: genome-wide and mapped-region variant tables.
-- `environments/`: software environment definitions.
-- `docs/`: focused RNA-seq, WGS, and body-size workflow documentation.
+  See the [Figure S5 annotation-subset documentation](data/genome_annotations/README.md).
+- [`data/rnaseq/`](data/rnaseq/): differential-expression, PCA, GO, WormCat,
+  annotation, and figure-label inputs. See the [RNA-seq documentation](docs/rnaseq.md).
+- [`data/wgs/annotated_vcfs/`](data/wgs/annotated_vcfs/): processed
+  SnpEff-annotated small-variant VCFs. See the [WGS documentation](docs/wgs.md).
+- [`scripts/figures/`](scripts/figures/): main and supplementary figure builders.
+- [`scripts/common/`](scripts/common/): shared R functions and RNA-seq figure preparation code.
+- [`scripts/tables/`](scripts/tables/): Supplementary Table S3 builder.
+- [`scripts/data_processing/`](scripts/data_processing/): builder for the Figure S13 GO annotation summary.
+- [`scripts/wgs/`](scripts/wgs/): processed variant-table builder.
+- [`scripts/worm_size/`](scripts/worm_size/): Cellpose-based L4 body-size measurement program.
+- [`outputs/figures/`](outputs/figures/): reference main and supplementary figure PDFs.
+- [`outputs/supplementary_tables/`](outputs/supplementary_tables/): canonical manuscript-facing Table S3 TSV.
+- [`outputs/wgs/`](outputs/wgs/): genome-wide and mapped-region variant tables.
+- [`environments/`](environments/): software environment definitions.
+- [`docs/`](docs/): focused RNA-seq, WGS, and
+  [body-size workflow](docs/worm_size_measurement.md) documentation.
 
 ## Reproducing manuscript outputs
 
@@ -46,6 +49,11 @@ Rscript scripts/figures/supplementary/SFIG13.R
 
 The complete figure sets are `FIG1.R` through `FIG6.R` and `SFIG1.R` through
 `SFIG13.R` in their respective directories.
+
+Key manuscript-facing outputs include [Figure 6](outputs/figures/main/FIG6.pdf),
+[Figure S5](outputs/figures/supplementary/SFIG5.pdf),
+[Figure S13](outputs/figures/supplementary/SFIG13.pdf), and
+[Table S3](outputs/supplementary_tables/Table_S3_interaction_genes.tsv).
 
 Rebuild Supplementary Table S3 and the Figure S13 page-9 GO summary with:
 
@@ -79,8 +87,8 @@ additionally require `SummarizedExperiment`, `DESeq2`, `AnnotationDbi`,
 `org.Ce.eg.db`, `Matrix`, and `igraph`.
 
 The WGS table builder uses base R only. The body-size environment and usage are
-documented in `environments/worm_size_cellpose.yml` and
-`docs/worm_size_measurement.md`.
+documented in [`environments/worm_size_cellpose.yml`](environments/worm_size_cellpose.yml)
+and the [worm-size measurement documentation](docs/worm_size_measurement.md).
 
 ## Analysis conventions
 

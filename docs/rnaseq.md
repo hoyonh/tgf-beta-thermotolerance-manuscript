@@ -19,6 +19,18 @@ The result tables were generated with DESeq2 independent filtering at
 `alpha = 0.05`. Figure-level DEG summaries use adjusted P value `< 0.05` and
 absolute apeglm-shrunken log2 fold change `>= 0.5`.
 
+In these filenames, `107` denotes strain DHL107 carrying `sma-9(wk55)`; it is
+not a numerical contrast identifier. The principal result files map to the
+biological contrasts as follows:
+
+| Result file | Contrast class | Biological contrast |
+|---|---|---|
+| [`DE_baseline_107_vs_N2_control_apeglm.csv`](../data/rnaseq/differential_expression/DE_baseline_107_vs_N2_control_apeglm.csv) | Baseline strain | DHL107 `sma-9(wk55)` versus N2 under control conditions |
+| [`DE_107_vs_N2_at_heat_apeglm.csv`](../data/rnaseq/differential_expression/DE_107_vs_N2_at_heat_apeglm.csv) | Strain after heat | DHL107 `sma-9(wk55)` versus N2 after heat |
+| [`DE_N2_heat_vs_control_apeglm.csv`](../data/rnaseq/differential_expression/DE_N2_heat_vs_control_apeglm.csv) | N2 heat response | Heat versus control in N2 |
+| [`DE_107_heat_vs_control_apeglm.csv`](../data/rnaseq/differential_expression/DE_107_heat_vs_control_apeglm.csv) | `sma-9` heat response | Heat versus control in DHL107 `sma-9(wk55)` |
+| [`DE_interaction_(107-N2)_diff_in_heat_effect_apeglm.csv`](../data/rnaseq/differential_expression/DE_interaction_%28107-N2%29_diff_in_heat_effect_apeglm.csv) | Strain-by-heat interaction | DHL107 `sma-9(wk55)` heat response minus the N2 heat response |
+
 ## Other RNA-seq inputs
 
 - `pca/`: raw and batch-adjusted PCA scores and the saved variance-stabilized
