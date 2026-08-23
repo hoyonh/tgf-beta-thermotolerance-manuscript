@@ -4,10 +4,8 @@ This repository contains analysis-ready data, code, and reference outputs for
 the manuscript “Branch-specific and context-dependent effects of TGF-beta
 signaling on acute thermotolerance in *Caenorhabditis elegans*.”
 
-The repository reproduces Main Figures 1–6, the data-driven pages of
-Supplementary Figures S1–S13, Supplementary Table S3, and the processed
-whole-genome variant tables. Figure S5 page 4 is a separately prepared genomic
-context schematic and is not generated programmatically here.
+The repository reproduces Main Figures 1–6, Supplementary Figures S1–S13,
+Supplementary Table S3, and the processed whole-genome variant tables.
 
 ## Repository layout
 
@@ -15,6 +13,10 @@ context schematic and is not generated programmatically here.
   body-size data.
 - `data/plotting_metadata/`: genotype labels, colors, symbols, and related
   plotting metadata.
+- `data/genome_annotations/`: a minimal WormBase WS298 annotation subset used
+  to reproduce the three gene-model panels on Figure S5 page 4. The subset was
+  derived without coordinate or annotation changes from the larger WS298
+  annotation cache and contains only the records and fields used by that page.
 - `data/rnaseq/`: differential-expression, PCA, GO, WormCat, annotation, and
   figure-label inputs. See `docs/rnaseq.md`.
 - `data/wgs/annotated_vcfs/`: processed SnpEff-annotated small-variant VCFs.

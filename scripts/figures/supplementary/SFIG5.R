@@ -1,5 +1,30 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genome_figure_maker.R")
+
+annotation_path <- file.path(
+  "data", "genome_annotations", "SFIG5_page4_WS298_gene_models.tsv"
+)
+gtf <- read.delim(
+  annotation_path,
+  stringsAsFactors = FALSE,
+  check.names = FALSE,
+  na.strings = "NA"
+)
+required_annotation_columns <- c(
+  "seqname", "feature", "start", "end", "strand", "gene_id",
+  "transcript_id", "gene_name", "gene_biotype"
+)
+if (!identical(names(gtf), required_annotation_columns)) {
+  stop(
+    "Unexpected SFIG5 page-4 annotation columns in ", annotation_path,
+    ". Expected: ", paste(required_annotation_columns, collapse = ", ")
+  )
+}
+if (nrow(gtf) != 86L) {
+  stop("Unexpected SFIG5 page-4 annotation record count: ", nrow(gtf), " (expected 86).")
+}
+class(gtf) <- c("gfm_gtf", "data.frame")
 
 outdir <- normalizePath("outputs/figures/supplementary", mustWork = FALSE)
 cairo_pdf(file.path(outdir, "SFIG5.pdf"), width = 7.2, height = 7.2 + 0.4) # 10 x 7.5 for slides
@@ -773,5 +798,81 @@ plot_auc_single(data, genotypes = strains, labels = labels, category_col = "stra
                 error_bar_height = 0.18, xlab = FALSE)
 
 ###
+
+layout(mat = matrix(c(1,2,3,4), ncol = 1, byrow = FALSE), heights = c(0.4, 1.5, 1.5, 4.2))
+base_par()
+
+par(mar = c(0,0,0,0)) #  c(bottom,left,top,right)
+plot.new()
+text(x = -0.03, y = 0.7, cex = par("cex.main"), adj = 0, xpd = NA,
+     labels = figtitle)
+text(x = -0.03, y = 0.2, cex = par("cex.main"), adj = 0, xpd = NA,
+     labels = pagetitles[page_number])
+page_number <- page_number + 1
+
+par(mar = c(0.5, 0, 0.5, 0)) #  c(bottom,left,top,right)
+
+g1 <- genes_from_gtf(gtf, gene_names = c("rbm-17"),
+                     y_offsets = c("sre-44"    = -0.9,
+                                   "W07G1.8"    = -1.6),
+                     all_transcripts    = TRUE,
+                     transcript_spacing = -0.45,
+                     label_isoforms     = "first")
+
+p <- panel(genes = g1, scalebar = scalebar(),
+           mutations = list(point_mut("ldh101", 11638477)))
+
+plot_panel(p)
+
+text(11638477, 0.62, labels = "G→T A35S", cex = cex.text, xpd = NA)
+fig_label("A", font = 2, cex = 1.5)
+
+g1 <- genes_from_gtf(gtf, gene_names = c("dpy-18"),
+                     y_offsets = c("sre-44"    = -0.9,
+                                   "W07G1.8"    = -1.6),
+                     all_transcripts    = TRUE,
+                     transcript_spacing = -0.45,
+                     label_isoforms     = "first")
+
+p <- panel(genes = g1, scalebar = scalebar(),
+           mutations = list(point_mut("ldh102", 11374259)))
+
+plot_panel(p)
+
+text(11374259, 0.62, labels = "A→C Y449*", cex = cex.text, xpd = NA)
+fig_label("B", font = 2, cex = 1.5)
+
+par(mar = c(0, 0.1, 0, 0.1)) #  c(bottom,left,top,right)
+
+g1 <- genes_from_gtf(gtf, region = c("II", 13949500, 13962500),
+                     y_offsets = c("sre-44"    = -0.9,
+                                   "W07G1.8"    = -1.7),
+                     all_transcripts    = TRUE,
+                     transcript_spacing = -0.45,
+                     label_isoforms     = "first")
+
+di <- delins(
+  del_l = 13955349, del_r = 13956643,
+  rc_l  = 13956120, rc_r  = 13958465,
+  y_ref = -3.0,
+  y_mut = -4.5,
+  track_h = 0.35,
+  ttaa_brk_drop = 0.90
+)
+p <- panel(genes = g1, delins = list(di), scalebar = scalebar())
+
+plot_panel(p)
+
+text(x = (13949500 + 13962500)/2, y = 0.5, labels = expression(paste(italic("ldh103 = "),"II:g.13955349_13956643",
+                                                                     bold("delins"),
+                                                                     "[RC(II:13956120_13958465)TTAA]")),
+     cex = 0.7, col = "black", family = "mono", adj = 0.5)
+
+segments(13955349, -0.9, 13956643, -0.9, col = "#993C1D", lwd = 0.8)
+segments(13955349, -0.9, 13955349, -0.8, col = "#993C1D", lwd = 0.8)
+segments(13956643, -0.9, 13956643, -0.8, col = "#993C1D", lwd = 0.8)
+text((13955349+13956643)/2, -1.2, labels = expression("1,295 bp deleted"), col = "#993C1D", cex = cex.text)
+
+fig_label("C", font = 2, cex = 1.5)
 
 dev.off()
