@@ -319,28 +319,30 @@ select_volcano_labels <- function(res,
   x <- res[[lfc_col]]
   p <- res[[padj_col]]
   g <- res[[gene_col]]
-  # Preserve the manuscript's established automatic label selection: genes
-  # whose FDR underflowed to zero are plotted and counted above, but are not
-  # introduced as new labels here.
-  ok <- is.finite(x) & is.finite(p) & p > 0 & !is.na(g) & g != ""
+  # DESeq2 can report extremely small adjusted P values as exactly zero.
+  # Keep those genes eligible for labels, just as they are for plotted points.
+  ok <- is.finite(x) & is.finite(p) & p >= 0 & !is.na(g) & g != ""
   x <- x[ok]; p <- p[ok]; g <- g[ok]
   y <- neglog10_finite(p)
   
   sig_up <- p < fdr & x >=  lfc_thr
   sig_dn <- p < fdr & x <= -lfc_thr
   
-  pick <- function(mask, decreasing_lfc) {
+  pick <- function(mask) {
     if (!any(mask)) return(integer(0))
     idx <- which(mask)
     # top by |lfc|
     by_lfc <- idx[ order(abs(x[idx]), decreasing = TRUE)[seq_len(min(top_n_lfc, length(idx)))] ]
-    # top by FDR (smallest padj)
-    by_fdr <- idx[ order(p[idx],      decreasing = FALSE)[seq_len(min(top_n_fdr,  length(idx)))] ]
+    # Top by FDR (smallest padj). Resolve underflowed-zero ties
+    # deterministically by |LFC|, then gene name.
+    by_fdr <- idx[order(p[idx], -abs(x[idx]), g[idx])[
+      seq_len(min(top_n_fdr, length(idx)))
+    ]]
     union(by_lfc, by_fdr)
   }
   
-  idx_up <- pick(sig_up, TRUE)
-  idx_dn <- pick(sig_dn, FALSE)
+  idx_up <- pick(sig_up)
+  idx_dn <- pick(sig_dn)
   
   if (length(idx_up) == 0 && length(idx_dn) == 0) return(NULL)
   

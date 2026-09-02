@@ -23,7 +23,7 @@ par(mar = c(0,0,0,0))
 plot.new()
 text(x = -0.03, y = 0.8, cex = par("cex.main"), font = 2, adj = 0, 
      labels = 
-       expression(bold("Fig S10: Heat stress environment, culture history, and thermotolerance in wild type and"~
+       expression(bold("Heat stress environment, culture history, and thermotolerance in wild type and"~
                          bolditalic("sma-9"))), xpd = NA)
 text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, 
      labels = expression(bold("(page 1) Expanded comparisons underlying Main Fig. 5A, B")), xpd = NA)
@@ -163,7 +163,7 @@ par(mar = c(0,0,0,0))
 plot.new()
 text(x = -0.03, y = 0.8, cex = par("cex.main"), font = 2, adj = 0, 
      labels = 
-       expression(bold("Fig S10: Heat stress environment, culture history, and thermotolerance in wild type and"~
+       expression(bold("Heat stress environment, culture history, and thermotolerance in wild type and"~
                          bolditalic("sma-9"))), xpd = NA)
 text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, 
      labels = expression(bold("(page 2) Bacterial lawn age in enriched medium (E-JS) & L1 synchronization with starvation effect")),
@@ -288,7 +288,7 @@ par(mar = c(0,0,0,0))
 plot.new()
 text(x = -0.03, y = 0.8, cex = par("cex.main"), font = 2, adj = 0, 
      labels = 
-       expression(bold("Fig S10: Heat stress environment, culture history, and thermotolerance in wild type and"~
+       expression(bold("Heat stress environment, culture history, and thermotolerance in wild type and"~
                          bolditalic("sma-9"))), xpd = NA)
 text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, 
      labels = expression(bold("(page 3) Bacterial lawn age in a second enriched medium (E-SK)")), xpd = NA)
@@ -389,7 +389,7 @@ par(mar = c(0,0,0,0))
 plot.new()
 text(x = -0.03, y = 0.8, cex = par("cex.main"), font = 2, adj = 0, 
      labels = 
-       expression(bold("Fig S10: Heat stress environment, culture history, and thermotolerance in wild type and"~
+       expression(bold("Heat stress environment, culture history, and thermotolerance in wild type and"~
                          bolditalic("sma-9"))), xpd = NA)
 text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, 
      labels = expression(bold("(page 4) Effects of alternative L1 synchronization procedures in NGM")), xpd = NA)
@@ -512,7 +512,7 @@ par(mar = c(0,0,0,0))
 plot.new()
 text(x = -0.03, y = 0.8, cex = par("cex.main"), font = 2, adj = 0, 
      labels = 
-       expression(bold("Fig S10: Heat stress environment, culture history, and thermotolerance in wild type and"~
+       expression(bold("Heat stress environment, culture history, and thermotolerance in wild type and"~
                          bolditalic("sma-9"))), xpd = NA)
 text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, 
      labels = expression(bold("(page 5) Prolonged 4 °C storage of enriched E-SK assay plates compared with the NGM baseline")), xpd = NA)
@@ -615,7 +615,7 @@ par(mar = c(0,0,0,0))
 plot.new()
 text(x = -0.03, y = 0.8, cex = par("cex.main"), font = 2, adj = 0, 
      labels = 
-       expression(bold("Fig S10: Heat stress environment, culture history, and thermotolerance in wild type and"~
+       expression(bold("Heat stress environment, culture history, and thermotolerance in wild type and"~
                          bolditalic("sma-9"))), xpd = NA)
 text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, 
      labels = expression(bold("(page 6) AUCnorm overview across environmental and culture-history conditions")), xpd = NA)

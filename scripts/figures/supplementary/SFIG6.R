@@ -22,7 +22,7 @@ par(tck=-0.02)                  #  length of tick marks (default = -0.1)  ## mus
 par(mar = c(0,0,0,0)) #  c(bottom,left,top,right)
 plot.new()
 text(x = -0.03, y = 0.5, cex = par("cex.main"), font = 2, adj = 0, 
-     labels = expression(bold("Fig S6. Thermotolerance variability across"~
+     labels = expression(bold("Supplementary Fig. 6. Thermotolerance variability across"~
                                 bolditalic("sma-9")~"double mutants")), xpd = NA)
 
 par(mar = c(1.5, 2.7, 1.0, 0.4)) #  c(bottom,left,top,right)

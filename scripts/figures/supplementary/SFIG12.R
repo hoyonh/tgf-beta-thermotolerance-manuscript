@@ -15,7 +15,7 @@ analyses <- c("survival", "rupture")
 limys <- list(c(0, 107), c(0, 50))
 p_ys <- c(105, 48)
 
-titles <- c(expression(bold("Fig S12: Cross-genotype comparison of sensitivity to mixed lawn with"~bolditalic("Sphingomonas echinoides"))))
+titles <- c(expression(bold("Cross-genotype comparison of sensitivity to mixed lawn with"~bolditalic("Sphingomonas echinoides"))))
 stitles <- c(expression(bold("(page 1) Overview of thermotolerance survival with and without"~bolditalic("Sphingomonas"))),
              expression(bold("(page 7) Overview of rupture with and without"~bolditalic("Sphingomonas"))))
 

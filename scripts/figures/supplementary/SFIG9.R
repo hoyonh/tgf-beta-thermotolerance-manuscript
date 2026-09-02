@@ -15,9 +15,9 @@ base_par <- function() {
   par(las = 1, font = 1, cex = 1, cex.axis = 0.85, cex.lab = 0.85, cex.main = 0.90, lwd = 0.8, tcl = -0.1)
 }
 
-titles <- c(expression(bold("Fig S9. Growth-temperature comparisons across selected genotypes")),
-            expression(bold("Fig S9. Growth-temperature comparisons across selected genotypes")), 
-            expression(bold("Fig S9. Growth-temperature comparisons across selected genotypes"))
+titles <- c(expression(bold("Supplementary Fig. 9. Growth-temperature comparisons across selected genotypes")),
+            expression(bold("Supplementary Fig. 9. Growth-temperature comparisons across selected genotypes")), 
+            expression(bold("Supplementary Fig. 9. Growth-temperature comparisons across selected genotypes"))
 )
 titles2 <- c(expression(bold("(page 1) Wild type,"~bolditalic("tax-2")~", and"~bolditalic("daf-2"))),
              expression(bold("(page 2) DAF-7 mutants")), 

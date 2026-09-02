@@ -40,7 +40,7 @@ base_par <- function() {
   par(las = 1, font = 1, cex = 1, cex.axis = 0.85, cex.lab = 0.85, cex.main = 0.90, lwd = 0.8, tcl = -0.1)
 }
 
-figtitle <- expression(bold("Fig S5. Thermotolerance of"~bolditalic("rbm-17, dpy-18,")~"and"~bolditalic("zip-3")~"strains made with additional backcrosses"))
+figtitle <- expression(bold("Thermotolerance of"~bolditalic("rbm-17, dpy-18,")~"and"~bolditalic("zip-3")~"strains made with additional backcrosses"))
 pagetitles <- c(expression(bold("(page 1) Single mutant strains after backcrosses performed by following molecular lesions")),
                 expression(bold("(page 2) Additional"~bolditalic("rbm-17")~"double mutants")),
                 expression(bold("(page 3) Additional"~bolditalic("dpy-18")~"and"~bolditalic("zip-3")~"double mutants")),

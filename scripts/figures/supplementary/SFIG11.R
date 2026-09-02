@@ -69,7 +69,7 @@ par(tck=-0.02)                  #  length of tick marks (default = -0.1)  ## mus
 par(mar = c(0,0,0,0)) #  c(bottom,left,top,right)
 plot.new()
 text(x = -0.03, y = 0.8, cex = par("cex.main"), font = 2, adj = 0, 
-     labels = expression(bold("Fig S11: Evaluation of large-scale synchronized growth regimes for thermotolerance assays")), xpd = NA)
+     labels = expression(bold("Evaluation of large-scale synchronized growth regimes for thermotolerance assays")), xpd = NA)
 text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, 
      labels = expression(bold("(page 1) Main Fig. 5C expanded: initial growth regimes and assay-format comparisons")),
      xpd = NA)
@@ -270,7 +270,7 @@ par(tck=-0.02)                  #  length of tick marks (default = -0.1)  ## mus
 par(mar = c(0,0,0,0)) #  c(bottom,left,top,right)
 plot.new()
 text(x = -0.03, y = 0.8, cex = par("cex.main"), font = 2, adj = 0, 
-     labels = expression(bold("Fig S11: Evaluation of large-scale synchronized growth regimes for thermotolerance assays")), xpd = NA)
+     labels = expression(bold("Evaluation of large-scale synchronized growth regimes for thermotolerance assays")), xpd = NA)
 text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, 
      labels = expression(bold("(page 2) Addition of a third growth regime and cross-regime comparison")),
      xpd = NA)

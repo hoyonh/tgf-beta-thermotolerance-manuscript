@@ -1507,6 +1507,7 @@ draw_nodes <- function(nodes,
                        text_col_default = "white",
                        text_col_nobox   = "black",
                        italicize        = "word",
+                       patterns         = c("iw", "ldh", "-"),
                        adj = 0.5, ...) {
   
   if (!"type" %in% names(nodes)) nodes$type <- "protein"
@@ -1566,7 +1567,7 @@ draw_nodes <- function(nodes,
     }
     
     for (j in seq_along(lines)) {
-      text_ital(x, line_y[j], txt = lines[j], italicize = italicize,
+      text_ital(x, line_y[j], txt = lines[j], italicize = italicize, patterns = patterns,
                 cex = cex_text, col = text_col, xpd = NA, adj = adj)
     }
   }

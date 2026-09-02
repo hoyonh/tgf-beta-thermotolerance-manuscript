@@ -76,7 +76,11 @@ as Figure 6.
 strain-specific heat-response DE tables directly, then joins the frozen project
 annotations. Table S3 includes genes with interaction adjusted P value `< 0.05`
 and absolute apeglm-shrunken interaction log2 fold change `>= 0.25`. The
-canonical output is
+`GO_BP_coverage` and `CelEsT_coverage` columns use `Y`/`-`, following the former
+Supplementary Figure S14 table. GO:BP coverage is taken from the gene universe
+used for gseGO, and CelEsT coverage is taken from
+`data/rnaseq/celest/celest_target_wbgene_ids.tsv`.
+The canonical output is
 `outputs/supplementary_tables/Table_S3_interaction_genes.tsv`.
 
 Raw RNA-seq data are available from GEO under accession `GSE338100`.

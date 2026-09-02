@@ -563,6 +563,6 @@ message("Finished FIG6: ", output_file)
 invisible(output_file)
 }
 
-if (sys.nframe() == 0L) {
-  render_FIG6()
-}
+# Run from the with_modifiers_and_RNAseq project root.
+# RStudio Source and Rscript both render outputs/figures/main/FIG6.pdf.
+render_FIG6()

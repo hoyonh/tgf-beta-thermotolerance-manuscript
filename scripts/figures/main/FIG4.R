@@ -191,33 +191,32 @@ plot_auc_pairs(dt15, pairs15, partners=c("daf-2","dbl-1"),
 par(mar = c(0,0,1,0))
 
 nodes_sma6 <- data.frame(
-  name  = c("DBL-1", "state", "TAX-2", "DAF-2", "Thermo", "Temperature"),
+  name  = c("DBL-1", "state", "TAX-2", "DAF-2", "Temperature"),
   label = c("DBL-1/SMA",
-            "Thermotolerance state",
+            "Acute thermotolerance",
             "Sensory (TAX-2)",
-            "Insulin/IGF",
-            "Thermotolerance",
+            "Insulin/IGF (DAF-2)",
             "Growth temperature"),
-  x = c(0.15, 0.50, 0.38, 0.62, 0.50, 0.85),
-  y = c(0.90, 0.45, 0.90, 0.90, 0.11, 0.90),
+  x = c(0.15, 0.50, 0.38, 0.62, 0.85),
+  y = c(0.90, 0.15, 0.90, 0.90, 0.90),
   stringsAsFactors = FALSE
 )
 
-nodes_sma6$type <- c("strain", "special", "strain", "strain", "output", "special1")
+nodes_sma6$type <- c("strain", "special", "strain", "strain", "special1")
 
 arrows_sma6 <- data.frame(
-  from  = c("DBL-1", "TAX-2", "DAF-2", "Temperature", "state"),
-  to    = c("state", "state", "state", "state", "Thermo"),
+  from  = c("DBL-1", "TAX-2", "DAF-2", "Temperature"),
+  to    = c("state", "state", "state", "state"),
   label = "",
-  type  = rep("arrow", 5),  
-  side  = c(rep("top", 3), "bottom", "bottom"),   
+  type  = rep("arrow", 4),  
+  side  = c(rep("top", 3), "bottom"),   
   stringsAsFactors = FALSE
 )
 
 draw_empty_canvas(expression(bold(italic("")~"")), line = -0.5)
 #draw_cell_and_nucleus()
 draw_nodes(nodes_sma6,
-           box_w = 0.21,
+           box_w = 0.22,
            box_h = 0.20,
            cex_text = 0.9, 
            text_vert_frac = 0.45,
@@ -228,12 +227,13 @@ draw_nodes(nodes_sma6,
            col_normal = "royalblue1",
            col_special = "turquoise3",
            col_special1 = "gray85",
-           col_special2 = "royalblue1")
-draw_one_arrow(nodes_sma6, "DBL-1", "state", box_w = 0.21, box_h = 0.20, offset = 0.00, gap = 0.05)
-draw_one_arrow(nodes_sma6, "TAX-2", "state", box_w = 0.21, box_h = 0.20, offset = 0.00, gap = 0.05)
-draw_one_arrow(nodes_sma6, "DAF-2", "state", box_w = 0.21, box_h = 0.20, offset = 0.00, gap = 0.05)
+           col_special2 = "royalblue1",
+           patterns = NULL)
+draw_one_arrow(nodes_sma6, "DBL-1", "state", box_w = 0.22, box_h = 0.20, offset = 0.00, gap = 0.05)
+draw_one_arrow(nodes_sma6, "TAX-2", "state", box_w = 0.22, box_h = 0.20, offset = 0.00, gap = 0.05)
+draw_one_arrow(nodes_sma6, "DAF-2", "state", box_w = 0.22, box_h = 0.20, offset = 0.00, gap = 0.05)
 draw_one_arrow(nodes_sma6, "Temperature", "state", box_w = 0.21, box_h = 0.20, offset = 0.00, gap = 0.05, col = "gray70")
-draw_one_arrow(nodes_sma6, "state", "Thermo", box_w = 0.21, box_h = 0.20, offset = 0.00)
+#draw_one_arrow(nodes_sma6, "state", "Thermo", box_w = 0.21, box_h = 0.20, offset = 0.00)
 
 text(0.015, 1, "E", cex = 1.5, font = 2, xpd = NA)
 

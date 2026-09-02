@@ -5,7 +5,7 @@ the manuscript “Branch-specific and context-dependent effects of TGF-beta
 signaling on acute thermotolerance in *Caenorhabditis elegans*.”
 
 The repository reproduces Main Figures 1–6, Supplementary Figures S1–S13,
-Supplementary Table S3, and the processed whole-genome variant tables.
+Supplementary Tables S2–S3, and the processed whole-genome variant tables.
 
 ## Repository layout
 
@@ -29,7 +29,7 @@ Supplementary Table S3, and the processed whole-genome variant tables.
 - [`scripts/wgs/`](scripts/wgs/): processed variant-table builder.
 - [`scripts/worm_size/`](scripts/worm_size/): Cellpose-based L4 body-size measurement program.
 - [`outputs/figures/`](outputs/figures/): reference main and supplementary figure PDFs.
-- [`outputs/supplementary_tables/`](outputs/supplementary_tables/): canonical manuscript-facing Table S3 TSV.
+- [`outputs/supplementary_tables/`](outputs/supplementary_tables/): canonical manuscript-facing supplementary tables.
 - [`outputs/wgs/`](outputs/wgs/): genome-wide and mapped-region variant tables.
 - [`environments/`](environments/): software environment definitions.
 - [`docs/`](docs/): focused RNA-seq, WGS, and
@@ -54,6 +54,10 @@ Key manuscript-facing outputs include [Figure 6](outputs/figures/main/FIG6.pdf),
 [Figure S5](outputs/figures/supplementary/SFIG5.pdf),
 [Figure S13](outputs/figures/supplementary/SFIG13.pdf), and
 [Table S3](outputs/supplementary_tables/Table_S3_interaction_genes.tsv).
+
+[Supplementary Table S2](outputs/supplementary_tables/Supplementary_Table_2.csv)
+is a manually curated record of genotyping primers and expected products and
+therefore has no generation script.
 
 Rebuild Supplementary Table S3 and the Figure S13 page-9 GO summary with:
 

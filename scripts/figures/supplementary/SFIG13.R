@@ -53,7 +53,7 @@ mgp.y <- c(3, 0.3, 0)
     }, add = TRUE)
   }
   
-  maintitle <- expression(bold("Supplementary Figure 13. RNA-seq expression, GO/WormCat enrichment, and GO annotation bias"))
+  maintitle <- expression(bold("Supplementary Fig. 13. RNA-seq, GO/WormCat, CelEsT, and bias analyses"))
   pagetitles <- c(expression(bold("(Page 1) Design and principal component analysis")),
                   expression(bold("(Page 2) Volcano plots: genotype effect")),
                   expression(bold("(Page 3) Volcano plots: heat effect")),
@@ -62,7 +62,11 @@ mgp.y <- c(3, 0.3, 0)
                   expression(bold("(Page 6) GO enrichment: interaction")),
                   expression(bold("(Page 7) WormCat enrichment: category summary across contrasts")),
                   expression(bold("(Page 8) GO annotation coverage and depth bias across the transcriptome")),
-                  expression(bold("(Page 9) GO annotation asymmetry in strongly differentially expressed genes"))
+                  expression(bold("(Page 9) GO annotation asymmetry in strongly differentially expressed genes")),
+                  expression(bold("(Page 10) CelEsT: TF activity across contrasts")),
+                  expression(bold("(Page 11) CelEsT: cross-method robustness")),
+                  expression(bold("(Page 12) CelEsT: interaction-contrast TF targets")),
+                  expression(bold("(Page 13) CelEsT network coverage and depth bias across the transcriptome"))
   )
   
   page_number <- 1
@@ -325,10 +329,14 @@ mgp.y <- c(3, 0.3, 0)
   par(mar = c(2, 3, 1.0, 0.8))  #  c(bottom,left,top,right)
   
   my_nudges <- data.frame(
-    gene = c("srx-56", "Y40B10A.5", "sri-2", "T08G5.15", "ins-22", "ZC21.10", "hsp-16.11", "hsp-16.2"),
-    side = c("left", "top", "top", "top", "top", "bottom", "right", "right"),
-    dx   = c(-1, -1, -0.5,  0,   0.3, 0, 0.1, 0.1),
-    dy   = c(0,   7,  17,   22,   7,  -7, 0, 0)
+    gene = c("srx-56", "Y40B10A.5", "sri-2", "T08G5.15", "ins-22", "ZC21.10", "hsp-16.11", "hsp-16.2",
+             "unc-23", "R107.5", "scp-1"),
+    side = c("left", "top", "top", "top", "top", "bottom", "right", "right",
+             "top", "top", "top"),
+    dx   = c(-1, -1, -0.5,  0,   0.3, 0, 0.1, 0.1,
+             -0.6, 0, 0.4),
+    dy   = c(0,   7,  17,   22,   7,  -7, 0, 0,
+             0, 0, 0)
   )
   
   draw_volcano_panel_points_png(res_N2,
@@ -343,10 +351,14 @@ mgp.y <- c(3, 0.3, 0)
   
   
   my_nudges <- data.frame(
-    gene = c("F54F7.14", "str-130", "srsx-18", "T19D7.5", "srj-18", "srd-27", "hsp-16.41", "F58F9.8", "srx-102"),
-    side = c("left",     "left",     "right",   "left",    "top", "left", "right", "right", "left"),
-    dx   = c(-0.3, -0.2,  0.1,                 -0.2,   0.3,  -0.1, 0, 0.2, -0.2),
-    dy   = c( 15,  -10,   -10,                 25,      20,   30, 0, -13, -13)
+    gene = c("F54F7.14", "str-130", "srsx-18", "T19D7.5", "srj-18", "srd-27", "hsp-16.41", "F58F9.8", "srx-102",
+             "unc-23", "R107.5", "scp-1"),
+    side = c("left",     "left",     "right",   "left",    "top", "left", "right", "right", "left",
+             "top", "top", "top"),
+    dx   = c(-0.3, -0.2,  0.1,                 -0.2,   0.3,  -0.1, 0, 0.2, -0.2,
+             -0.6, 0, 0.4),
+    dy   = c( 15,  -10,   -10,                 25,      20,   30, 0, -13, -13,
+             0, 0, 0)
   )
   draw_volcano_panel_points_png(res_107,
                                 pngfile = file.path(intermediate_dir, "volcano_heat107_points.png"),
@@ -1224,6 +1236,7 @@ mgp.y <- c(3, 0.3, 0)
        labels = maintitle)
   text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, xpd = NA, 
        labels = pagetitles[page_number])
+  page_number <- page_number + 1
   
   draw_go_tail(conds_show = c("sma9_vs_N2_control","sma9_vs_N2_heat"), title_txt = "")
   mtext("Strong-DE tail: genotype contrasts (|LFC| >= 0.5, FDR < 0.05)", side = 3, font = 2, cex = cex.text, line = 1.0)
@@ -1234,16 +1247,740 @@ mgp.y <- c(3, 0.3, 0)
   
   mtext("Interaction contrast omitted (24 negative- and 6 positive-interaction genes met the |LFC| >= 0.5 threshold)",
         side = 1, line = 2.8, cex = cex.legend, font = 2, xpd = NA, adj = 0.5)
-  mtext("Page 9 and Figure 6 use the same DESeq2 result universe (independent filtering at alpha = 0.05).",
-        side = 1, line = 3.8, cex = 0.55, xpd = NA, adj = 0.5)
-  
+
+  # page 10: CelEsT activity across contrasts (significant TFs) ----
+  announce_page(10)
+
+  celest_dir <- file.path("data", "rnaseq", "celest")
+  mlm_file   <- file.path(celest_dir, "CelEsT_MLM_TF_activity_all_contrasts.tsv")
+  mlm        <- read.delim(mlm_file, check.names = FALSE, stringsAsFactors = FALSE)
+
+  ## This table's condition strings differ from the internal keys used
+  ## throughout v4_SFIG13_0703.R (contrast_display) -- translate them so the
+  ## panel titles/order match the rest of the document.
+
+  celest_condition_map <- c(
+    sma9_vs_N2_control  = "baseline",
+    sma9_vs_N2_heat      = "at_heat",
+    heat_vs_control_N2   = "heat_N2",
+    heat_vs_control_sma9 = "heat_107",
+    interaction            = "interaction"
+  )
+  mlm$condition <- unname(celest_condition_map[mlm$condition])
+
+  contrast_display <- c(
+    baseline    = "sma-9 vs N2 ctrl",
+    at_heat     = "sma-9 vs N2 heat",
+    heat_N2     = "heat effect N2",
+    heat_107    = "heat effect sma-9",
+    interaction = "interaction"
+  )
+  contrast_order <- names(contrast_display)
+
+  mlm$Symbol_disp <- toupper(mlm$Symbol)
+
+  n_top   <- 6      # top N up / top N down, by score
+  fdr_thr <- 0.05
+  col_up  <- "#d73027"   # matches the DE-gene volcano up color (pages 2-3)
+  col_dn  <- "#4575b4"   # matches the DE-gene volcano down color
+  col_bg  <- "grey70"
+
+  alpha_col <- function(col, alpha) grDevices::adjustcolor(col, alpha.f = alpha)
+
+  cond_levels <- c("sma9_vs_N2_control","sma9_vs_N2_heat",
+                   "heat_vs_control_N2","heat_vs_control_sma9","interaction")
+  cond_labels <- c("sma-9 vs N2 (ctrl)","sma-9 vs N2 (heat)",
+                   "heat vs ctrl (N2)","heat vs ctrl (sma-9)","interaction")
+
+
+  label_positions <- function(x, labels, xlim, cex = 0.5, n_lanes = 4, priority = NULL) {
+    width  <- strwidth(labels, units = "user", cex = cex)
+    x_text <- pmin(pmax(x, xlim[1] + width / 2), xlim[2] - width / 2)
+    gap <- 0.02 * diff(xlim)
+
+    ## Processing order determines who gets first claim on lane 0 in a
+    ## crowded region. priority ascending (best/lowest first) if given,
+    ## otherwise fall back to the original left-to-right sweep.
+    ord <- if (!is.null(priority)) order(priority) else order(x_text)
+
+    lane <- integer(length(x_text))
+    lane_intervals <- vector("list", n_lanes)   # each element: list of c(left, right)
+
+    overlaps <- function(l1, r1, l2, r2) !(r1 + gap <= l2 || r2 + gap <= l1)
+
+    for (ii in ord) {
+      l <- x_text[ii] - width[ii] / 2
+      r <- x_text[ii] + width[ii] / 2
+      placed <- FALSE
+
+      for (ln in seq_len(n_lanes)) {
+        clash <- FALSE
+        for (iv in lane_intervals[[ln]]) {
+          if (overlaps(l, r, iv[1], iv[2])) { clash <- TRUE; break }
+        }
+        if (!clash) {
+          lane[ii] <- ln
+          lane_intervals[[ln]][[length(lane_intervals[[ln]]) + 1]] <- c(l, r)
+          placed <- TRUE
+          break
+        }
+      }
+
+      if (!placed) {
+        ## every lane clashes at this x -- fall back to the least-crowded
+        ## lane and nudge x rightward just far enough to clear it
+        counts <- vapply(lane_intervals, length, integer(1))
+        ln <- which.min(counts)
+        right_edge <- if (length(lane_intervals[[ln]]))
+          max(vapply(lane_intervals[[ln]], `[`, numeric(1), 2)) else -Inf
+        if (l <= right_edge + gap) {
+          x_text[ii] <- right_edge + gap + width[ii] / 2
+          l <- x_text[ii] - width[ii] / 2
+          r <- x_text[ii] + width[ii] / 2
+        }
+        lane[ii] <- ln
+        lane_intervals[[ln]][[length(lane_intervals[[ln]]) + 1]] <- c(l, r)
+      }
+    }
+    data.frame(x_text = x_text, lane = lane)
+  }
+
+  celest_label_offsets <- data.frame(
+    contrast = c(rep("baseline", 5),
+                 rep("at_heat", 4),
+                 rep("heat_N2", 3),
+                 rep("heat_107", 4),
+                 rep("interaction", 4)),
+    gene     = c("LET-607", "HLH-30", "SMA-4", "T20F7.1", "LSY-27",
+                 "LET-607", "HLH-30", "ELT-3", "NHR-48",
+                 "HSF-1", "NHR-7", "PAG-3",
+                 "HSF-1", "NHR-7", "UNC-86", "CEH-12",
+                 "BLMP-1", "NHR-85", "HLH-17", "NHR-90"),
+    dx       = c(0,   0,  0, 0.5, -4.5,
+                 0,  0,  0,  -4.5,
+                 0, -8, -4.5,
+                 0, 0, -9.5, -4.5,
+                 0, 0.8, -2.1, -3.5),
+    dy       = c(-3, -3, -1.4, -2, -2.5,
+                 -3.5, -3.5, -3, -2,
+                 -3.6, -1.5, -3,
+                 -3.3, -1.3, -2.5, -1.5,
+                 -2.0, 0, -1, -0.4),
+    stringsAsFactors = FALSE
+  )
+
+  draw_celest_activity_panel <- function(dat, title, cex.text = 0.85, offsets = NULL) {
+    score <- dat$score
+    fdr   <- dat$FDR
+    y     <- -log10(fdr)
+
+    xlim <- extendrange(range(score, finite = TRUE), f = 0.10)
+    ylim <- c(0, max(y, na.rm = TRUE) * 1.30)
+
+    ord_up <- order(score, decreasing = TRUE)[seq_len(n_top)]
+    ord_dn <- order(score, decreasing = FALSE)[seq_len(n_top)]
+    hi_idx <- c(ord_up, ord_dn)
+    is_up  <- seq_along(hi_idx) <= n_top
+
+    ## FDR < 0.05 counts by direction, over ALL TFs in this contrast (not
+    ## just the top-6/top-6 highlighted here).
+    up_sig   <- sum(score > 0 & fdr < fdr_thr, na.rm = TRUE)
+    down_sig <- sum(score < 0 & fdr < fdr_thr, na.rm = TRUE)
+
+    plot(NA, xlim = xlim, ylim = ylim, xlab = "", ylab = "",
+         main = "", bty = "l", las = 1, mgp = mgp.y)
+    title(xlab = "MLM activity score", cex = cex.text, line = 1.2)
+    title(ylab = expression(-log[10](FDR)), cex = cex.text, line = 1.2)
+    mtext_ital(title, side = 3, line = 0.5)
+
+    abline(h = -log10(fdr_thr), lty = 2, col = "grey75", lwd = 0.6)
+    abline(v = 0, col = "grey88", lwd = 0.6)
+
+    points(score[-hi_idx], y[-hi_idx], pch = 16, cex = 0.32, col = alpha_col(col_bg, 0.45))
+
+    hi_col <- ifelse(is_up, col_up, col_dn)
+    hi_sig <- fdr[hi_idx] < fdr_thr
+    points(score[hi_idx], y[hi_idx], pch = 21, cex = 0.85, col = hi_col,
+           bg = ifelse(hi_sig, alpha_col(hi_col, 0.9), "white"), lwd = 0.9)
+
+    ## FDR < 0.05 counts, top corners -- same convention as the DE-gene
+    ## volcano panels (draw_volcano_panel_points_png / show_counts).
+    legend("topleft",  legend = sprintf("down: %d", down_sig), bty = "n",
+           text.col = col_dn, cex = cex.text * 0.8, inset = c(0.01, 0.01))
+    legend("topright", legend = sprintf("up: %d",   up_sig),   bty = "n",
+           text.col = col_up, cex = cex.text * 0.8, inset = c(0.01, 0.01))
+
+    n_lanes_used <- 4
+    pos <- label_positions(score[hi_idx], dat$Symbol_disp[hi_idx], xlim,
+                           cex = cex.text * 0.52, n_lanes = n_lanes_used, priority = fdr[hi_idx])
+    lane_dy <- 0.075 * diff(ylim)
+    lab_x <- pos$x_text
+    ## Invert lane -> offset: label_positions() still hands the best-FDR
+    ## labels lane 1 first (that's what makes them win the lane in a
+    ## collision), but here lane 1 maps to the LARGEST offset, so the
+    ## best-FDR label in any stacked group ends up on top, not closest to
+    ## its point.
+    lab_y <- y[hi_idx] + 0.06 * diff(ylim) + (n_lanes_used + 1 - pos$lane) * lane_dy
+
+    ## Apply manual nudges, if any are given for this panel's TFs.
+    if (!is.null(offsets) && nrow(offsets)) {
+      m <- match(dat$Symbol_disp[hi_idx], offsets$gene)
+      has_off <- !is.na(m)
+      lab_x[has_off] <- lab_x[has_off] + offsets$dx[m[has_off]]
+      lab_y[has_off] <- lab_y[has_off] + offsets$dy[m[has_off]]
+    }
+
+    segments(score[hi_idx], y[hi_idx] + 0.01 * diff(ylim),
+             lab_x, lab_y - 0.02 * diff(ylim),
+             col = "grey40", lwd = 0.35)
+    text(lab_x, lab_y, dat$Symbol_disp[hi_idx], cex = cex.text * 0.52, xpd = NA)
+
+    invisible(NULL)
+  }
+
+  layout(matrix(c(1,1, 2,3, 4,5, 6,7), ncol = 2, byrow = TRUE),
+         heights = c(0.4, 2.66, 2.66, 2.67))
+  par(las = 1, font = 1, cex = 1, cex.axis = 0.85, cex.lab = 0.85,
+      cex.main = 0.90, lwd = 0.8, tcl = -0.1)
+
+  par(mar = c(0,0,0,0))
+  plot.new()
+  text(x = -0.03, y = 0.7, cex = par("cex.main"), font = 2, adj = 0, xpd = NA,
+       labels = maintitle)
+  text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, xpd = NA,
+       labels = pagetitles[page_number])
+  page_number <- page_number + 1
+
+  for (co in contrast_order) {
+    par(mar = c(2.2, 3, 1.3, 0.5))
+    draw_celest_activity_panel(mlm[mlm$condition == co, ], contrast_display[co],
+                               offsets = celest_label_offsets[celest_label_offsets$contrast == co, ])
+  }
+
+  # legend panel (6th grid cell)
+  par(mar = c(1, 1, 1.8, 1))
+  plot.new()
+  plot.window(xlim = c(0, 1), ylim = c(0, 1))
+  legend(0, 1, bty = "n", cex = 0.78, y.intersp = 1.7, xjust = 0, yjust = 1,
+         legend = c("top 6 up",  "top 6 down", "FDR < 0.05", expression(FDR >= 0.05), "all TFs"),
+         pch    = c(21,          21,           21,           21,                       16),
+         pt.bg  = c(col_up,      col_dn,       "grey30",     "white",                  NA),
+         col    = c(col_up,      col_dn,       "black",      "black",                  alpha_col(col_bg, 0.7)),
+         pt.cex = c(1.1,         1.1,          1.0,          1.0,                      0.6))
+
+  # page 11: cross-method robustness ----
+  announce_page(11)
+
+  data_dir <- celest_dir
+
+  ulm_file  <- file.path(data_dir, "CelEsT_v1.1_ULM_TF_activity_all_contrasts.tsv")
+  mlm_file  <- file.path(data_dir, "CelEsT_MLM_TF_activity_all_contrasts.tsv")
+  orth_file <- file.path(data_dir, "orthCelEsT_MLM_TF_activity_all_contrasts.tsv")
+
+  ulm  <- read.delim(ulm_file,  stringsAsFactors = FALSE)
+  mlm  <- read.delim(mlm_file,  stringsAsFactors = FALSE)
+  orth <- read.delim(orth_file, stringsAsFactors = FALSE)
+
+  get_robust_tfs <- function(cond, fdr = 0.05) {
+    dats <- list(ULM = ulm, MLM = mlm, orthMLM = orth)
+    # collect all TF rows for this condition
+    all_rows <- lapply(names(dats), function(m) {
+      r <- dats[[m]][dats[[m]]$condition == cond, ]
+      r$method <- m
+      r
+    })
+    combined <- do.call(rbind, all_rows)
+    by_tf <- split(combined, combined$Symbol)
+
+    do.call(rbind, lapply(names(by_tf), function(tf) {
+      z    <- by_tf[[tf]]
+      sigs <- z$FDR < fdr
+      if (sum(sigs) < 2) return(NULL)
+      scores <- z$score[sigs]
+      if (all(scores < 0)) dir <- "neg"
+      else if (all(scores > 0)) dir <- "pos"
+      else return(NULL)
+      rep_score <- if ("MLM" %in% z$method) z$score[z$method == "MLM"][1] else scores[1]
+      data.frame(Symbol = tf, direction = dir, rep_score = rep_score,
+                 stringsAsFactors = FALSE)
+    }))
+  }
+
+  col_pos <- col_up   # "#d73027"
+  col_neg <- col_dn   # "#4575b4"
+
+  draw_tf_dots <- function(cond, top_n = 6, fdr = 0.05) {
+    sub_mlm <- mlm[mlm$condition == cond & !is.na(mlm$score), ]
+    if (nrow(sub_mlm) == 0) { plot.new(); return(invisible()) }
+    sub_mlm <- sub_mlm[order(sub_mlm$score), ]
+
+    neg_tfs <- head(sub_mlm$Symbol, top_n)          # most negative MLM score first
+    pos_tfs <- rev(tail(sub_mlm$Symbol, top_n))     # most positive MLM score first
+    show_tfs <- c(neg_tfs, pos_tfs)
+    n_tf  <- length(show_tfs)
+    meths <- c("ULM","MLM","orthMLM")
+    dats  <- list(ulm, mlm, orth)   # indexed by position, not name
+
+    # Build score/FDR using integer indices throughout — avoids name-based matrix bugs
+    score_mat <- matrix(NA_real_, nrow = n_tf, ncol = 3)
+    fdr_mat   <- matrix(NA_real_, nrow = n_tf, ncol = 3)
+    for (j in seq_along(meths)) {
+      sub <- dats[[j]][dats[[j]]$condition == cond, ]
+      for (i in seq_len(n_tf)) {
+        r <- sub[sub$Symbol == show_tfs[i], ]
+        if (nrow(r) > 0) {
+          score_mat[i, j] <- as.numeric(r$score[1])
+          fdr_mat[i, j]   <- as.numeric(r$FDR[1])
+        }
+      }
+    }
+
+    par(mar = c(1.5, 3.3, 0.5, 0.6))
+    plot(NA, xlim = c(0.5, 3.5), ylim = c(0.5, n_tf + 0.5),
+         xaxt = "n", yaxt = "n", xlab = "", ylab = "", frame.plot = FALSE)
+
+    if (length(neg_tfs) > 0 && length(pos_tfs) > 0)
+      abline(h = length(neg_tfs) + 0.5, lty = 3, col = "grey70", lwd = 0.6)
+
+    axis(1, at = 1:3, labels = meths, tick = FALSE, cex.axis = cex.legend, mgp = mgp.x)
+    # y-axis: row 1 = bottom = strongest neg; reverse so strongest neg is at top
+    axis_ital(2, at = seq_len(n_tf), labels = rev(show_tfs), tick = FALSE,
+              cex.axis = cex.legend, las = 2, mgp = mgp.y, patterns = c("-", "."))
+    abline(v = c(0.5, 3.5), col = "grey85", lwd = 0.4)
+
+    for (i in seq_len(n_tf)) {
+      row_i <- n_tf - i + 1   # invert: i=1 plots at top (strongest neg)
+      for (j in seq_along(meths)) {
+        sc      <- score_mat[row_i, j]
+        fdr_val <- fdr_mat[row_i, j]
+        if (is.na(sc)) {
+          points(j, i, pch = 4, cex = 0.5, col = "grey80", lwd = 0.5)
+          next
+        }
+        col_dot <- if (sc < 0) col_neg else col_pos
+        pch_dot <- if (!is.na(fdr_val) && fdr_val < fdr) 16 else 1
+        points(j, i, pch = pch_dot, cex = 0.85, col = col_dot)
+      }
+    }
+    mtext_ital(cond_labels[match(cond, cond_levels)], side = 3, line = -0.1,
+               cex = cex.text, font = 2, adj = 0.5)
+  }
+
+  layout(matrix(c(1,1,1, 2:7), nrow = 3, byrow = TRUE), heights = c(0.4, 3.5, 3.5))
+  base_par()
+
+  par(mar = c(0,0,0,0)) #  c(bottom,left,top,right)
+  plot.new()
+  text(x = -0.03, y = 0.7, cex = par("cex.main"), font = 2, adj = 0, xpd = NA,
+       labels = maintitle)
+  text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, xpd = NA,
+       labels = pagetitles[page_number])
+  page_number <- page_number + 1
+
+  for (cc in cond_levels) {
+    draw_tf_dots(cc, top_n = 8)
+    # if (cc == "sma9_vs_N2_control") fig_label("I", cex = 1.5, font = 2)
+  }
+  # shared legend in last cell
+  par(mar = c(1, 1, 1, 1))
+  plot.new()
+  legend("center",
+         legend = c("negative, FDR < 0.05", "positive, FDR < 0.05",
+                    "present, not significant", "absent from method"),
+         pch    = c(16, 16, 1, 4),
+         col    = c(col_neg, col_pos, "grey50", "grey80"),
+         bty    = "n", cex = cex.legend, pt.cex = c(1.0, 1.0, 1.0, 0.7),
+         title  = "Inferred TF score", title.font = 2)
+
+  mtext("Transcription factor-specific\nrobustness across methods\n(top 8 negative + top 8 positive\nper contrast by MLM score)",
+        side = 3, adj = 0.5, font = 2, cex = cex.text, line = -4)
+
+  # page 12: CelEsT interaction raincloud (top TF targets) ----
+  announce_page(12)
+
+  celest_dir <- file.path("data", "rnaseq", "celest")
+
+  celest_influence_file <- file.path(celest_dir, "eight_TF_exact_case_influence.tsv")
+  celest_activity_file  <- file.path(celest_dir, "eight_TF_full_activity_scores.tsv")
+
+  celest_influence <- read.delim(celest_influence_file, check.names = FALSE,
+                                 stringsAsFactors = FALSE)
+  celest_activity  <- read.delim(celest_activity_file, check.names = FALSE,
+                                 stringsAsFactors = FALSE)
+
+  tf_order  <- c("blmp-1", "elt-3", "tra-1", "nhr-85", "hlh-30", "mstr-1", "mxl-2", "hinf-1")
+  tf_labels <- c("BLMP-1", "ELT-3", "TRA-1", "NHR-85", "HLH-30", "MSTR-1", "MXL-2", "HINF-1")
+  names(tf_labels) <- tf_order
+
+  tf_colors <- c(
+    "blmp-1" = "#4C78A8",  # blue
+    "elt-3"  = "#F28E2B",  # orange
+    "tra-1" = "#59A14F",  # green
+    "nhr-85" = "#B07AA1",  # purple
+    "hlh-30" = "#E15759",  # red
+    "mstr-1" = "#76B7B2",   # teal
+    "mxl-2" = "#FF9DA7",  # pink
+    "hinf-1" = "#9C755F"   # brown
+  )
+
+  ## Example:
+  ##   celest_raincloud_label_offsets <- data.frame(
+  ##     TF           = c("blmp-1", "blmp-1"),
+  ##     target_label = c("dmd-7", "zmp-4"),
+  ##     dx           = c(0.4, -0.2),
+  ##     dy           = c(0.15, 0.0)
+  ##   )
+  celest_raincloud_label_offsets <- data.frame(
+    TF           = c("elt-3", "tra-1", "nhr-85", "mstr-1", "hinf-1"),
+    target_label = c("Y59H11AR.4", "zip-10", "zip-10", "F18G5.6", "har-1"),
+    dx           = c(0.9, 0, 0, 0, 0),
+    dy           = c(0,-0,-0,-0,-0),
+    stringsAsFactors = FALSE
+  )
+
+  n_label <- 6
+
+  cloud_height <- 0.30 # 0.28
+  point_alpha  <- 0.35 # 0.13
+  point_cex    <- 0.43
+  #label_lanes  <- c(0.42, 0.55, 0.68)
+  label_lanes <- c(0.45, 0.67, 0.89)
+
+  in_standard <- !is.na(celest_influence$in_CelEsT) & as.logical(celest_influence$in_CelEsT)
+  plot_dat <- celest_influence[
+    celest_influence$condition == "interaction" &
+      celest_influence$TF %in% tf_order &
+      in_standard &
+      is.finite(celest_influence$stat) &
+      is.finite(celest_influence$MLM_score_influence),
+    c("TF", "target", "target_label", "stat", "CelEsT_weight",
+      "MLM_score_influence", "MLM_rank_abs_influence")
+  ]
+
+  plot_dat <- plot_dat[!duplicated(plot_dat[, c("TF", "target")]), ]
+  plot_dat$target_label[is.na(plot_dat$target_label) |
+                          plot_dat$target_label == ""] <-
+    plot_dat$target[is.na(plot_dat$target_label) |
+                      plot_dat$target_label == ""]
+
+  ## Fixed jitter so the point cloud is stable across re-renders.
+  set.seed(1729)
+  plot_dat$point_offset <- runif(nrow(plot_dat), min = 0.08, max = 0.29)
+
+  activity_dat <- celest_activity[
+    celest_activity$condition == "interaction" &
+      celest_activity$TF %in% tf_order &
+      celest_activity$method %in% c("MLM", "orthMLM", "ULM"),
+    c("TF", "method", "score", "FDR")
+  ]
+
+  summary_dat <- do.call(rbind, lapply(tf_order, function(tf) {
+    z <- plot_dat[plot_dat$TF == tf, ]
+    data.frame(
+      TF        = tf,
+      TF_label  = tf_labels[tf],
+      n_targets = nrow(z),
+      stringsAsFactors = FALSE
+    )
+  }))
+  rownames(summary_dat) <- NULL
+
+  ## Record the labeled target set for reproducibility, so the figure label
+  ## choice stays traceable if targets are added to the networks later.
+  celest_top_labels <- do.call(rbind, lapply(tf_order, function(tf) {
+    z <- plot_dat[plot_dat$TF == tf, ]
+    z <- z[order(abs(z$MLM_score_influence), decreasing = TRUE), ]
+    z <- head(z, n_label)
+    data.frame(
+      TF                  = tf,
+      rank_abs_influence  = seq_len(nrow(z)),
+      target              = z$target,
+      target_label        = z$target_label,
+      interaction_stat    = z$stat,
+      MLM_score_influence = z$MLM_score_influence,
+      stringsAsFactors = FALSE
+    )
+  }))
+
+  ## Plot helpers (local to this page; named to avoid clashing with any
+  ## similarly-purposed helpers sourced elsewhere).
+  celest_alpha_col <- function(col, alpha)
+    grDevices::adjustcolor(col, alpha.f = alpha)
+
+  celest_format_score <- function(score) {
+    if (!is.finite(score)) return("NA")
+    sprintf("%+.2f", score)
+  }
+
+  ## Assign horizontal labels to several vertical lanes, keeping labels close
+  ## to their data points while simple lane staggering reduces overlap.
+  celest_label_positions <- function(x, labels, xlim, cex = 0.54, n_lanes = 3) {
+    width <- strwidth(labels, units = "user", cex = cex)
+    x_text <- pmin(pmax(x, xlim[1] + width / 2), xlim[2] - width / 2)
+
+    ord <- order(x_text)
+    lane <- integer(length(x_text))
+    right_edge <- rep(-Inf, n_lanes)
+    gap <- 0.015 * diff(xlim)
+
+    for (ii in ord) {
+      left <- x_text[ii] - width[ii] / 2
+      available <- which(left > right_edge + gap)
+      this_lane <- if (length(available)) available[1] else which.min(right_edge)
+
+      if (left <= right_edge[this_lane] + gap) {
+        x_text[ii] <- right_edge[this_lane] + gap + width[ii] / 2
+      }
+      if (x_text[ii] + width[ii] / 2 > xlim[2]) {
+        x_text[ii] <- xlim[2] - width[ii] / 2
+      }
+
+      lane[ii] <- this_lane
+      right_edge[this_lane] <- x_text[ii] + width[ii] / 2
+    }
+
+    data.frame(x_text = x_text, lane = lane)
+  }
+
+  layout(matrix(c(1, 2, 3), ncol = 1), heights = c(0.4, 6.1, 1.9))
+  base_par()
+
+  par(mar = c(0,0,0,0)) #  c(bottom,left,top,right)
+  plot.new()
+  text(x = -0.03, y = 0.7, cex = par("cex.main"), font = 2, adj = 0, xpd = NA,
+       labels = maintitle)
+  text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, xpd = NA,
+       labels = pagetitles[page_number])
+  page_number <- page_number + 1
+
+  ## -- Raincloud panel ---------------------------------------------------
+
+  all_stats <- plot_dat$stat
+  xlim <- extendrange(range(all_stats, finite = TRUE), f = 0.045)
+
+  ## Extra vertical spacing leaves room for points and 3 label lanes below each TF.
+  #y_pos <- setNames(c(5.55, 4.15, 2.75, 1.35), tf_order)
+  #ylim  <- c(0.48, 5.98)
+
+  ## ---- replaces the hardcoded-length-4 y_pos/ylim ----
+  n_tf        <- length(tf_order)
+  row_spacing <- 1.4
+  y_top       <- 5.55
+  y_pos <- setNames(y_top - (seq_len(n_tf) - 1) * row_spacing, tf_order)
+  ylim  <- c(min(y_pos) - 0.87, max(y_pos) + 0.43)
+
+  par(mar = c(4.4, 5.8, 1.6, 0.7))
+  par(mar = c(2.2, 5.8, 1.2, 0.7))
+  plot(NA,
+       xlim = xlim, ylim = ylim, xlab = "", ylab = "",
+       axes = FALSE, bty = "l")
+  axis(1, las = 1, mgp = mgp.x)
+  title(main = "Interaction Wald statistics across CelEsT target programs",
+        cex.main = 0.85, line = 0.4)
+  title(xlab = "Interaction Wald statistic", line = 1.0, cex = cex.text)
+
+  n_by_tf <- summary_dat$n_targets[match(tf_order, summary_dat$TF)]
+  y_axis_labels <- paste0(tf_labels[tf_order], "\n(n = ", n_by_tf, ")")
+  axis(2, at = y_pos[tf_order], labels = y_axis_labels,
+       las = 1, tick = FALSE, line = 0.2, cex.axis = 0.84)
+
+  abline(v = 0, col = "grey45", lwd = 0.9)
+
+  for (tf in tf_order) {
+    z   <- plot_dat[plot_dat$TF == tf, ]
+    yy  <- y_pos[tf]
+    col <- tf_colors[tf]
+
+    # Half-density cloud from all targets.
+    den <- density(z$stat, from = xlim[1], to = xlim[2], n = 512,
+                   na.rm = TRUE)
+    den_height <- den$y / max(den$y) * cloud_height
+    polygon(c(den$x, rev(den$x)),
+            c(rep(yy, length(den$x)), rev(yy + den_height)),
+            col = celest_alpha_col(col, 0.28),
+            border = celest_alpha_col(col, 0.85), lwd = 0.8)
+
+    # Every observed target statistic is plotted.
+    point_y <- yy - z$point_offset
+    points(z$stat, point_y, pch = 16, cex = point_cex,
+           col = celest_alpha_col(col, point_alpha))
+
+    # Compact horizontal boxplot.
+    bs <- boxplot.stats(z$stat)$stats
+    rect(bs[2], yy - 0.035, bs[4], yy + 0.035,
+         col = "white", border = "black", lwd = 0.9)
+    segments(bs[1], yy, bs[2], yy, lwd = 0.8)
+    segments(bs[4], yy, bs[5], yy, lwd = 0.8)
+    segments(bs[1], yy - 0.025, bs[1], yy + 0.025, lwd = 0.8)
+    segments(bs[5], yy - 0.025, bs[5], yy + 0.025, lwd = 0.8)
+    segments(bs[3], yy - 0.05, bs[3], yy + 0.05, lwd = 1.4)
+
+    # Top targets by absolute standard-network MLM score influence.
+    top <- z[order(abs(z$MLM_score_influence), decreasing = TRUE), ]
+    top <- head(top, n_label)
+    top_y <- yy - top$point_offset
+
+    pos <- celest_label_positions(top$stat, top$target_label, xlim,
+                                  cex = cex.label.small,
+                                  n_lanes = length(label_lanes))
+    label_y <- yy - label_lanes[pos$lane]
+
+    ## Apply manual nudges, if any are given for this TF's labels.
+    lab_x <- pos$x_text
+    lab_y <- label_y
+    off_tf <- celest_raincloud_label_offsets[celest_raincloud_label_offsets$TF == tf, ]
+    if (nrow(off_tf)) {
+      m <- match(top$target_label, off_tf$target_label)
+      has_off <- !is.na(m)
+      lab_x[has_off] <- lab_x[has_off] + off_tf$dx[m[has_off]]
+      lab_y[has_off] <- lab_y[has_off] + off_tf$dy[m[has_off]]
+    }
+
+    # Highlight the corresponding real data points, then add leader lines.
+    points(top$stat, top_y, pch = 21, cex = 0.78,
+           col = "black", bg = celest_alpha_col(col, 0.92), lwd = 0.8)
+    segments(top$stat, top_y - 0.015,
+             lab_x, lab_y + 0.025,
+             col = "grey35", lwd = 0.55)
+    text(lab_x, lab_y, labels = .format_legend(top$target_label, patterns = c("-", "\\.")),
+         cex = cex.label.small, xpd = NA) # cex = label_cex, xpd = NA)
+  }
+
+  mtext("Standard CelEsT target set", side = 2, line = 4.8, cex = 0.82, las = 3)
+
+  ## -- Compact activity-score table ---------------------------------------
+
+  table_y  <- rev(seq_len(n_tf))          # was: rev(seq_along(tf_order)) -- equivalent,
+  # just makes the n_tf dependency explicit
+  header_y <- n_tf + 0.55                  # was: hardcoded 4.55 (only correct when n_tf==4)
+  table_ylim <- c(0.25, header_y + 0.25)   # was: hardcoded c(0.25, 4.8)
+  table_cex   <- cex.text # 0.73 * size_scale         # was: hardcoded 0.73 / 0.72
+  caption_cex <- cex.text # 0.58 * size_scale         # was: hardcoded 0.58
+
+  par(mar = c(1.0, 5.8, 0.1, 0.7))
+  plot.new()
+  # plot.window(xlim = c(0.2, 4.65), ylim = table_ylim)
+  plot.window(xlim = c(0.1, 4.65), ylim = table_ylim)
+
+  method_order <- c("MLM", "orthMLM", "ULM")
+  method_x <- c(2.35, 3.25, 4.08)
+
+  text(0.25, header_y+0.3, "TF", adj = 0, font = 2, cex = cex.text)
+  text(method_x, header_y+0.3, method_order, font = 2, cex = cex.text)
+
+  for (i in seq_along(tf_order)) {
+    tf <- tf_order[i]
+    yy <- table_y[i]
+    text(0.25, yy, tf_labels[tf], adj = 0, cex = cex.text)
+
+    for (j in seq_along(method_order)) {
+      method <- method_order[j]
+      a <- activity_dat[activity_dat$TF == tf & activity_dat$method == method, ]
+      if (nrow(a) == 0) {
+        label <- "NA"; sig_font <- 1
+      } else {
+        label <- celest_format_score(a$score[1])
+        sig_font <- if (is.finite(a$FDR[1]) && a$FDR[1] < 0.05) 2 else 1
+      }
+      text(method_x[j], yy, label, font = sig_font, cex = cex.text)
+    }
+  }
+
+  text(4.55, 0.05, "Bold: FDR < 0.05", adj = 1, cex = cex.text, xpd = NA)
+  text(0.25, 0.05,
+       paste0("Labels: top ", n_label, " targets per TF by |MLM score influence|"),
+       adj = 0, cex = cex.text, xpd = NA)
+
+
+  # page 13: CelEsT network coverage and depth bias ----
+  celest_bias_dir <- celest_dir
+  rank_bin <- read.csv(
+    file.path(celest_bias_dir, "GO_CelEsT_rank_bin_summary.csv"),
+    stringsAsFactors = FALSE
+  )
+  cov_mod <- read.csv(
+    file.path(celest_bias_dir, "GO_CelEsT_adjusted_coverage_models.csv"),
+    stringsAsFactors = FALSE
+  )
+  depth_mod <- read.csv(
+    file.path(celest_bias_dir, "GO_CelEsT_adjusted_depth_models.csv"),
+    stringsAsFactors = FALSE
+  )
+
   dev.off(pdf_device)
+
+  page13_file <- tempfile(
+    pattern = "SFIG13_page13_",
+    tmpdir = dirname(output_file),
+    fileext = ".pdf"
+  )
+  cairo_pdf(page13_file, width = 7.2, height = 7.4, onefile = TRUE)
+  page13_device <- dev.cur()
+  announce_page(13)
+
+  layout(matrix(1:4, nrow = 4), heights = c(0.4, 2.4, 2.4, 2.2))
+  base_par()
+
+  par(mar = c(0, 0, 0, 0))
+  plot.new()
+  text(x = -0.03, y = 0.7, cex = par("cex.main"), font = 2, adj = 0, xpd = NA,
+       labels = maintitle)
+  text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, xpd = NA,
+       labels = pagetitles[page_number])
+
+  draw_rankbin("CelEsT_percent", "CelEsT membership (%)", ylim = c(35, 100))
+  mtext("Response-strength bias: CelEsT coverage across ranked transcriptome",
+        side = 3, font = 2, cex = cex.text)
+  fig_label("A", cex = 1.5, font = 2)
+
+  draw_coverage_or(outcomes = "in_CelEsT", labels = "in CelEsT", xlim = c(0.8, 2.3))
+  mtext("Directional coverage bias (odds ratio adjusted for expression level and stat, negative vs positive)",
+        side = 3, font = 2, cex = cex.text, adj = 1)
+  fig_label("B", cex = 1.5, font = 2)
+
+  draw_depth_bars(
+    "n_CelEsT_TFs",
+    "Adjusted relative TF connectivity [no bias = 1.0]",
+    xlim = c(0.8, 1.25)
+  )
+  mtext("Directional depth bias: TF connectivity among CelEsT members",
+        side = 3, font = 2, cex = cex.text)
+  fig_label("C", cex = 1.5, font = 2)
+
+  dev.off(page13_device)
+
+  pdftk <- Sys.which("pdftk")
+  if (!nzchar(pdftk)) {
+    unlink(page13_file)
+    stop("pdftk is required to combine the two source-rendered SFIG13 page sizes")
+  }
+  merged_output <- tempfile(
+    pattern = "SFIG13_merged_",
+    tmpdir = dirname(output_file),
+    fileext = ".pdf"
+  )
+  merge_status <- system2(
+    pdftk,
+    c(
+      paste0("A=", normalizePath(output_file)),
+      paste0("B=", normalizePath(page13_file)),
+      "cat", "A1-end", "B1", "output", merged_output
+    )
+  )
+  unlink(page13_file)
+  if (!identical(merge_status, 0L) || !file.exists(merged_output)) {
+    stop("Failed to combine the source-rendered SFIG13 pages")
+  }
+  if (!file.rename(merged_output, output_file)) {
+    unlink(merged_output)
+    stop("Failed to replace SFIG13 with the merged 13-page PDF")
+  }
+
   if (!debug) on.exit(NULL, add = FALSE)
   message("Finished SFIG13: ", output_file)
   invisible(output_file)
 }
 
-if (sys.nframe() == 0L) {
-  debug_arg <- "--debug" %in% commandArgs(trailingOnly = TRUE)
-  render_SFIG13(debug = debug_arg)
-}
+# Run from the with_modifiers_and_RNAseq project root.
+# RStudio Source and Rscript both render outputs/figures/supplementary/SFIG13.pdf.
+render_SFIG13(debug = interactive() || "--debug" %in% commandArgs(trailingOnly = TRUE))

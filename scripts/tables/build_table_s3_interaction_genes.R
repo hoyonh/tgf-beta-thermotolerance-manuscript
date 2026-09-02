@@ -9,6 +9,14 @@ annotation_path <- file.path(
   repo_root, "data", "rnaseq", "annotations",
   "interaction_gene_annotations.csv"
 )
+go_coverage_path <- file.path(
+  repo_root, "data", "rnaseq", "go_annotation_bias",
+  "gene_level_go_annotation_and_wald_statistics.csv"
+)
+celest_coverage_path <- file.path(
+  repo_root, "data", "rnaseq", "celest",
+  "celest_target_wbgene_ids.tsv"
+)
 output_path <- file.path(
   repo_root, "outputs", "supplementary_tables",
   "Table_S3_interaction_genes.tsv"
@@ -20,7 +28,9 @@ input_paths <- c(
   ),
   heat_n2 = file.path(de_dir, "DE_N2_heat_vs_control_apeglm.csv"),
   heat_sma9 = file.path(de_dir, "DE_107_heat_vs_control_apeglm.csv"),
-  annotation = annotation_path
+  annotation = annotation_path,
+  go_coverage = go_coverage_path,
+  celest_coverage = celest_coverage_path
 )
 missing_inputs <- input_paths[!file.exists(input_paths)]
 if (length(missing_inputs)) {
@@ -244,6 +254,42 @@ select_informative_go <- function(term_string, max_terms = 3L) {
 
 go_bp_terms <- vapply(ann$GO_BP_terms, select_informative_go, character(1))
 
+# Coverage flags reproduce the Y/- convention used in the former SFIG14
+# interaction-gene table. GO:BP means membership in the GO:BP gene universe
+# used for gseGO; CelEsT means membership in the standard CelEsT target set.
+go_coverage <- read.csv(
+  go_coverage_path, stringsAsFactors = FALSE, check.names = FALSE
+)
+required_go_coverage <- c("WBGene", "has_GOBP")
+missing_go_coverage <- setdiff(required_go_coverage, names(go_coverage))
+if (length(missing_go_coverage)) {
+  stop("GO coverage input is missing: ",
+       paste(missing_go_coverage, collapse = ", "))
+}
+if (anyNA(go_coverage$WBGene) || anyDuplicated(go_coverage$WBGene)) {
+  stop("GO coverage input must contain unique, non-missing WBGene IDs")
+}
+go_coverage_index <- match(selected$WBGene, go_coverage$WBGene)
+if (anyNA(go_coverage_index)) {
+  stop("GO coverage input is missing selected genes: ",
+       paste(selected$WBGene[is.na(go_coverage_index)], collapse = ", "))
+}
+go_bp_coverage <- ifelse(
+  go_coverage$has_GOBP[go_coverage_index], "Y", "-"
+)
+
+celest_coverage <- read.delim(
+  celest_coverage_path, stringsAsFactors = FALSE, check.names = FALSE
+)
+if (!identical(names(celest_coverage), "WBGene_ID") ||
+    anyNA(celest_coverage$WBGene_ID) ||
+    anyDuplicated(celest_coverage$WBGene_ID)) {
+  stop("CelEsT coverage input must contain one unique, non-missing WBGene_ID column")
+}
+celest_coverage_flag <- ifelse(
+  selected$WBGene %in% celest_coverage$WBGene_ID, "Y", "-"
+)
+
 table_data <- data.frame(
   gene_symbol = selected$Symbol,
   WBGene_ID = selected$WBGene,
@@ -253,6 +299,8 @@ table_data <- data.frame(
   N2_heat_response_apeglm_log2FC = selected$N2_heat_log2FC_apeglm,
   sma9_heat_response_apeglm_log2FC = selected$sma9_heat_log2FC_apeglm,
   heat_response_pattern = selected$heat_response,
+  GO_BP_coverage = go_bp_coverage,
+  CelEsT_coverage = celest_coverage_flag,
   informative_GO_BP_terms = go_bp_terms,
   WormCat_category = ann$WormCat_category,
   interaction_direction = selected$interaction_direction,
@@ -267,6 +315,10 @@ if (nrow(table_data) != 32L ||
 }
 if (sum(!is.na(table_data$informative_GO_BP_terms)) != 13L) {
   stop("Expected GO:BP terms for 13 of 32 genes")
+}
+if (sum(table_data$GO_BP_coverage == "Y") != 13L ||
+    sum(table_data$CelEsT_coverage == "Y") != 29L) {
+  stop("Expected GO:BP coverage for 13 genes and CelEsT coverage for 29 genes")
 }
 
 dir.create(dirname(output_path), recursive = TRUE, showWarnings = FALSE)

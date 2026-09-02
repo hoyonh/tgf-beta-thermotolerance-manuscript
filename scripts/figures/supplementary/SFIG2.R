@@ -19,14 +19,14 @@ par(lwd=0.8)                    #  line thickness (default = 1)
 par(mgp=c(3,0.5,0))             #  c(label,tick mark label,tick mark) = these are positions
 par(tck=-0.02)                  #  length of tick marks (default = -0.1)  ## must use separate axis line
 
-titles <- c(expression(bold("Fig S2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")), 
-            expression(bold("Fig S2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")),
-            expression(bold("Fig S2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")),
-            expression(bold("Fig S2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")),
-            expression(bold("Fig S2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")),
-            expression(bold("Fig S2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")),
-            expression(bold("Fig S2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")),
-            expression(bold("Fig S2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates"))
+titles <- c(expression(bold("Supplementary Fig. 2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")), 
+            expression(bold("Supplementary Fig. 2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")),
+            expression(bold("Supplementary Fig. 2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")),
+            expression(bold("Supplementary Fig. 2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")),
+            expression(bold("Supplementary Fig. 2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")),
+            expression(bold("Supplementary Fig. 2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")),
+            expression(bold("Supplementary Fig. 2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates")),
+            expression(bold("Supplementary Fig. 2. Thermotolerance variability across DBL-1/SMA pathway backcross isolates"))
 )
 titles2 <- c(expression(bold("(page 1)"~bolditalic("dbl-1(nk3)")~"strains")), 
              expression(bold("(page 2)"~bolditalic("dbl-1(ok3749)")~"strains")), 

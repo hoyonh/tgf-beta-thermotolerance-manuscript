@@ -1,0 +1,121 @@
+source	condition	score	p_value	FDR	rank_abs	rank_positive	rank_negative	method	network	TF	TF_GeneName
+F25D7.3	heat_vs_control_N2	-0.251236831389794	0.801633764862431	0.911365569146366	425	255	231	MLM	CelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+F25D7.3	heat_vs_control_N2	-0.506581147322803	0.612454693914357	0.837438050862489	343	281	189	orthMLM	orthCelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+F25D7.3	heat_vs_control_N2	-3.53237442938679	0.000412810824641787	0.000841232142652381	238	332	154	ULM	CelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+K02B9.4	heat_vs_control_N2	-0.896285226556495	0.370111960254151	0.641086788297368	280	327	159	MLM	CelEsT	elt-3	Transcription factor elt-3
+K02B9.4	heat_vs_control_N2	-2.09803455652816	0.0359154365527166	0.191412951627546	88	424	46	orthMLM	orthCelEsT	elt-3	Transcription factor elt-3
+K02B9.4	heat_vs_control_N2	-4.23103479633106	2.33696207037179e-05	5.69561107603176e-05	199	356	130	ULM	CelEsT	elt-3	Transcription factor elt-3
+F39B2.1	heat_vs_control_N2	1.81744586530079	0.0691648325901525	0.269994240508664	124	55	431	MLM	CelEsT	hinf-1	C2H2-type domain-containing protein
+F39B2.1	heat_vs_control_N2	0.851267707317003	0.394631526999775	0.685489578381091	270	121	349	orthMLM	orthCelEsT	hinf-1	C2H2-type domain-containing protein
+F39B2.1	heat_vs_control_N2	5.5490873317045	2.90953458684084e-08	1.06099569520136e-07	133	50	436	ULM	CelEsT	hinf-1	C2H2-type domain-containing protein
+W02C12.3	heat_vs_control_N2	2.43854919304414	0.0147555726520542	0.0993951768923097	72	36	450	MLM	CelEsT	hlh-30	Helix-loop-helix protein 30
+W02C12.3	heat_vs_control_N2	0.861086016396546	0.38920167773385	0.678570954859388	269	120	350	orthMLM	orthCelEsT	hlh-30	Helix-loop-helix protein 30
+W02C12.3	heat_vs_control_N2	-1.20819991074406	0.226985238184852	0.270486094642882	407	240	246	ULM	CelEsT	hlh-30	Helix-loop-helix protein 30
+F22D6.2	heat_vs_control_N2	-2.68342064871504	0.00729372568495432	0.0589576159533808	60	455	31	MLM	CelEsT	mstr-1	AN1-type domain-containing protein
+F22D6.2	heat_vs_control_N2	-3.27187012309267	0.00107031641795518	0.0152114666673024	33	458	12	orthMLM	orthCelEsT	mstr-1	AN1-type domain-containing protein
+F22D6.2	heat_vs_control_N2	-2.66708767467467	0.007657578704535	0.0125711465734358	295	299	187	ULM	CelEsT	mstr-1	AN1-type domain-containing protein
+F40G9.11	heat_vs_control_N2	-1.59479289180015	0.110775420432442	0.347912218204229	154	403	83	MLM	CelEsT	mxl-2	Max-like protein homolog 2
+F40G9.11	heat_vs_control_N2	-1.07583555631086	0.282014645607443	0.580651060039719	227	344	126	orthMLM	orthCelEsT	mxl-2	Max-like protein homolog 2
+F40G9.11	heat_vs_control_N2	-1.20854025261674	0.226854387496802	0.270486094642882	406	241	245	ULM	CelEsT	mxl-2	Max-like protein homolog 2
+W05B5.3	heat_vs_control_N2	-1.92926835553825	0.053712636201613	0.22265494493831	117	422	64	MLM	CelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+W05B5.3	heat_vs_control_N2	-1.1241462444444	0.260965376622186	0.570690191098212	213	351	119	orthMLM	orthCelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+W05B5.3	heat_vs_control_N2	-8.72722244594131	2.81952845937644e-18	3.33529586048189e-17	41	461	25	ULM	CelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+Y47D3A.6	heat_vs_control_N2	-1.93911008861679	0.0525029256782003	0.221425382208062	115	424	62	MLM	CelEsT	tra-1	Sex-determining transformer protein 1
+Y47D3A.6	heat_vs_control_N2	-0.724610588554748	0.468699999996115	0.741963329282826	296	309	161	orthMLM	orthCelEsT	tra-1	Sex-determining transformer protein 1
+Y47D3A.6	heat_vs_control_N2	-3.41076521216987	0.00064914059105935	0.00125933274665514	250	325	161	ULM	CelEsT	tra-1	Sex-determining transformer protein 1
+F25D7.3	heat_vs_control_sma9	-1.94745311573893	0.0514953498730426	0.20640698089608	121	421	65	MLM	CelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+F25D7.3	heat_vs_control_sma9	-2.29995109740748	0.0214619168775846	0.124267148340583	81	427	43	orthMLM	orthCelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+F25D7.3	heat_vs_control_sma9	-6.76170955858495	1.40289918715013e-11	6.35893556792347e-11	107	409	77	ULM	CelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+K02B9.4	heat_vs_control_sma9	-2.10861359430182	0.0349911837383753	0.157136334380667	108	427	59	MLM	CelEsT	elt-3	Transcription factor elt-3
+K02B9.4	heat_vs_control_sma9	-3.10009324440969	0.00193746227060001	0.0216349953550334	42	451	19	orthMLM	orthCelEsT	elt-3	Transcription factor elt-3
+K02B9.4	heat_vs_control_sma9	-7.37878404810266	1.66241102764033e-13	9.05920616186025e-13	89	423	63	ULM	CelEsT	elt-3	Transcription factor elt-3
+F39B2.1	heat_vs_control_sma9	2.43444365778584	0.0149239730463241	0.0927964990700922	78	35	451	MLM	CelEsT	hinf-1	C2H2-type domain-containing protein
+F39B2.1	heat_vs_control_sma9	1.45561880885793	0.145514762509279	0.404668940986966	168	75	395	orthMLM	orthCelEsT	hinf-1	C2H2-type domain-containing protein
+F39B2.1	heat_vs_control_sma9	6.17078770686669	6.93101453490684e-10	2.47172209516898e-09	136	35	451	ULM	CelEsT	hinf-1	C2H2-type domain-containing protein
+W02C12.3	heat_vs_control_sma9	3.32343981913043	0.000890849463884035	0.0154307853565628	28	16	470	MLM	CelEsT	hlh-30	Helix-loop-helix protein 30
+W02C12.3	heat_vs_control_sma9	1.12563020487865	0.260336480588202	0.546569088934102	223	97	373	orthMLM	orthCelEsT	hlh-30	Helix-loop-helix protein 30
+W02C12.3	heat_vs_control_sma9	-1.79395004516404	0.0728368514883758	0.0957340730944776	369	239	247	ULM	CelEsT	hlh-30	Helix-loop-helix protein 30
+F22D6.2	heat_vs_control_sma9	-1.56890808758734	0.116686240646657	0.338879201878017	167	394	92	MLM	CelEsT	mstr-1	AN1-type domain-containing protein
+F22D6.2	heat_vs_control_sma9	-2.20537127972141	0.0274401377590652	0.142993606766684	90	420	50	orthMLM	orthCelEsT	mstr-1	AN1-type domain-containing protein
+F22D6.2	heat_vs_control_sma9	-2.01904790155713	0.0434960942458481	0.0579549607396602	364	244	242	ULM	CelEsT	mstr-1	AN1-type domain-containing protein
+F40G9.11	heat_vs_control_sma9	-0.620175193739904	0.535149992317326	0.770783275097285	336	299	187	MLM	CelEsT	mxl-2	Max-like protein homolog 2
+F40G9.11	heat_vs_control_sma9	-0.1423739095691	0.886786198838804	0.943090084479363	441	230	240	orthMLM	orthCelEsT	mxl-2	Max-like protein homolog 2
+F40G9.11	heat_vs_control_sma9	-0.658452216917289	0.510255477016722	0.554874229491279	446	209	277	ULM	CelEsT	mxl-2	Max-like protein homolog 2
+W05B5.3	heat_vs_control_sma9	-2.66812572159463	0.0076341331844018	0.056099312036892	66	451	35	MLM	CelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+W05B5.3	heat_vs_control_sma9	-2.15341268971701	0.0312989648630124	0.157841016352181	93	419	51	orthMLM	orthCelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+W05B5.3	heat_vs_control_sma9	-11.3901708393128	5.83985819806081e-30	1.49070064529447e-28	19	478	8	ULM	CelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+Y47D3A.6	heat_vs_control_sma9	-2.81987190966479	0.00480932503906125	0.0420326768522659	54	460	26	MLM	CelEsT	tra-1	Sex-determining transformer protein 1
+Y47D3A.6	heat_vs_control_sma9	-1.53726865957054	0.124244401359766	0.373529642549554	156	384	86	orthMLM	orthCelEsT	tra-1	Sex-determining transformer protein 1
+Y47D3A.6	heat_vs_control_sma9	-4.92452935532218	8.52652201096107e-07	2.15383498714381e-06	192	346	140	ULM	CelEsT	tra-1	Sex-determining transformer protein 1
+F25D7.3	interaction	-6.1166573885087	9.74533384859344e-10	4.72648691656782e-07	1	485	1	MLM	CelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+F25D7.3	interaction	-6.52980610472051	6.75436339480932e-11	3.16779643216557e-08	1	469	1	orthMLM	orthCelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+F25D7.3	interaction	-12.8750295504024	8.91380326631621e-38	2.16159729208168e-35	2	484	2	ULM	CelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+K02B9.4	interaction	-4.68178325493241	2.86381828533223e-06	0.000694475934193065	2	484	2	MLM	CelEsT	elt-3	Transcription factor elt-3
+K02B9.4	interaction	-4.02044129253348	5.83163566614932e-05	0.00911679042474677	3	467	3	orthMLM	orthCelEsT	elt-3	Transcription factor elt-3
+K02B9.4	interaction	-12.8852258547111	7.81949014644193e-38	2.16159729208168e-35	1	485	1	ULM	CelEsT	elt-3	Transcription factor elt-3
+F39B2.1	interaction	2.74033285503789	0.00614351021770531	0.163293724881813	16	8	478	MLM	CelEsT	hinf-1	C2H2-type domain-containing protein
+F39B2.1	interaction	2.55745304684055	0.0105519729676082	0.176745547207437	28	11	459	orthMLM	orthCelEsT	hinf-1	C2H2-type domain-containing protein
+F39B2.1	interaction	3.5727328969873	0.000354138786012188	0.000964928714696131	178	8	478	ULM	CelEsT	hinf-1	C2H2-type domain-containing protein
+W02C12.3	interaction	3.69729495508746	0.000218530597039469	0.0353291131880475	3	1	485	MLM	CelEsT	hlh-30	Helix-loop-helix protein 30
+W02C12.3	interaction	1.18579758683958	0.235717266700165	0.744254262297587	145	61	409	orthMLM	orthCelEsT	hlh-30	Helix-loop-helix protein 30
+W02C12.3	interaction	-2.33085435106793	0.0197713273039871	0.03659959443677	262	241	245	ULM	CelEsT	hlh-30	Helix-loop-helix protein 30
+F22D6.2	interaction	3.40103148811349	0.000672722105808029	0.0784471773988068	4	2	484	MLM	CelEsT	mstr-1	AN1-type domain-containing protein
+F22D6.2	interaction	3.1080121405933	0.00188631886244408	0.0737236288738563	12	4	466	orthMLM	orthCelEsT	mstr-1	AN1-type domain-containing protein
+F22D6.2	interaction	1.81225071530409	0.0699630602937508	0.110737272590718	306	30	456	ULM	CelEsT	mstr-1	AN1-type domain-containing protein
+F40G9.11	interaction	3.29947055657317	0.000970480545139878	0.0784471773988068	6	3	483	MLM	CelEsT	mxl-2	Max-like protein homolog 2
+F40G9.11	interaction	3.23533446911076	0.00121710873866074	0.063424888714654	9	2	468	orthMLM	orthCelEsT	mxl-2	Max-like protein homolog 2
+F40G9.11	interaction	1.9628889303362	0.0496734789475649	0.0813020758897872	296	25	461	ULM	CelEsT	mxl-2	Max-like protein homolog 2
+W05B5.3	interaction	-2.82340837601693	0.00475661063757137	0.163293724881813	12	480	6	MLM	CelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+W05B5.3	interaction	-4.05342376527044	5.06770212024768e-05	0.00911679042474677	2	468	2	orthMLM	orthCelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+W05B5.3	interaction	-11.4706473651072	2.32599394598336e-30	2.25621412760386e-28	5	481	5	ULM	CelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+Y47D3A.6	interaction	-3.34253659064079	0.000831788661447767	0.0784471773988068	5	483	3	MLM	CelEsT	tra-1	Sex-determining transformer protein 1
+Y47D3A.6	interaction	-2.94952017621907	0.00318660687616729	0.0870411359300268	17	459	11	orthMLM	orthCelEsT	tra-1	Sex-determining transformer protein 1
+Y47D3A.6	interaction	-6.25940520794799	3.94627387063619e-10	3.61121288161991e-09	53	433	53	ULM	CelEsT	tra-1	Sex-determining transformer protein 1
+F25D7.3	sma9_vs_N2_control	1.44927927413367	0.147276339860088	0.5923292666853	120	51	435	MLM	CelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+F25D7.3	sma9_vs_N2_control	1.89805566926442	0.0577040867905602	0.388013827264029	68	24	446	orthMLM	orthCelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+F25D7.3	sma9_vs_N2_control	-3.71568119123754	0.000203231010721601	0.00087674875697464	112	385	101	ULM	CelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+K02B9.4	sma9_vs_N2_control	-2.64666831640762	0.00813569852164221	0.119570114636257	33	466	20	MLM	CelEsT	elt-3	Transcription factor elt-3
+K02B9.4	sma9_vs_N2_control	-1.95341818669905	0.0507849091825139	0.366432652409215	65	427	43	orthMLM	orthCelEsT	elt-3	Transcription factor elt-3
+K02B9.4	sma9_vs_N2_control	-10.033741962079	1.23859404477604e-23	2.61181787702774e-22	23	463	23	ULM	CelEsT	elt-3	Transcription factor elt-3
+F39B2.1	sma9_vs_N2_control	0.468779314335045	0.639232840155719	0.903910094702794	342	166	320	MLM	CelEsT	hinf-1	C2H2-type domain-containing protein
+F39B2.1	sma9_vs_N2_control	0.126544788672363	0.899302054194501	0.986740522228915	426	214	256	orthMLM	orthCelEsT	hinf-1	C2H2-type domain-containing protein
+F39B2.1	sma9_vs_N2_control	0.426166048552624	0.669991626546433	0.790043806985388	411	108	378	ULM	CelEsT	hinf-1	C2H2-type domain-containing protein
+W02C12.3	sma9_vs_N2_control	6.27504981929768	3.5718763913642e-10	8.6618002490582e-08	2	1	485	MLM	CelEsT	hlh-30	Helix-loop-helix protein 30
+W02C12.3	sma9_vs_N2_control	3.79579873057839	0.000147631862490279	0.00629448577344916	11	2	468	orthMLM	orthCelEsT	hlh-30	Helix-loop-helix protein 30
+W02C12.3	sma9_vs_N2_control	-0.827422219262961	0.408008061721055	0.593608715605137	333	224	262	ULM	CelEsT	hlh-30	Helix-loop-helix protein 30
+F22D6.2	sma9_vs_N2_control	0.918995185166186	0.35810991877754	0.805864755123727	213	104	382	MLM	CelEsT	mstr-1	AN1-type domain-containing protein
+F22D6.2	sma9_vs_N2_control	0.883773967987063	0.376829569543379	0.769708085343408	225	106	364	orthMLM	orthCelEsT	mstr-1	AN1-type domain-containing protein
+F22D6.2	sma9_vs_N2_control	-2.6024671627369	0.00926266962159078	0.0273926510150703	164	342	144	ULM	CelEsT	mstr-1	AN1-type domain-containing protein
+F40G9.11	sma9_vs_N2_control	-3.47533202473601	0.000511375578261494	0.0190782427274481	13	476	10	MLM	CelEsT	mxl-2	Max-like protein homolog 2
+F40G9.11	sma9_vs_N2_control	-3.21672205536388	0.00129884123133945	0.0380722835936376	16	458	12	orthMLM	orthCelEsT	mxl-2	Max-like protein homolog 2
+F40G9.11	sma9_vs_N2_control	-5.89741947065425	3.75412560528983e-09	3.50144407416455e-08	52	439	47	ULM	CelEsT	mxl-2	Max-like protein homolog 2
+W05B5.3	sma9_vs_N2_control	0.466135599254477	0.641123860985074	0.903910094702794	344	167	319	MLM	CelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+W05B5.3	sma9_vs_N2_control	0.394825234444686	0.692976359971245	0.931715463570217	344	166	304	orthMLM	orthCelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+W05B5.3	sma9_vs_N2_control	-2.92037448190634	0.00350017136401871	0.0115423256138434	147	357	129	ULM	CelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+Y47D3A.6	sma9_vs_N2_control	-2.74671265700817	0.0060253318636258	0.0974095317952838	30	468	18	MLM	CelEsT	tra-1	Sex-determining transformer protein 1
+Y47D3A.6	sma9_vs_N2_control	-1.24410294119291	0.213477226021774	0.625755118776325	160	380	90	orthMLM	orthCelEsT	tra-1	Sex-determining transformer protein 1
+Y47D3A.6	sma9_vs_N2_control	-13.634398025286	3.92671571395596e-42	1.12026889486391e-40	17	469	17	ULM	CelEsT	tra-1	Sex-determining transformer protein 1
+F25D7.3	sma9_vs_N2_heat	-1.40584696933274	0.159786150525376	0.541932048984668	143	406	80	MLM	CelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+F25D7.3	sma9_vs_N2_heat	-1.16720619285776	0.243141949226213	0.716825472492584	158	378	92	orthMLM	orthCelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+F25D7.3	sma9_vs_N2_heat	-9.16778601571863	5.30298375113478e-20	8.03733474781365e-19	32	454	32	ULM	CelEsT	blmp-1	B lymphocyte-induced maturation protein 1 homolog
+K02B9.4	sma9_vs_N2_heat	-4.53814511018588	5.7103799433797e-06	0.000346191784067394	8	480	6	MLM	CelEsT	elt-3	Transcription factor elt-3
+K02B9.4	sma9_vs_N2_heat	-3.63947303173699	0.000273930328113756	0.00763313418240844	16	458	12	orthMLM	orthCelEsT	elt-3	Transcription factor elt-3
+K02B9.4	sma9_vs_N2_heat	-15.1251003434069	2.18624317167135e-51	5.30163969130303e-50	20	466	20	ULM	CelEsT	elt-3	Transcription factor elt-3
+F39B2.1	sma9_vs_N2_heat	1.65772135751413	0.0973904586070307	0.412959042423374	113	48	438	MLM	CelEsT	hinf-1	C2H2-type domain-containing protein
+F39B2.1	sma9_vs_N2_heat	1.26553896470872	0.20569391033293	0.665313406525131	145	57	413	orthMLM	orthCelEsT	hinf-1	C2H2-type domain-containing protein
+F39B2.1	sma9_vs_N2_heat	1.96131554029304	0.0498566377917439	0.0833809287206751	290	34	452	ULM	CelEsT	hinf-1	C2H2-type domain-containing protein
+W02C12.3	sma9_vs_N2_heat	7.5728464927204	3.82054882533724e-14	1.85296618028856e-11	1	1	485	MLM	CelEsT	hlh-30	Helix-loop-helix protein 30
+W02C12.3	sma9_vs_N2_heat	4.15511842545358	3.26559872720785e-05	0.00153156580306048	10	2	468	orthMLM	orthCelEsT	hlh-30	Helix-loop-helix protein 30
+W02C12.3	sma9_vs_N2_heat	-1.86592203649431	0.0620674913912549	0.102390249403941	294	227	259	ULM	CelEsT	hlh-30	Helix-loop-helix protein 30
+F22D6.2	sma9_vs_N2_heat	2.4989230061561	0.0124656277756758	0.137405215254608	44	18	468	MLM	CelEsT	mstr-1	AN1-type domain-containing protein
+F22D6.2	sma9_vs_N2_heat	2.35668156495954	0.018449273628651	0.166398256381487	52	19	451	orthMLM	orthCelEsT	mstr-1	AN1-type domain-containing protein
+F22D6.2	sma9_vs_N2_heat	-1.62908940046256	0.103310479709874	0.159065341775521	315	210	276	ULM	CelEsT	mstr-1	AN1-type domain-containing protein
+F40G9.11	sma9_vs_N2_heat	-1.84129337469597	0.065594373477811	0.324625215681004	98	430	56	MLM	CelEsT	mxl-2	Max-like protein homolog 2
+F40G9.11	sma9_vs_N2_heat	-1.63012142932381	0.103092627106839	0.451873290776704	107	401	69	orthMLM	orthCelEsT	mxl-2	Max-like protein homolog 2
+F40G9.11	sma9_vs_N2_heat	-4.78695869348235	1.70586923226931e-06	6.56842564221425e-06	125	371	115	ULM	CelEsT	mxl-2	Max-like protein homolog 2
+W05B5.3	sma9_vs_N2_heat	-0.871062130633142	0.383731388152622	0.810019311914063	223	364	122	MLM	CelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+W05B5.3	sma9_vs_N2_heat	-1.42763331605568	0.153414077787103	0.571936024142476	125	390	80	orthMLM	orthCelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+W05B5.3	sma9_vs_N2_heat	-7.80327752262071	6.33924241193874e-15	6.14906513958057e-14	50	441	45	ULM	CelEsT	nhr-85	Nuclear hormone receptor family member nhr-85
+Y47D3A.6	sma9_vs_N2_heat	-4.17856597041043	2.94682191516554e-05	0.00142920862885529	10	478	8	MLM	CelEsT	tra-1	Sex-determining transformer protein 1
+Y47D3A.6	sma9_vs_N2_heat	-2.56858266794851	0.0102192004456297	0.122892436128214	39	443	27	orthMLM	orthCelEsT	tra-1	Sex-determining transformer protein 1
+Y47D3A.6	sma9_vs_N2_heat	-15.7786342046141	9.76976146456026e-56	2.78725547665396e-54	17	469	17	ULM	CelEsT	tra-1	Sex-determining transformer protein 1

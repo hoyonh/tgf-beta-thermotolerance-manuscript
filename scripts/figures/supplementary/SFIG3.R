@@ -23,7 +23,7 @@ par(tck=-0.02)                  #  length of tick marks (default = -0.1)  ## mus
 par(mar = c(0,0,0,0)) #  c(bottom,left,top,right)
 plot.new()
 text(x = -0.03, y = 0.5, cex = par("cex.main"), font = 2, adj = 0, 
-     labels = expression(bold("Fig S3. Thermotolerance of"~
+     labels = expression(bold("Supplementary Fig. 3. Thermotolerance of"~
                                 bolditalic("lin-31")~"backcross strains")), xpd = NA)
 
 nodes_sma6 <- data.frame(

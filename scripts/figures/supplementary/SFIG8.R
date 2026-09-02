@@ -21,7 +21,7 @@ par(tck=-0.02)                  #  length of tick marks (default = -0.1)  ## mus
 par(mar = c(0,0,0,0)) #  c(bottom,left,top,right)
 plot.new()
 text(x = -0.03, y = 0.7, cex = par("cex.main"), font = 2, adj = 0, 
-     "Fig S8. Thermotolerance of selected cross-pathway double mutants", xpd = NA)
+     "Supplementary Fig. 8. Thermotolerance of selected cross-pathway double mutants", xpd = NA)
 text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, 
      "(page 1) Standard-condition comparisons.", xpd = NA)
 
@@ -84,7 +84,7 @@ par(tck=-0.02)                  #  length of tick marks (default = -0.1)  ## mus
 par(mar = c(0,0,0,0)) #  c(bottom,left,top,right)
 plot.new()
 text(x = -0.03, y = 0.7, cex = par("cex.main"), font = 2, adj = 0, 
-     "Fig S8. Thermotolerance of selected cross-pathway double mutants", xpd = NA)
+     "Supplementary Fig. 8. Thermotolerance of selected cross-pathway double mutants", xpd = NA)
 text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, 
      "(page 2) Growth at 15 °C", xpd = NA)
 

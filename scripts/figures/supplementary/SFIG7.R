@@ -39,7 +39,7 @@ par(tck=-0.02)                  #  length of tick marks (default = -0.1)  ## mus
 par(mar = c(0,0,0,0)) #  c(bottom,left,top,right)
 plot.new()
 text(x = -0.04, y = 0.7, cex = par("cex.main"), font = 2, adj = 0, 
-     labels = expression(bold("Fig S7. L4 body size comparisons of"~
+     labels = expression(bold("L4 body size comparisons of"~
                                 bolditalic("sma-9")~"double mutants and related single mutants")), xpd = NA)
 text(x = -0.04, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, 
      labels = expression(bold("(page 1) Double mutants of"~
@@ -135,7 +135,7 @@ plotdim_combined(
 par(mar = c(0,0,0,0)) #  c(bottom,left,top,right)
 plot.new()
 text(x = -0.04, y = 0.7, cex = par("cex.main"), font = 2, adj = 0, 
-     labels = expression(bold("Fig S7. L4 body size comparisons of"~
+     labels = expression(bold("L4 body size comparisons of"~
                                 bolditalic("sma-9")~"double mutants and related single mutants")), xpd = NA)
 text(x = -0.04, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, 
      labels = expression(bold("(page 2) Double mutants of"~

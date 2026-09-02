@@ -19,9 +19,9 @@ par(lwd=0.8)                    #  line thickness (default = 1)
 par(mgp=c(3,0.5,0))             #  c(label,tick mark label,tick mark) = these are positions
 par(tck=-0.02)                  #  length of tick marks (default = -0.1)  ## must use separate axis line
 
-titles <- c(expression(bold("Fig S1. Thermotolerance comparisons for dauer-associated TGF-β pathway backcross isolates")), 
-            expression(bold("Fig S1. Thermotolerance comparisons for dauer-associated TGF-β pathway backcross isolates")),
-            expression(bold("Fig S1. Thermotolerance comparisons for dauer-associated TGF-β pathway backcross isolates"))
+titles <- c(expression(bold("Thermotolerance comparisons for dauer-associated TGF-β pathway backcross isolates")), 
+            expression(bold("Thermotolerance comparisons for dauer-associated TGF-β pathway backcross isolates")),
+            expression(bold("Thermotolerance comparisons for dauer-associated TGF-β pathway backcross isolates"))
 )
 titles2 <- c(expression(bold("(page 1)"~bolditalic("daf-7(ok3125)")~"strains")), 
              expression(bold("(page 2)"~bolditalic("daf-1(m40)")~"strains")),
