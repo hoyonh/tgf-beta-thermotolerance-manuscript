@@ -102,9 +102,14 @@ The script generated the pixel-level measurements retained in
 labels, experimental metadata, and the calibrated `length` and `width` columns
 were added during downstream data preparation.
 
-The repository does not contain the original microscopy images. The downstream
-statistical and figure-generation analyses use the reviewed measurements in the
-analysis-ready phenotype table.
+Repeated runs on the same image give similar but not identical dimensions. The
+values in the source-data table and the saved overlays are the record of the
+measurements used in the study.
+
+The repository does not contain the original microscopy images or overlays; these
+are to be archived separately in Zenodo. The downstream statistical and
+figure-generation analyses use the reviewed measurements in the analysis-ready
+phenotype table.
 
 ## Standard CSV columns
 
