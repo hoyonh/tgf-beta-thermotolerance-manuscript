@@ -118,6 +118,7 @@ and the [worm-size measurement documentation](docs/worm_size_measurement.md).
 - Pairwise significance marks in thermotolerance panels come from a quasibinomial F test with the dispersion floored
   at 1 (`p_binom_test()` in `scripts/common/plot_functions.R`).
 
+- Thermotolerance counts were checked against the laboratory notebook on 28 November 2026.
 - Each row of `data/phenotypes/thermotolerance.csv` represents one assay plate.
   Records are retained when the recorded total is at least 15 and `note` is not
   exactly `10 total`.
