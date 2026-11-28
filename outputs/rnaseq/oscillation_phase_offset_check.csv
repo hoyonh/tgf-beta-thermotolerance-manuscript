@@ -1,0 +1,5 @@
+contrast,n_osc,R2,offset_rad,offset_deg_approx,perm_p,direction_deg
+"baseline (sma-9 vs N2, control)",3647,0.0684,0.1098,6.3,0.000999000999000999,136
+"heat vs control, N2",3647,9e-04,0.0197,1.1,0.154845154845155,254
+"heat vs control, sma-9",3647,0.0027,0.0374,2.1,0.003996003996004,233
+interaction,3647,0.0031,0.0048,0.3,0.000999000999000999,112

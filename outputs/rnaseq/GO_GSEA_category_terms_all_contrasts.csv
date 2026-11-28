@@ -1,0 +1,1346 @@
+contrast,GO_ID,Description,setSize,NES,padj,category
+at_heat,GO:0030511,positive regulation of transforming growth factor beta receptor signaling pathway,10,1.67138076025152,0.0871595753747169,TGF-beta / BMP signaling
+at_heat,GO:1903846,positive regulation of cellular response to transforming growth factor beta stimulus,10,1.67138076025152,0.0871595753747169,TGF-beta / BMP signaling
+at_heat,GO:0030509,BMP signaling pathway,20,1.46373261607107,0.161907345859052,TGF-beta / BMP signaling
+at_heat,GO:0071772,response to BMP,20,1.46373261607107,0.161907345859052,TGF-beta / BMP signaling
+at_heat,GO:0071773,cellular response to BMP stimulus,20,1.46373261607107,0.161907345859052,TGF-beta / BMP signaling
+at_heat,GO:0141091,transforming growth factor beta receptor superfamily signaling pathway,38,1.29127335222313,0.304987960096319,TGF-beta / BMP signaling
+at_heat,GO:0030510,regulation of BMP signaling pathway,13,1.34527902201128,0.320141622460782,TGF-beta / BMP signaling
+at_heat,GO:0007179,transforming growth factor beta receptor signaling pathway,22,1.3287523214287,0.324761904761905,TGF-beta / BMP signaling
+at_heat,GO:0071559,response to transforming growth factor beta,22,1.3287523214287,0.324761904761905,TGF-beta / BMP signaling
+at_heat,GO:0071560,cellular response to transforming growth factor beta stimulus,22,1.3287523214287,0.324761904761905,TGF-beta / BMP signaling
+at_heat,GO:0017015,regulation of transforming growth factor beta receptor signaling pathway,17,1.02556392162057,0.654677445966012,TGF-beta / BMP signaling
+at_heat,GO:1903844,regulation of cellular response to transforming growth factor beta stimulus,17,1.02556392162057,0.654677445966012,TGF-beta / BMP signaling
+baseline,GO:0030511,positive regulation of transforming growth factor beta receptor signaling pathway,10,1.72923414816204,0.0191124764680303,TGF-beta / BMP signaling
+baseline,GO:1903846,positive regulation of cellular response to transforming growth factor beta stimulus,10,1.72923414816204,0.0191124764680303,TGF-beta / BMP signaling
+baseline,GO:0030509,BMP signaling pathway,20,1.57401278473181,0.0976464063552266,TGF-beta / BMP signaling
+baseline,GO:0071772,response to BMP,20,1.57401278473181,0.0976464063552266,TGF-beta / BMP signaling
+baseline,GO:0071773,cellular response to BMP stimulus,20,1.57401278473181,0.0976464063552266,TGF-beta / BMP signaling
+baseline,GO:0030510,regulation of BMP signaling pathway,13,1.51532838541248,0.151004398194358,TGF-beta / BMP signaling
+baseline,GO:0141091,transforming growth factor beta receptor superfamily signaling pathway,38,1.30903863099398,0.29036908974206,TGF-beta / BMP signaling
+baseline,GO:0007179,transforming growth factor beta receptor signaling pathway,22,1.29953913329372,0.338799748758065,TGF-beta / BMP signaling
+baseline,GO:0071559,response to transforming growth factor beta,22,1.29953913329372,0.338799748758065,TGF-beta / BMP signaling
+baseline,GO:0071560,cellular response to transforming growth factor beta stimulus,22,1.29953913329372,0.338799748758065,TGF-beta / BMP signaling
+baseline,GO:0017015,regulation of transforming growth factor beta receptor signaling pathway,17,1.08762216897171,0.619186926258449,TGF-beta / BMP signaling
+baseline,GO:1903844,regulation of cellular response to transforming growth factor beta stimulus,17,1.08762216897171,0.619186926258449,TGF-beta / BMP signaling
+heat_N2,GO:0007179,transforming growth factor beta receptor signaling pathway,22,-1.17142851179153,0.375594202898551,TGF-beta / BMP signaling
+heat_N2,GO:0071559,response to transforming growth factor beta,22,-1.17142851179153,0.375594202898551,TGF-beta / BMP signaling
+heat_N2,GO:0071560,cellular response to transforming growth factor beta stimulus,22,-1.17142851179153,0.375594202898551,TGF-beta / BMP signaling
+heat_N2,GO:0030509,BMP signaling pathway,20,1.09263923770141,0.463058184497934,TGF-beta / BMP signaling
+heat_N2,GO:0071772,response to BMP,20,1.09263923770141,0.463058184497934,TGF-beta / BMP signaling
+heat_N2,GO:0071773,cellular response to BMP stimulus,20,1.09263923770141,0.463058184497934,TGF-beta / BMP signaling
+heat_N2,GO:0017015,regulation of transforming growth factor beta receptor signaling pathway,17,-0.942356337446494,0.64633172224253,TGF-beta / BMP signaling
+heat_N2,GO:1903844,regulation of cellular response to transforming growth factor beta stimulus,17,-0.942356337446494,0.64633172224253,TGF-beta / BMP signaling
+heat_N2,GO:0030510,regulation of BMP signaling pathway,13,0.904087401245419,0.683392379980184,TGF-beta / BMP signaling
+heat_N2,GO:0030511,positive regulation of transforming growth factor beta receptor signaling pathway,10,-0.857963867036283,0.744766483516483,TGF-beta / BMP signaling
+heat_N2,GO:1903846,positive regulation of cellular response to transforming growth factor beta stimulus,10,-0.857963867036283,0.744766483516483,TGF-beta / BMP signaling
+heat_N2,GO:0141091,transforming growth factor beta receptor superfamily signaling pathway,38,-0.793918367372976,0.860195853350906,TGF-beta / BMP signaling
+heat_sma9,GO:0007179,transforming growth factor beta receptor signaling pathway,22,-1.24009766135811,0.285258746355685,TGF-beta / BMP signaling
+heat_sma9,GO:0071559,response to transforming growth factor beta,22,-1.24009766135811,0.285258746355685,TGF-beta / BMP signaling
+heat_sma9,GO:0071560,cellular response to transforming growth factor beta stimulus,22,-1.24009766135811,0.285258746355685,TGF-beta / BMP signaling
+heat_sma9,GO:0017015,regulation of transforming growth factor beta receptor signaling pathway,17,-1.01900749454169,0.566457800959149,TGF-beta / BMP signaling
+heat_sma9,GO:1903844,regulation of cellular response to transforming growth factor beta stimulus,17,-1.01900749454169,0.566457800959149,TGF-beta / BMP signaling
+heat_sma9,GO:0030511,positive regulation of transforming growth factor beta receptor signaling pathway,10,-0.990564127288404,0.601396697638634,TGF-beta / BMP signaling
+heat_sma9,GO:1903846,positive regulation of cellular response to transforming growth factor beta stimulus,10,-0.990564127288404,0.601396697638634,TGF-beta / BMP signaling
+heat_sma9,GO:0141091,transforming growth factor beta receptor superfamily signaling pathway,38,-0.955034661717255,0.632344223996653,TGF-beta / BMP signaling
+heat_sma9,GO:0030510,regulation of BMP signaling pathway,13,0.760257436899133,0.831932773109244,TGF-beta / BMP signaling
+heat_sma9,GO:0030509,BMP signaling pathway,20,0.748063154559673,0.877205363443896,TGF-beta / BMP signaling
+heat_sma9,GO:0071772,response to BMP,20,0.748063154559673,0.877205363443896,TGF-beta / BMP signaling
+heat_sma9,GO:0071773,cellular response to BMP stimulus,20,0.748063154559673,0.877205363443896,TGF-beta / BMP signaling
+interaction,GO:0030509,BMP signaling pathway,20,-1.3382874791518,0.344123368728216,TGF-beta / BMP signaling
+interaction,GO:0071772,response to BMP,20,-1.3382874791518,0.344123368728216,TGF-beta / BMP signaling
+interaction,GO:0071773,cellular response to BMP stimulus,20,-1.3382874791518,0.344123368728216,TGF-beta / BMP signaling
+interaction,GO:0030510,regulation of BMP signaling pathway,13,-1.22045317009763,0.501897900689441,TGF-beta / BMP signaling
+interaction,GO:0007179,transforming growth factor beta receptor signaling pathway,22,-1.15378544825375,0.568591114278926,TGF-beta / BMP signaling
+interaction,GO:0071559,response to transforming growth factor beta,22,-1.15378544825375,0.568591114278926,TGF-beta / BMP signaling
+interaction,GO:0071560,cellular response to transforming growth factor beta stimulus,22,-1.15378544825375,0.568591114278926,TGF-beta / BMP signaling
+interaction,GO:0141091,transforming growth factor beta receptor superfamily signaling pathway,38,-1.05458803340732,0.657962438898894,TGF-beta / BMP signaling
+interaction,GO:0017015,regulation of transforming growth factor beta receptor signaling pathway,17,-1.06584483087724,0.659335347432024,TGF-beta / BMP signaling
+interaction,GO:1903844,regulation of cellular response to transforming growth factor beta stimulus,17,-1.06584483087724,0.659335347432024,TGF-beta / BMP signaling
+interaction,GO:0030511,positive regulation of transforming growth factor beta receptor signaling pathway,10,-0.851829054876318,0.857630967125133,TGF-beta / BMP signaling
+interaction,GO:1903846,positive regulation of cellular response to transforming growth factor beta stimulus,10,-0.851829054876318,0.857630967125133,TGF-beta / BMP signaling
+at_heat,GO:0008340,determination of adult lifespan,258,-1.44495327220919,0.0154354196950239,ageing / longevity
+baseline,GO:0008340,determination of adult lifespan,258,-1.48224440270065,0.00871148870362493,ageing / longevity
+heat_N2,GO:0008340,determination of adult lifespan,258,1.99025272726494,3.35204487654674e-08,ageing / longevity
+heat_sma9,GO:0008340,determination of adult lifespan,258,1.92834626653367,8.34721746815692e-08,ageing / longevity
+interaction,GO:0008340,determination of adult lifespan,258,-0.94995196075691,0.824492449540471,ageing / longevity
+at_heat,GO:0022402,cell cycle process,475,1.99813348089991,1.28717318070091e-14,cell cycle / growth
+at_heat,GO:0051321,meiotic cell cycle,225,2.3691470476583,3.6924889938552e-14,cell cycle / growth
+at_heat,GO:1903046,meiotic cell cycle process,161,2.38903769593696,6.67967983209195e-12,cell cycle / growth
+at_heat,GO:0006260,DNA replication,108,2.28443234284417,3.54106517486302e-08,cell cycle / growth
+at_heat,GO:0051726,regulation of cell cycle,241,1.88589912714574,3.18999521871971e-07,cell cycle / growth
+at_heat,GO:0000278,mitotic cell cycle,327,1.76959243046295,3.19017146560463e-07,cell cycle / growth
+at_heat,GO:0010564,regulation of cell cycle process,195,1.94420175065834,3.40002148402876e-07,cell cycle / growth
+at_heat,GO:0010948,negative regulation of cell cycle process,87,2.1590259847342,1.94177376042946e-06,cell cycle / growth
+at_heat,GO:0000070,mitotic sister chromatid segregation,88,2.12699587544384,1.94590672470641e-06,cell cycle / growth
+at_heat,GO:0045786,negative regulation of cell cycle,95,2.1271421438703,2.56914572902835e-06,cell cycle / growth
+at_heat,GO:1903047,mitotic cell cycle process,271,1.74709651879612,2.73871519525921e-06,cell cycle / growth
+at_heat,GO:0006261,DNA-templated DNA replication,66,2.24275844799654,4.0111716149112e-06,cell cycle / growth
+at_heat,GO:0061982,meiosis I cell cycle process,71,2.19255923432589,6.60444090881713e-06,cell cycle / growth
+at_heat,GO:0140014,mitotic nuclear division,103,2.00983631005213,7.81345274088415e-06,cell cycle / growth
+at_heat,GO:0051301,cell division,270,1.70505602242464,1.83160006911518e-05,cell cycle / growth
+at_heat,GO:1901987,regulation of cell cycle phase transition,98,1.96840555100627,2.50838835196168e-05,cell cycle / growth
+at_heat,GO:0044770,cell cycle phase transition,120,1.95534158439987,2.94557296119122e-05,cell cycle / growth
+at_heat,GO:0090068,positive regulation of cell cycle process,58,2.0634255077326,0.000141680531469318,cell cycle / growth
+at_heat,GO:0000075,cell cycle checkpoint signaling,61,2.07317524411268,0.000170659026756544,cell cycle / growth
+at_heat,GO:1901988,negative regulation of cell cycle phase transition,69,2.03810293715044,0.000233572345435783,cell cycle / growth
+at_heat,GO:0045787,positive regulation of cell cycle,73,1.96063285199502,0.000303881093793536,cell cycle / growth
+at_heat,GO:0007346,regulation of mitotic cell cycle,103,1.78081778769797,0.000462126110440859,cell cycle / growth
+at_heat,GO:0070192,chromosome organization involved in meiotic cell cycle,37,2.01935169046909,0.000637081941817649,cell cycle / growth
+at_heat,GO:0051445,regulation of meiotic cell cycle,46,1.9821428954935,0.000661340269660743,cell cycle / growth
+at_heat,GO:0007052,mitotic spindle organization,53,1.9880623961324,0.000769035641061469,cell cycle / growth
+at_heat,GO:0051306,mitotic sister chromatid separation,29,2.02301115714125,0.00203278006132188,cell cycle / growth
+at_heat,GO:0007093,mitotic cell cycle checkpoint signaling,42,1.88518645798391,0.00405226736014117,cell cycle / growth
+at_heat,GO:0044772,mitotic cell cycle phase transition,75,1.69892598996939,0.00414463366290531,cell cycle / growth
+at_heat,GO:0045930,negative regulation of mitotic cell cycle,55,1.86971270631718,0.00454372205905435,cell cycle / growth
+at_heat,GO:1902099,regulation of metaphase/anaphase transition of cell cycle,23,1.95661582383026,0.00517959865222311,cell cycle / growth
+at_heat,GO:0090307,mitotic spindle assembly,26,1.90145236697312,0.00707951753301868,cell cycle / growth
+at_heat,GO:1901990,regulation of mitotic cell cycle phase transition,56,1.76738084493355,0.00750559407651452,cell cycle / growth
+at_heat,GO:0051446,positive regulation of meiotic cell cycle,33,1.79719246943507,0.00875338955775313,cell cycle / growth
+at_heat,GO:1901991,negative regulation of mitotic cell cycle phase transition,35,1.8040817611637,0.00899526599326612,cell cycle / growth
+at_heat,GO:0010965,regulation of mitotic sister chromatid separation,21,1.85356781542884,0.0101584452478438,cell cycle / growth
+at_heat,GO:0000022,mitotic spindle elongation,20,1.85462810841961,0.0116656936811628,cell cycle / growth
+at_heat,GO:0030071,regulation of mitotic metaphase/anaphase transition,18,1.77964271696712,0.0185939686163691,cell cycle / growth
+at_heat,GO:0044784,metaphase/anaphase transition of cell cycle,28,1.77896625526789,0.0197925171881158,cell cycle / growth
+at_heat,GO:0007088,regulation of mitotic nuclear division,21,1.78154711991686,0.0208780806861014,cell cycle / growth
+at_heat,GO:0044774,mitotic DNA integrity checkpoint signaling,27,1.77515100805473,0.0218101446419838,cell cycle / growth
+at_heat,GO:0044786,cell cycle DNA replication,22,1.81162100084549,0.0275210549164312,cell cycle / growth
+at_heat,GO:0007091,metaphase/anaphase transition of mitotic cell cycle,21,1.74460973667742,0.0295516278173525,cell cycle / growth
+at_heat,GO:0007080,mitotic metaphase chromosome alignment,11,1.75148195669763,0.033027447938703,cell cycle / growth
+at_heat,GO:0006271,DNA strand elongation involved in DNA replication,13,1.69130018,0.0355665486627542,cell cycle / growth
+at_heat,GO:0006270,DNA replication initiation,19,1.73131794424606,0.0417822520819454,cell cycle / growth
+at_heat,GO:1901989,positive regulation of cell cycle phase transition,24,1.72497308351677,0.0444100867703618,cell cycle / growth
+at_heat,GO:0044773,mitotic DNA damage checkpoint signaling,23,1.6956867811368,0.0474117965012215,cell cycle / growth
+at_heat,GO:0033260,nuclear DNA replication,14,1.69230047503269,0.0557768657200372,cell cycle / growth
+at_heat,GO:0010389,regulation of G2/M transition of mitotic cell cycle,25,1.64055338677497,0.0580117480114481,cell cycle / growth
+at_heat,GO:1901993,regulation of meiotic cell cycle phase transition,13,1.63745316973091,0.0591061747527176,cell cycle / growth
+at_heat,GO:0044839,cell cycle G2/M phase transition,27,1.63391915657526,0.0594609763493882,cell cycle / growth
+at_heat,GO:1902101,positive regulation of metaphase/anaphase transition of cell cycle,11,1.68140731762608,0.0600319304111368,cell cycle / growth
+at_heat,GO:1901970,positive regulation of mitotic sister chromatid separation,10,1.70619474865386,0.0602229012946505,cell cycle / growth
+at_heat,GO:0033047,regulation of mitotic sister chromatid segregation,19,1.65316100574295,0.0620297558747425,cell cycle / growth
+at_heat,GO:0045931,positive regulation of mitotic cell cycle,29,1.64785917539499,0.076660799282891,cell cycle / growth
+at_heat,GO:0000086,G2/M transition of mitotic cell cycle,26,1.63389019923259,0.0796044122202794,cell cycle / growth
+at_heat,GO:1902749,regulation of cell cycle G2/M phase transition,26,1.63237040582418,0.080281473048558,cell cycle / growth
+at_heat,GO:1902969,mitotic DNA replication,11,1.57471811511707,0.122813834501503,cell cycle / growth
+at_heat,GO:0007094,mitotic spindle assembly checkpoint signaling,12,1.59275739762553,0.123979619746897,cell cycle / growth
+at_heat,GO:0033048,negative regulation of mitotic sister chromatid segregation,12,1.59275739762553,0.123979619746897,cell cycle / growth
+at_heat,GO:0045839,negative regulation of mitotic nuclear division,12,1.59275739762553,0.123979619746897,cell cycle / growth
+at_heat,GO:0045841,negative regulation of mitotic metaphase/anaphase transition,12,1.59275739762553,0.123979619746897,cell cycle / growth
+at_heat,GO:0071174,mitotic spindle checkpoint signaling,12,1.59275739762553,0.123979619746897,cell cycle / growth
+at_heat,GO:1902100,negative regulation of metaphase/anaphase transition of cell cycle,12,1.59275739762553,0.123979619746897,cell cycle / growth
+at_heat,GO:2000816,negative regulation of mitotic sister chromatid separation,12,1.59275739762553,0.123979619746897,cell cycle / growth
+at_heat,GO:0000076,DNA replication checkpoint signaling,12,1.58009151761098,0.134454075633173,cell cycle / growth
+at_heat,GO:0044771,meiotic cell cycle phase transition,17,1.55123708062304,0.135054831959148,cell cycle / growth
+at_heat,GO:1901995,positive regulation of meiotic cell cycle phase transition,10,1.59571470146752,0.143219944092803,cell cycle / growth
+at_heat,GO:0010972,negative regulation of G2/M transition of mitotic cell cycle,19,1.51216569668507,0.147270455466768,cell cycle / growth
+at_heat,GO:1902750,negative regulation of cell cycle G2/M phase transition,19,1.51216569668507,0.147270455466768,cell cycle / growth
+at_heat,GO:0051447,negative regulation of meiotic cell cycle,11,1.51569431941512,0.164004837304197,cell cycle / growth
+at_heat,GO:0045448,"mitotic cell cycle, embryonic",17,1.46560449612865,0.171715402508096,cell cycle / growth
+at_heat,GO:0044818,mitotic G2/M transition checkpoint,16,1.49426540184474,0.172104953787177,cell cycle / growth
+at_heat,GO:0045005,DNA-templated DNA replication maintenance of fidelity,10,1.55827149402423,0.179605112697888,cell cycle / growth
+at_heat,GO:0000281,mitotic cytokinesis,47,1.33463251077232,0.191588781160673,cell cycle / growth
+at_heat,GO:0061983,meiosis II cell cycle process,11,1.44774877214859,0.222878851836218,cell cycle / growth
+at_heat,GO:0051781,positive regulation of cell division,12,1.44972092571871,0.233242134062927,cell cycle / growth
+at_heat,GO:1901992,positive regulation of mitotic cell cycle phase transition,16,1.40631157955796,0.238871553206394,cell cycle / growth
+at_heat,GO:0009794,"regulation of mitotic cell cycle, embryonic",16,1.39432101427641,0.259731080788985,cell cycle / growth
+at_heat,GO:0007064,mitotic sister chromatid cohesion,11,1.33654631990154,0.349219482277793,cell cycle / growth
+at_heat,GO:0090329,regulation of DNA-templated DNA replication,13,1.30909581708844,0.36554976275555,cell cycle / growth
+at_heat,GO:0006275,regulation of DNA replication,17,1.24877155213017,0.408637654603756,cell cycle / growth
+at_heat,GO:0051302,regulation of cell division,53,1.17550505330118,0.414874945151382,cell cycle / growth
+at_heat,GO:0044785,metaphase/anaphase transition of meiotic cell cycle,10,1.24382267473363,0.44955044955045,cell cycle / growth
+at_heat,GO:0009786,regulation of asymmetric cell division,14,-1.16700050778859,0.532442214139372,cell cycle / growth
+at_heat,GO:0044843,cell cycle G1/S phase transition,26,1.09755632018459,0.538650143601744,cell cycle / growth
+at_heat,GO:0017145,stem cell division,13,1.01510133423443,0.691925552756787,cell cycle / growth
+at_heat,GO:0000082,G1/S transition of mitotic cell cycle,23,0.975797492970624,0.738894907908992,cell cycle / growth
+at_heat,GO:1902410,mitotic cytokinetic process,11,0.967761398834971,0.760029717682021,cell cycle / growth
+at_heat,GO:0042078,germ-line stem cell division,11,0.941940823798461,0.809754969949145,cell cycle / growth
+at_heat,GO:0008356,asymmetric cell division,49,-0.821284737015287,0.959339631048926,cell cycle / growth
+at_heat,GO:0040001,establishment of mitotic spindle localization,66,-0.723299617620849,1,cell cycle / growth
+at_heat,GO:1902806,regulation of cell cycle G1/S phase transition,11,0.677840583525165,1,cell cycle / growth
+at_heat,GO:0007076,mitotic chromosome condensation,12,0.669001479580687,1,cell cycle / growth
+at_heat,GO:0000132,establishment of mitotic spindle orientation,49,-0.620754222256959,1,cell cycle / growth
+baseline,GO:0022402,cell cycle process,475,2.22359376028079,1.30788794866007e-19,cell cycle / growth
+baseline,GO:0051321,meiotic cell cycle,225,2.26398360455544,1.3744871824636e-12,cell cycle / growth
+baseline,GO:0051301,cell division,270,2.10123261338251,1.76566344388705e-11,cell cycle / growth
+baseline,GO:0000278,mitotic cell cycle,327,2.01419845629772,4.45111579913703e-11,cell cycle / growth
+baseline,GO:0051726,regulation of cell cycle,241,2.13446502775007,6.81800669984289e-11,cell cycle / growth
+baseline,GO:1903047,mitotic cell cycle process,271,2.07934125593645,8.7161155008018e-11,cell cycle / growth
+baseline,GO:0010564,regulation of cell cycle process,195,2.15721147675013,1.02498002283718e-09,cell cycle / growth
+baseline,GO:1903046,meiotic cell cycle process,161,2.25489271290469,1.35612963324062e-09,cell cycle / growth
+baseline,GO:0006260,DNA replication,108,2.29562268859227,3.12778139952376e-08,cell cycle / growth
+baseline,GO:0045786,negative regulation of cell cycle,95,2.29107274375796,5.91819808031705e-08,cell cycle / growth
+baseline,GO:0000070,mitotic sister chromatid segregation,88,2.2692261551099,1.59989298104223e-07,cell cycle / growth
+baseline,GO:0010948,negative regulation of cell cycle process,87,2.28909375123976,1.85429501112691e-07,cell cycle / growth
+baseline,GO:0140014,mitotic nuclear division,103,2.21474291093912,5.51223280792359e-07,cell cycle / growth
+baseline,GO:1901987,regulation of cell cycle phase transition,98,2.19788722308877,1.29354208762616e-06,cell cycle / growth
+baseline,GO:0044770,cell cycle phase transition,120,2.14495411664239,1.29354208762616e-06,cell cycle / growth
+baseline,GO:0061982,meiosis I cell cycle process,71,2.18724344277875,3.0053199936477e-06,cell cycle / growth
+baseline,GO:1901988,negative regulation of cell cycle phase transition,69,2.14405632957181,4.44812008376595e-06,cell cycle / growth
+baseline,GO:0090068,positive regulation of cell cycle process,58,2.24381766471393,5.15799548174203e-06,cell cycle / growth
+baseline,GO:0006261,DNA-templated DNA replication,66,2.18592424498871,8.98202029097175e-06,cell cycle / growth
+baseline,GO:0045787,positive regulation of cell cycle,73,2.15531289641896,1.69430914963433e-05,cell cycle / growth
+baseline,GO:0051445,regulation of meiotic cell cycle,46,2.11751861766083,3.61586052869418e-05,cell cycle / growth
+baseline,GO:0007346,regulation of mitotic cell cycle,103,2.02591385346354,4.38025998750502e-05,cell cycle / growth
+baseline,GO:0045930,negative regulation of mitotic cell cycle,55,2.10009300242303,9.65763729198027e-05,cell cycle / growth
+baseline,GO:0044772,mitotic cell cycle phase transition,75,2.03968819001668,0.000104453725031759,cell cycle / growth
+baseline,GO:1901990,regulation of mitotic cell cycle phase transition,56,2.05952664522551,0.000111348877903115,cell cycle / growth
+baseline,GO:0000075,cell cycle checkpoint signaling,61,2.06486015551932,0.000143788206644451,cell cycle / growth
+baseline,GO:0007052,mitotic spindle organization,53,2.04009545242104,0.000251120174258838,cell cycle / growth
+baseline,GO:0007093,mitotic cell cycle checkpoint signaling,42,1.99976362141651,0.00100538823097411,cell cycle / growth
+baseline,GO:0051306,mitotic sister chromatid separation,29,2.0306466936293,0.00101351428604632,cell cycle / growth
+baseline,GO:0051446,positive regulation of meiotic cell cycle,33,1.9989911178314,0.0014886593227141,cell cycle / growth
+baseline,GO:0070192,chromosome organization involved in meiotic cell cycle,37,1.9317132837744,0.00177849718072682,cell cycle / growth
+baseline,GO:1901991,negative regulation of mitotic cell cycle phase transition,35,2.00396967257458,0.00183888871874526,cell cycle / growth
+baseline,GO:0044786,cell cycle DNA replication,22,1.98243311732946,0.00239105141525149,cell cycle / growth
+baseline,GO:0010965,regulation of mitotic sister chromatid separation,21,1.89337070044937,0.00284728637430396,cell cycle / growth
+baseline,GO:0000022,mitotic spindle elongation,20,1.93021453705703,0.00345923692891952,cell cycle / growth
+baseline,GO:1901989,positive regulation of cell cycle phase transition,24,1.92121675458916,0.00357909304026761,cell cycle / growth
+baseline,GO:0090307,mitotic spindle assembly,26,1.93679253293995,0.00424222542641362,cell cycle / growth
+baseline,GO:0033047,regulation of mitotic sister chromatid segregation,19,1.87581275663948,0.00602121337434077,cell cycle / growth
+baseline,GO:0045931,positive regulation of mitotic cell cycle,29,1.8661142880868,0.00639358233593064,cell cycle / growth
+baseline,GO:0007088,regulation of mitotic nuclear division,21,1.81968912116117,0.00660102575672246,cell cycle / growth
+baseline,GO:1902099,regulation of metaphase/anaphase transition of cell cycle,23,1.90633874704171,0.0075373239120657,cell cycle / growth
+baseline,GO:0007091,metaphase/anaphase transition of mitotic cell cycle,21,1.75885231510024,0.012157475307502,cell cycle / growth
+baseline,GO:0044839,cell cycle G2/M phase transition,27,1.79943452079943,0.0136910156369217,cell cycle / growth
+baseline,GO:0000086,G2/M transition of mitotic cell cycle,26,1.80509427224786,0.0147926898209563,cell cycle / growth
+baseline,GO:0044774,mitotic DNA integrity checkpoint signaling,27,1.78836935899689,0.0152862007623321,cell cycle / growth
+baseline,GO:0044784,metaphase/anaphase transition of cell cycle,28,1.78860154304261,0.0157801811228278,cell cycle / growth
+baseline,GO:0030071,regulation of mitotic metaphase/anaphase transition,18,1.86001249151059,0.0158423427559299,cell cycle / growth
+baseline,GO:0007080,mitotic metaphase chromosome alignment,11,1.78425840528649,0.0163179078286679,cell cycle / growth
+baseline,GO:1902749,regulation of cell cycle G2/M phase transition,26,1.77558760799344,0.0191124764680303,cell cycle / growth
+baseline,GO:1901970,positive regulation of mitotic sister chromatid separation,10,1.72165511612083,0.0205588814384361,cell cycle / growth
+baseline,GO:0010389,regulation of G2/M transition of mitotic cell cycle,25,1.78100942668464,0.0237620116636747,cell cycle / growth
+baseline,GO:0006271,DNA strand elongation involved in DNA replication,13,1.75640349986799,0.0246849825227019,cell cycle / growth
+baseline,GO:0006270,DNA replication initiation,19,1.72344634718452,0.0271069547480324,cell cycle / growth
+baseline,GO:0033260,nuclear DNA replication,14,1.7200209703239,0.0293293186242165,cell cycle / growth
+baseline,GO:0051302,regulation of cell division,53,1.62938796774997,0.0296459432188234,cell cycle / growth
+baseline,GO:1901992,positive regulation of mitotic cell cycle phase transition,16,1.7281579236327,0.031112679158196,cell cycle / growth
+baseline,GO:0051781,positive regulation of cell division,12,1.65373392399781,0.0518722874278651,cell cycle / growth
+baseline,GO:1902969,mitotic DNA replication,11,1.67312059925229,0.0530540494613621,cell cycle / growth
+baseline,GO:0007094,mitotic spindle assembly checkpoint signaling,12,1.64858638810409,0.0530540494613621,cell cycle / growth
+baseline,GO:0033048,negative regulation of mitotic sister chromatid segregation,12,1.64858638810409,0.0530540494613621,cell cycle / growth
+baseline,GO:0045839,negative regulation of mitotic nuclear division,12,1.64858638810409,0.0530540494613621,cell cycle / growth
+baseline,GO:0045841,negative regulation of mitotic metaphase/anaphase transition,12,1.64858638810409,0.0530540494613621,cell cycle / growth
+baseline,GO:0071174,mitotic spindle checkpoint signaling,12,1.64858638810409,0.0530540494613621,cell cycle / growth
+baseline,GO:1902100,negative regulation of metaphase/anaphase transition of cell cycle,12,1.64858638810409,0.0530540494613621,cell cycle / growth
+baseline,GO:2000816,negative regulation of mitotic sister chromatid separation,12,1.64858638810409,0.0530540494613621,cell cycle / growth
+baseline,GO:0044773,mitotic DNA damage checkpoint signaling,23,1.64297159697909,0.0540535366154405,cell cycle / growth
+baseline,GO:0010972,negative regulation of G2/M transition of mitotic cell cycle,19,1.59110771256646,0.0767198586493468,cell cycle / growth
+baseline,GO:1902750,negative regulation of cell cycle G2/M phase transition,19,1.59110771256646,0.0767198586493468,cell cycle / growth
+baseline,GO:1901993,regulation of meiotic cell cycle phase transition,13,1.6280552268354,0.0779434609890585,cell cycle / growth
+baseline,GO:0044843,cell cycle G1/S phase transition,26,1.59918393866938,0.077995371116363,cell cycle / growth
+baseline,GO:1901995,positive regulation of meiotic cell cycle phase transition,10,1.5564980205012,0.0926333835811294,cell cycle / growth
+baseline,GO:0051447,negative regulation of meiotic cell cycle,11,1.58290791097169,0.115917883265413,cell cycle / growth
+baseline,GO:0006275,regulation of DNA replication,17,1.53764522299698,0.127094283177816,cell cycle / growth
+baseline,GO:0000281,mitotic cytokinesis,47,1.3695601342389,0.129796944249608,cell cycle / growth
+baseline,GO:0000076,DNA replication checkpoint signaling,12,1.52423269930301,0.132566012185085,cell cycle / growth
+baseline,GO:0044771,meiotic cell cycle phase transition,17,1.51787388446001,0.140494374504817,cell cycle / growth
+baseline,GO:0000082,G1/S transition of mitotic cell cycle,23,1.52667955653643,0.148912912482654,cell cycle / growth
+baseline,GO:0045005,DNA-templated DNA replication maintenance of fidelity,10,1.49531298696194,0.182043466082286,cell cycle / growth
+baseline,GO:1902101,positive regulation of metaphase/anaphase transition of cell cycle,11,1.51072852916046,0.190038314176245,cell cycle / growth
+baseline,GO:0008356,asymmetric cell division,49,1.3238322667877,0.224877998739687,cell cycle / growth
+baseline,GO:0044818,mitotic G2/M transition checkpoint,16,1.44566268843669,0.228368454399517,cell cycle / growth
+baseline,GO:0017145,stem cell division,13,1.4319604221055,0.22952301119632,cell cycle / growth
+baseline,GO:0090329,regulation of DNA-templated DNA replication,13,1.40976373532754,0.234614848217191,cell cycle / growth
+baseline,GO:0061983,meiosis II cell cycle process,11,1.4055447234233,0.25764186104367,cell cycle / growth
+baseline,GO:0045448,"mitotic cell cycle, embryonic",17,1.36141446573849,0.294850917265928,cell cycle / growth
+baseline,GO:0042078,germ-line stem cell division,11,1.28097258865361,0.372433377020533,cell cycle / growth
+baseline,GO:0009794,"regulation of mitotic cell cycle, embryonic",16,1.25500917672655,0.382875894988067,cell cycle / growth
+baseline,GO:1902806,regulation of cell cycle G1/S phase transition,11,1.20771995532387,0.468909390675974,cell cycle / growth
+baseline,GO:0007064,mitotic sister chromatid cohesion,11,1.1633511073952,0.516615617692586,cell cycle / growth
+baseline,GO:0044785,metaphase/anaphase transition of meiotic cell cycle,10,1.13061367404445,0.577313769751693,cell cycle / growth
+baseline,GO:0007076,mitotic chromosome condensation,12,1.01920253914244,0.724896678118021,cell cycle / growth
+baseline,GO:0000132,establishment of mitotic spindle orientation,49,0.98478789177159,0.756863552863334,cell cycle / growth
+baseline,GO:1902410,mitotic cytokinetic process,11,0.948057521321376,0.792755766586233,cell cycle / growth
+baseline,GO:0009786,regulation of asymmetric cell division,14,-0.788167052242402,0.994875111951438,cell cycle / growth
+baseline,GO:0040001,establishment of mitotic spindle localization,66,0.871612130006748,0.998549222797928,cell cycle / growth
+heat_N2,GO:0022402,cell cycle process,475,2.46950194573913,1.91512841759107e-26,cell cycle / growth
+heat_N2,GO:0051321,meiotic cell cycle,225,2.40780160375679,2.0298590947475e-14,cell cycle / growth
+heat_N2,GO:1903047,mitotic cell cycle process,271,2.33191704902098,2.11321079670573e-14,cell cycle / growth
+heat_N2,GO:0000278,mitotic cell cycle,327,2.20652265650885,6.4846150354471e-14,cell cycle / growth
+heat_N2,GO:0051726,regulation of cell cycle,241,2.23782856861925,4.32173808213693e-12,cell cycle / growth
+heat_N2,GO:0010564,regulation of cell cycle process,195,2.28577321327746,8.25389763206282e-11,cell cycle / growth
+heat_N2,GO:0051301,cell division,270,2.1429697293161,1.02777733704312e-10,cell cycle / growth
+heat_N2,GO:1903046,meiotic cell cycle process,161,2.2882623057678,1.69302108606614e-09,cell cycle / growth
+heat_N2,GO:0006260,DNA replication,108,2.38575500513717,3.07629934052568e-09,cell cycle / growth
+heat_N2,GO:0061982,meiosis I cell cycle process,71,2.29305091688158,9.99378339312793e-07,cell cycle / growth
+heat_N2,GO:0140014,mitotic nuclear division,103,2.10165688614421,2.60778498747927e-06,cell cycle / growth
+heat_N2,GO:0045786,negative regulation of cell cycle,95,2.13598472504962,4.97647143865115e-06,cell cycle / growth
+heat_N2,GO:0000070,mitotic sister chromatid segregation,88,2.09631076081281,1.06741926705515e-05,cell cycle / growth
+heat_N2,GO:0007346,regulation of mitotic cell cycle,103,2.00937337510308,1.85488614624078e-05,cell cycle / growth
+heat_N2,GO:0006261,DNA-templated DNA replication,66,2.206296857984,2.47615963952673e-05,cell cycle / growth
+heat_N2,GO:0045787,positive regulation of cell cycle,73,2.11426922617883,2.73946749444632e-05,cell cycle / growth
+heat_N2,GO:0051445,regulation of meiotic cell cycle,46,2.18054310348527,4.17784918012611e-05,cell cycle / growth
+heat_N2,GO:0045930,negative regulation of mitotic cell cycle,55,2.05681903297111,0.000107199373467929,cell cycle / growth
+heat_N2,GO:0010948,negative regulation of cell cycle process,87,1.98277385640602,0.000159653405104535,cell cycle / growth
+heat_N2,GO:1901990,regulation of mitotic cell cycle phase transition,56,2.06343939707325,0.00018105510605683,cell cycle / growth
+heat_N2,GO:0044770,cell cycle phase transition,120,1.84954070852061,0.000535082893441889,cell cycle / growth
+heat_N2,GO:1901988,negative regulation of cell cycle phase transition,69,1.94982859920045,0.000594470514024286,cell cycle / growth
+heat_N2,GO:1901987,regulation of cell cycle phase transition,98,1.87231531079783,0.000594470514024286,cell cycle / growth
+heat_N2,GO:1901991,negative regulation of mitotic cell cycle phase transition,35,2.03923067453266,0.000746918453388463,cell cycle / growth
+heat_N2,GO:0070192,chromosome organization involved in meiotic cell cycle,37,2.07998262631772,0.000781174154467523,cell cycle / growth
+heat_N2,GO:0000281,mitotic cytokinesis,47,1.9948833642277,0.000864698760774337,cell cycle / growth
+heat_N2,GO:0040001,establishment of mitotic spindle localization,66,1.98608220619882,0.000874530386652975,cell cycle / growth
+heat_N2,GO:0090068,positive regulation of cell cycle process,58,1.8855049437086,0.00114245465590196,cell cycle / growth
+heat_N2,GO:0006270,DNA replication initiation,19,2.03856747180972,0.00222594233533762,cell cycle / growth
+heat_N2,GO:0000075,cell cycle checkpoint signaling,61,1.83123206375969,0.00228474473669147,cell cycle / growth
+heat_N2,GO:0044772,mitotic cell cycle phase transition,75,1.82860388644317,0.00244169251747959,cell cycle / growth
+heat_N2,GO:0051446,positive regulation of meiotic cell cycle,33,1.94177359821294,0.00410217014525884,cell cycle / growth
+heat_N2,GO:0007052,mitotic spindle organization,53,1.88972396957679,0.00410217014525884,cell cycle / growth
+heat_N2,GO:0000022,mitotic spindle elongation,20,1.91563518980888,0.00625154481767539,cell cycle / growth
+heat_N2,GO:0051306,mitotic sister chromatid separation,29,1.88918626865074,0.00674799812529204,cell cycle / growth
+heat_N2,GO:0000132,establishment of mitotic spindle orientation,49,1.82606448279175,0.0067982309976945,cell cycle / growth
+heat_N2,GO:0007088,regulation of mitotic nuclear division,21,1.84833889930665,0.00718654486248972,cell cycle / growth
+heat_N2,GO:0010389,regulation of G2/M transition of mitotic cell cycle,25,1.83324456806596,0.00734991203650393,cell cycle / growth
+heat_N2,GO:0007093,mitotic cell cycle checkpoint signaling,42,1.77984503122645,0.00906637588937068,cell cycle / growth
+heat_N2,GO:0033047,regulation of mitotic sister chromatid segregation,19,1.86950960957896,0.0105288382026759,cell cycle / growth
+heat_N2,GO:0007091,metaphase/anaphase transition of mitotic cell cycle,21,1.76490365423181,0.0142796887537309,cell cycle / growth
+heat_N2,GO:0010965,regulation of mitotic sister chromatid separation,21,1.76090623040212,0.0148227767717732,cell cycle / growth
+heat_N2,GO:0010972,negative regulation of G2/M transition of mitotic cell cycle,19,1.83313729579383,0.0156989288116145,cell cycle / growth
+heat_N2,GO:1902750,negative regulation of cell cycle G2/M phase transition,19,1.83313729579383,0.0156989288116145,cell cycle / growth
+heat_N2,GO:0044774,mitotic DNA integrity checkpoint signaling,27,1.77768407161775,0.0173389960152912,cell cycle / growth
+heat_N2,GO:0045931,positive regulation of mitotic cell cycle,29,1.73220389125751,0.019450094938764,cell cycle / growth
+heat_N2,GO:0033260,nuclear DNA replication,14,1.83034714056547,0.0196978029719628,cell cycle / growth
+heat_N2,GO:0007076,mitotic chromosome condensation,12,1.78226376837965,0.0216237859110827,cell cycle / growth
+heat_N2,GO:0044786,cell cycle DNA replication,22,1.76008878644599,0.0232805346418694,cell cycle / growth
+heat_N2,GO:0030071,regulation of mitotic metaphase/anaphase transition,18,1.73935961766172,0.0284644272399795,cell cycle / growth
+heat_N2,GO:0000076,DNA replication checkpoint signaling,12,1.74668938899292,0.0298113024767016,cell cycle / growth
+heat_N2,GO:0051781,positive regulation of cell division,12,1.73419661541134,0.032034662968766,cell cycle / growth
+heat_N2,GO:1902749,regulation of cell cycle G2/M phase transition,26,1.71687516857692,0.0336060533251876,cell cycle / growth
+heat_N2,GO:0051447,negative regulation of meiotic cell cycle,11,1.71309734817073,0.0373882649374623,cell cycle / growth
+heat_N2,GO:0044773,mitotic DNA damage checkpoint signaling,23,1.68180745782623,0.0393169602999146,cell cycle / growth
+heat_N2,GO:0007094,mitotic spindle assembly checkpoint signaling,12,1.65087348344038,0.0488444341388373,cell cycle / growth
+heat_N2,GO:0033048,negative regulation of mitotic sister chromatid segregation,12,1.65087348344038,0.0488444341388373,cell cycle / growth
+heat_N2,GO:0045839,negative regulation of mitotic nuclear division,12,1.65087348344038,0.0488444341388373,cell cycle / growth
+heat_N2,GO:0045841,negative regulation of mitotic metaphase/anaphase transition,12,1.65087348344038,0.0488444341388373,cell cycle / growth
+heat_N2,GO:0071174,mitotic spindle checkpoint signaling,12,1.65087348344038,0.0488444341388373,cell cycle / growth
+heat_N2,GO:1902100,negative regulation of metaphase/anaphase transition of cell cycle,12,1.65087348344038,0.0488444341388373,cell cycle / growth
+heat_N2,GO:2000816,negative regulation of mitotic sister chromatid separation,12,1.65087348344038,0.0488444341388373,cell cycle / growth
+heat_N2,GO:0009794,"regulation of mitotic cell cycle, embryonic",16,1.66787011074014,0.0564881648200705,cell cycle / growth
+heat_N2,GO:0045005,DNA-templated DNA replication maintenance of fidelity,10,1.61863441146021,0.0569518793580357,cell cycle / growth
+heat_N2,GO:0000082,G1/S transition of mitotic cell cycle,23,1.58931761313534,0.0590853564712341,cell cycle / growth
+heat_N2,GO:1902969,mitotic DNA replication,11,1.64314088053893,0.0591006525158117,cell cycle / growth
+heat_N2,GO:0044843,cell cycle G1/S phase transition,26,1.61936497421418,0.0591006525158117,cell cycle / growth
+heat_N2,GO:0051302,regulation of cell division,53,1.51007262048177,0.0639626897101739,cell cycle / growth
+heat_N2,GO:0044818,mitotic G2/M transition checkpoint,16,1.62348033333122,0.069014130720214,cell cycle / growth
+heat_N2,GO:0045448,"mitotic cell cycle, embryonic",17,1.64738108968127,0.0741323970672063,cell cycle / growth
+heat_N2,GO:0006275,regulation of DNA replication,17,1.6041279653533,0.0843972212356203,cell cycle / growth
+heat_N2,GO:0006271,DNA strand elongation involved in DNA replication,13,1.58205865570547,0.0917304513967452,cell cycle / growth
+heat_N2,GO:1902806,regulation of cell cycle G1/S phase transition,11,1.53597404201737,0.0992227076783498,cell cycle / growth
+heat_N2,GO:0044784,metaphase/anaphase transition of cell cycle,28,1.47713308678569,0.0997047695561454,cell cycle / growth
+heat_N2,GO:0000086,G2/M transition of mitotic cell cycle,26,1.48231722153432,0.101998322886683,cell cycle / growth
+heat_N2,GO:0090307,mitotic spindle assembly,26,1.46202952708878,0.113182627769889,cell cycle / growth
+heat_N2,GO:1902099,regulation of metaphase/anaphase transition of cell cycle,23,1.45581264862578,0.115324694331826,cell cycle / growth
+heat_N2,GO:1901970,positive regulation of mitotic sister chromatid separation,10,1.52017716875816,0.120530011185773,cell cycle / growth
+heat_N2,GO:0042078,germ-line stem cell division,11,1.48045346276031,0.12212822131665,cell cycle / growth
+heat_N2,GO:0044839,cell cycle G2/M phase transition,27,1.38939532017154,0.133080383760637,cell cycle / growth
+heat_N2,GO:0090329,regulation of DNA-templated DNA replication,13,1.45902360549,0.13359180806225,cell cycle / growth
+heat_N2,GO:0007064,mitotic sister chromatid cohesion,11,1.44061512195705,0.141576850492766,cell cycle / growth
+heat_N2,GO:0007080,mitotic metaphase chromosome alignment,11,1.42274015434895,0.160409112372264,cell cycle / growth
+heat_N2,GO:0017145,stem cell division,13,1.4076262277121,0.16577500601722,cell cycle / growth
+heat_N2,GO:1902410,mitotic cytokinetic process,11,1.36594390231624,0.204860293078264,cell cycle / growth
+heat_N2,GO:0009786,regulation of asymmetric cell division,14,-1.23073292589118,0.341997008227375,cell cycle / growth
+heat_N2,GO:1901989,positive regulation of cell cycle phase transition,24,1.17113310812592,0.362166255691316,cell cycle / growth
+heat_N2,GO:1901992,positive regulation of mitotic cell cycle phase transition,16,1.18031038480778,0.375369797041624,cell cycle / growth
+heat_N2,GO:0044771,meiotic cell cycle phase transition,17,1.14741963679034,0.400408010769587,cell cycle / growth
+heat_N2,GO:1901993,regulation of meiotic cell cycle phase transition,13,1.08926123822054,0.475288404221747,cell cycle / growth
+heat_N2,GO:0008356,asymmetric cell division,49,0.898959813011626,0.71591020809438,cell cycle / growth
+heat_N2,GO:0061983,meiosis II cell cycle process,11,0.831666202554749,0.757236770711369,cell cycle / growth
+heat_N2,GO:0044785,metaphase/anaphase transition of meiotic cell cycle,10,0.774232503153924,0.830647274633124,cell cycle / growth
+heat_N2,GO:1901995,positive regulation of meiotic cell cycle phase transition,10,0.578849973901764,0.962705042637286,cell cycle / growth
+heat_N2,GO:1902101,positive regulation of metaphase/anaphase transition of cell cycle,11,0.543683639227839,0.986355618776671,cell cycle / growth
+heat_sma9,GO:0022402,cell cycle process,475,2.36081880762882,4.86311036459994e-23,cell cycle / growth
+heat_sma9,GO:0051321,meiotic cell cycle,225,2.45806292466188,8.43455013120773e-16,cell cycle / growth
+heat_sma9,GO:1903047,mitotic cell cycle process,271,2.21200170035854,6.35808885142817e-13,cell cycle / growth
+heat_sma9,GO:0000278,mitotic cell cycle,327,2.10005610806495,1.71259992295383e-11,cell cycle / growth
+heat_sma9,GO:0006260,DNA replication,108,2.44820283168445,4.85927599654537e-10,cell cycle / growth
+heat_sma9,GO:1903046,meiotic cell cycle process,161,2.29092263632722,1.00454350572653e-09,cell cycle / growth
+heat_sma9,GO:0051726,regulation of cell cycle,241,2.09057561904886,1.87270097934922e-09,cell cycle / growth
+heat_sma9,GO:0010564,regulation of cell cycle process,195,2.08812183272002,4.48079985468575e-08,cell cycle / growth
+heat_sma9,GO:0061982,meiosis I cell cycle process,71,2.37980178782323,2.04785985408111e-07,cell cycle / growth
+heat_sma9,GO:0051301,cell division,270,1.91480712694144,2.6434203785383e-07,cell cycle / growth
+heat_sma9,GO:0045786,negative regulation of cell cycle,95,2.02675585413696,2.09663266073955e-05,cell cycle / growth
+heat_sma9,GO:0140014,mitotic nuclear division,103,2.02500066489686,3.37127278487714e-05,cell cycle / growth
+heat_sma9,GO:0006261,DNA-templated DNA replication,66,2.14195131176001,3.60579540061406e-05,cell cycle / growth
+heat_sma9,GO:0000070,mitotic sister chromatid segregation,88,2.0579569610788,4.6127114294707e-05,cell cycle / growth
+heat_sma9,GO:0070192,chromosome organization involved in meiotic cell cycle,37,2.10418943273116,0.000157259310316003,cell cycle / growth
+heat_sma9,GO:0007346,regulation of mitotic cell cycle,103,1.91064261133585,0.000252803596996122,cell cycle / growth
+heat_sma9,GO:0051445,regulation of meiotic cell cycle,46,2.06524524158058,0.000276694382333316,cell cycle / growth
+heat_sma9,GO:0000281,mitotic cytokinesis,47,2.05969557727404,0.000309199314359722,cell cycle / growth
+heat_sma9,GO:0045787,positive regulation of cell cycle,73,1.95445413121791,0.000407050062729119,cell cycle / growth
+heat_sma9,GO:0010948,negative regulation of cell cycle process,87,1.87806597954646,0.000475813023063564,cell cycle / growth
+heat_sma9,GO:0045930,negative regulation of mitotic cell cycle,55,1.90977989612696,0.00100303207034524,cell cycle / growth
+heat_sma9,GO:0044770,cell cycle phase transition,120,1.75052755342162,0.00113859009649749,cell cycle / growth
+heat_sma9,GO:1901987,regulation of cell cycle phase transition,98,1.7957608489744,0.00120552609183791,cell cycle / growth
+heat_sma9,GO:1901990,regulation of mitotic cell cycle phase transition,56,1.87252915082953,0.00134266034811865,cell cycle / growth
+heat_sma9,GO:0051306,mitotic sister chromatid separation,29,1.94840889790943,0.00207647476454806,cell cycle / growth
+heat_sma9,GO:1901988,negative regulation of cell cycle phase transition,69,1.85848977678536,0.00217020726666221,cell cycle / growth
+heat_sma9,GO:0000075,cell cycle checkpoint signaling,61,1.83409894932704,0.00220676833485028,cell cycle / growth
+heat_sma9,GO:0006270,DNA replication initiation,19,1.98614103501923,0.00228859853315238,cell cycle / growth
+heat_sma9,GO:1901991,negative regulation of mitotic cell cycle phase transition,35,1.88982934678196,0.0033794965622682,cell cycle / growth
+heat_sma9,GO:0051446,positive regulation of meiotic cell cycle,33,1.85639061447241,0.00437826182558801,cell cycle / growth
+heat_sma9,GO:0007052,mitotic spindle organization,53,1.71618974353765,0.00715733489576657,cell cycle / growth
+heat_sma9,GO:0040001,establishment of mitotic spindle localization,66,1.70520506010195,0.00770190386326894,cell cycle / growth
+heat_sma9,GO:0010389,regulation of G2/M transition of mitotic cell cycle,25,1.83543169831998,0.008946164737573,cell cycle / growth
+heat_sma9,GO:0033260,nuclear DNA replication,14,1.81349958286602,0.0136232388314287,cell cycle / growth
+heat_sma9,GO:0007088,regulation of mitotic nuclear division,21,1.80592363594555,0.0142753644225982,cell cycle / growth
+heat_sma9,GO:0007093,mitotic cell cycle checkpoint signaling,42,1.69210541462967,0.0149814430413992,cell cycle / growth
+heat_sma9,GO:0044772,mitotic cell cycle phase transition,75,1.63882542339116,0.0167040038796593,cell cycle / growth
+heat_sma9,GO:0010965,regulation of mitotic sister chromatid separation,21,1.76103900577478,0.0206650262355881,cell cycle / growth
+heat_sma9,GO:0000076,DNA replication checkpoint signaling,12,1.78626497624009,0.0210676288714693,cell cycle / growth
+heat_sma9,GO:0000022,mitotic spindle elongation,20,1.73139493394076,0.0210852416880971,cell cycle / growth
+heat_sma9,GO:0010972,negative regulation of G2/M transition of mitotic cell cycle,19,1.76200940329889,0.0217012962119797,cell cycle / growth
+heat_sma9,GO:1902750,negative regulation of cell cycle G2/M phase transition,19,1.76200940329889,0.0217012962119797,cell cycle / growth
+heat_sma9,GO:0090068,positive regulation of cell cycle process,58,1.65012531548683,0.0217012962119797,cell cycle / growth
+heat_sma9,GO:1902749,regulation of cell cycle G2/M phase transition,26,1.70106645405507,0.0226282539309002,cell cycle / growth
+heat_sma9,GO:0033047,regulation of mitotic sister chromatid segregation,19,1.74583804072128,0.0249938861402812,cell cycle / growth
+heat_sma9,GO:0007091,metaphase/anaphase transition of mitotic cell cycle,21,1.72469334101034,0.0266734434207375,cell cycle / growth
+heat_sma9,GO:0044774,mitotic DNA integrity checkpoint signaling,27,1.695447301107,0.0314458091451271,cell cycle / growth
+heat_sma9,GO:1902969,mitotic DNA replication,11,1.72370538791385,0.0316602800465983,cell cycle / growth
+heat_sma9,GO:0030071,regulation of mitotic metaphase/anaphase transition,18,1.73858237266853,0.0365384311298212,cell cycle / growth
+heat_sma9,GO:0000132,establishment of mitotic spindle orientation,49,1.58812002225996,0.0382195504308633,cell cycle / growth
+heat_sma9,GO:0045448,"mitotic cell cycle, embryonic",17,1.67371039192295,0.0452633847177845,cell cycle / growth
+heat_sma9,GO:0044773,mitotic DNA damage checkpoint signaling,23,1.56379593896672,0.0468630540877027,cell cycle / growth
+heat_sma9,GO:0051447,negative regulation of meiotic cell cycle,11,1.65519178708261,0.0519597910778417,cell cycle / growth
+heat_sma9,GO:0006271,DNA strand elongation involved in DNA replication,13,1.63886129600876,0.0549249402002957,cell cycle / growth
+heat_sma9,GO:0009794,"regulation of mitotic cell cycle, embryonic",16,1.63692549847165,0.061913107816364,cell cycle / growth
+heat_sma9,GO:0045005,DNA-templated DNA replication maintenance of fidelity,10,1.63266156291261,0.0639713995731545,cell cycle / growth
+heat_sma9,GO:0007094,mitotic spindle assembly checkpoint signaling,12,1.62279425352803,0.0639713995731545,cell cycle / growth
+heat_sma9,GO:0033048,negative regulation of mitotic sister chromatid segregation,12,1.62279425352803,0.0639713995731545,cell cycle / growth
+heat_sma9,GO:0045839,negative regulation of mitotic nuclear division,12,1.62279425352803,0.0639713995731545,cell cycle / growth
+heat_sma9,GO:0045841,negative regulation of mitotic metaphase/anaphase transition,12,1.62279425352803,0.0639713995731545,cell cycle / growth
+heat_sma9,GO:0071174,mitotic spindle checkpoint signaling,12,1.62279425352803,0.0639713995731545,cell cycle / growth
+heat_sma9,GO:1902100,negative regulation of metaphase/anaphase transition of cell cycle,12,1.62279425352803,0.0639713995731545,cell cycle / growth
+heat_sma9,GO:2000816,negative regulation of mitotic sister chromatid separation,12,1.62279425352803,0.0639713995731545,cell cycle / growth
+heat_sma9,GO:0007076,mitotic chromosome condensation,12,1.6205015087956,0.0654533328249774,cell cycle / growth
+heat_sma9,GO:0044818,mitotic G2/M transition checkpoint,16,1.58973635193674,0.0750505706609193,cell cycle / growth
+heat_sma9,GO:0044786,cell cycle DNA replication,22,1.51581915548919,0.078095295152572,cell cycle / growth
+heat_sma9,GO:0045931,positive regulation of mitotic cell cycle,29,1.44481520606877,0.0855317946797218,cell cycle / growth
+heat_sma9,GO:0007080,mitotic metaphase chromosome alignment,11,1.552627118396,0.0986194052070655,cell cycle / growth
+heat_sma9,GO:0044784,metaphase/anaphase transition of cell cycle,28,1.46752559923692,0.122510661104937,cell cycle / growth
+heat_sma9,GO:0007064,mitotic sister chromatid cohesion,11,1.51157582899057,0.126058375675159,cell cycle / growth
+heat_sma9,GO:0009786,regulation of asymmetric cell division,14,-1.42657403444242,0.132823628917379,cell cycle / growth
+heat_sma9,GO:1902099,regulation of metaphase/anaphase transition of cell cycle,23,1.45505058984567,0.148427767354597,cell cycle / growth
+heat_sma9,GO:0006275,regulation of DNA replication,17,1.440028238687,0.160179733057502,cell cycle / growth
+heat_sma9,GO:1901970,positive regulation of mitotic sister chromatid separation,10,1.43843288099793,0.17306637160049,cell cycle / growth
+heat_sma9,GO:0042078,germ-line stem cell division,11,1.41838791753565,0.174357864091981,cell cycle / growth
+heat_sma9,GO:0000086,G2/M transition of mitotic cell cycle,26,1.35752711918748,0.203469090404496,cell cycle / growth
+heat_sma9,GO:0051781,positive regulation of cell division,12,1.34418399673266,0.205939522180941,cell cycle / growth
+heat_sma9,GO:0090307,mitotic spindle assembly,26,1.35262453292259,0.207034537953112,cell cycle / growth
+heat_sma9,GO:0044843,cell cycle G1/S phase transition,26,1.34616371356475,0.21016997128339,cell cycle / growth
+heat_sma9,GO:0017145,stem cell division,13,1.33477546026743,0.238457207207207,cell cycle / growth
+heat_sma9,GO:0090329,regulation of DNA-templated DNA replication,13,1.33270163843509,0.241234047825548,cell cycle / growth
+heat_sma9,GO:0044839,cell cycle G2/M phase transition,27,1.26210495930908,0.260351159272755,cell cycle / growth
+heat_sma9,GO:1902410,mitotic cytokinetic process,11,1.28143827284016,0.26832498441296,cell cycle / growth
+heat_sma9,GO:0000082,G1/S transition of mitotic cell cycle,23,1.26459504655265,0.268960077660478,cell cycle / growth
+heat_sma9,GO:1902806,regulation of cell cycle G1/S phase transition,11,1.1993481496309,0.368411761382895,cell cycle / growth
+heat_sma9,GO:0051302,regulation of cell division,53,1.11651825852601,0.410348977135981,cell cycle / growth
+heat_sma9,GO:0008356,asymmetric cell division,49,-1.04515157564858,0.526301667256162,cell cycle / growth
+heat_sma9,GO:0044771,meiotic cell cycle phase transition,17,0.983926728973529,0.591075379335575,cell cycle / growth
+heat_sma9,GO:1901993,regulation of meiotic cell cycle phase transition,13,0.963787022312903,0.625765306122449,cell cycle / growth
+heat_sma9,GO:1901992,positive regulation of mitotic cell cycle phase transition,16,0.936231385336746,0.658492524916944,cell cycle / growth
+heat_sma9,GO:1901989,positive regulation of cell cycle phase transition,24,0.930880178550235,0.668213696369637,cell cycle / growth
+heat_sma9,GO:0044785,metaphase/anaphase transition of meiotic cell cycle,10,0.681450584671334,0.899038961284409,cell cycle / growth
+heat_sma9,GO:0061983,meiosis II cell cycle process,11,0.680648842089634,0.899746870441523,cell cycle / growth
+heat_sma9,GO:1902101,positive regulation of metaphase/anaphase transition of cell cycle,11,0.550641559664334,0.979321774604793,cell cycle / growth
+heat_sma9,GO:1901995,positive regulation of meiotic cell cycle phase transition,10,0.541094349112638,0.981432348566917,cell cycle / growth
+interaction,GO:0008356,asymmetric cell division,49,-1.79785695149315,0.0119671263170874,cell cycle / growth
+interaction,GO:0051301,cell division,270,-1.42286171891913,0.0281084760302251,cell cycle / growth
+interaction,GO:0040001,establishment of mitotic spindle localization,66,-1.54484858217329,0.0745599698601159,cell cycle / growth
+interaction,GO:0000132,establishment of mitotic spindle orientation,49,-1.56517615813909,0.0860091544100082,cell cycle / growth
+interaction,GO:0051302,regulation of cell division,53,-1.450530411137,0.119302773845492,cell cycle / growth
+interaction,GO:0009786,regulation of asymmetric cell division,14,-1.57339213794425,0.125890670372087,cell cycle / growth
+interaction,GO:0017145,stem cell division,13,-1.44159562289724,0.24053504482655,cell cycle / growth
+interaction,GO:1903047,mitotic cell cycle process,271,-1.21310772427126,0.292069980777186,cell cycle / growth
+interaction,GO:0140014,mitotic nuclear division,103,-1.22946287453441,0.36127665209906,cell cycle / growth
+interaction,GO:0000082,G1/S transition of mitotic cell cycle,23,-1.27925238079154,0.404019887866286,cell cycle / growth
+interaction,GO:0033047,regulation of mitotic sister chromatid segregation,19,-1.28124802892628,0.405117552245442,cell cycle / growth
+interaction,GO:0051781,positive regulation of cell division,12,-1.27253407154581,0.41622965641953,cell cycle / growth
+interaction,GO:0044843,cell cycle G1/S phase transition,26,-1.24716986473467,0.444831808247289,cell cycle / growth
+interaction,GO:1902806,regulation of cell cycle G1/S phase transition,11,-1.25824336821373,0.449441230437527,cell cycle / growth
+interaction,GO:0000022,mitotic spindle elongation,20,-1.2193286444773,0.486535877452298,cell cycle / growth
+interaction,GO:0044786,cell cycle DNA replication,22,-1.20220255801559,0.486535877452298,cell cycle / growth
+interaction,GO:0007076,mitotic chromosome condensation,12,-1.18650567426162,0.527319587628866,cell cycle / growth
+interaction,GO:1901990,regulation of mitotic cell cycle phase transition,56,-1.12547576896996,0.575896980305576,cell cycle / growth
+interaction,GO:0042078,germ-line stem cell division,11,-1.12549045566801,0.599192102021066,cell cycle / growth
+interaction,GO:0000070,mitotic sister chromatid segregation,88,-1.08207718347725,0.618825479516931,cell cycle / growth
+interaction,GO:0044772,mitotic cell cycle phase transition,75,-1.04372300506097,0.675044110685545,cell cycle / growth
+interaction,GO:0007080,mitotic metaphase chromosome alignment,11,-1.03439363516104,0.685619323777219,cell cycle / growth
+interaction,GO:0000278,mitotic cell cycle,327,-1.02127030521318,0.685619323777219,cell cycle / growth
+interaction,GO:0010564,regulation of cell cycle process,195,-1.01554637681351,0.710435641977617,cell cycle / growth
+interaction,GO:0007052,mitotic spindle organization,53,-1.00219172286985,0.714373839538747,cell cycle / growth
+interaction,GO:0070192,chromosome organization involved in meiotic cell cycle,37,0.992350506401951,0.721520900449429,cell cycle / growth
+interaction,GO:0006275,regulation of DNA replication,17,-1.00827916084617,0.722249313070321,cell cycle / growth
+interaction,GO:0051447,negative regulation of meiotic cell cycle,11,-0.98600644877989,0.743012422360248,cell cycle / growth
+interaction,GO:0045931,positive regulation of mitotic cell cycle,29,-0.971026399371573,0.777202421737226,cell cycle / growth
+interaction,GO:0022402,cell cycle process,475,-0.990071121396868,0.778168967185967,cell cycle / growth
+interaction,GO:0051726,regulation of cell cycle,241,-0.977149768813722,0.778168967185967,cell cycle / growth
+interaction,GO:0000086,G2/M transition of mitotic cell cycle,26,-0.935593017987585,0.788902635160213,cell cycle / growth
+interaction,GO:1902101,positive regulation of metaphase/anaphase transition of cell cycle,11,0.902309208517517,0.813635467980296,cell cycle / growth
+interaction,GO:1901991,negative regulation of mitotic cell cycle phase transition,35,-0.929981975213994,0.822221451579014,cell cycle / growth
+interaction,GO:0007088,regulation of mitotic nuclear division,21,-0.901539144829043,0.824492449540471,cell cycle / growth
+interaction,GO:0044839,cell cycle G2/M phase transition,27,-0.889942608867722,0.824492449540471,cell cycle / growth
+interaction,GO:0007064,mitotic sister chromatid cohesion,11,0.879360424475391,0.83024766927206,cell cycle / growth
+interaction,GO:1901992,positive regulation of mitotic cell cycle phase transition,16,-0.868956591008373,0.852065127403183,cell cycle / growth
+interaction,GO:0007094,mitotic spindle assembly checkpoint signaling,12,-0.852871569802747,0.855339773484344,cell cycle / growth
+interaction,GO:0033048,negative regulation of mitotic sister chromatid segregation,12,-0.852871569802747,0.855339773484344,cell cycle / growth
+interaction,GO:0045839,negative regulation of mitotic nuclear division,12,-0.852871569802747,0.855339773484344,cell cycle / growth
+interaction,GO:0045841,negative regulation of mitotic metaphase/anaphase transition,12,-0.852871569802747,0.855339773484344,cell cycle / growth
+interaction,GO:0071174,mitotic spindle checkpoint signaling,12,-0.852871569802747,0.855339773484344,cell cycle / growth
+interaction,GO:1902100,negative regulation of metaphase/anaphase transition of cell cycle,12,-0.852871569802747,0.855339773484344,cell cycle / growth
+interaction,GO:2000816,negative regulation of mitotic sister chromatid separation,12,-0.852871569802747,0.855339773484344,cell cycle / growth
+interaction,GO:0010389,regulation of G2/M transition of mitotic cell cycle,25,-0.848649778302533,0.857630967125133,cell cycle / growth
+interaction,GO:0090329,regulation of DNA-templated DNA replication,13,-0.844810799306135,0.862699200832269,cell cycle / growth
+interaction,GO:0045786,negative regulation of cell cycle,95,-0.881795177563844,0.877969150912791,cell cycle / growth
+interaction,GO:0045787,positive regulation of cell cycle,73,-0.865396165363674,0.88251895729747,cell cycle / growth
+interaction,GO:0000281,mitotic cytokinesis,47,-0.836717209693365,0.887536880085693,cell cycle / growth
+interaction,GO:0045005,DNA-templated DNA replication maintenance of fidelity,10,0.792793031171183,0.887536880085693,cell cycle / growth
+interaction,GO:0090068,positive regulation of cell cycle process,58,-0.84177522692336,0.89683743382124,cell cycle / growth
+interaction,GO:0010965,regulation of mitotic sister chromatid separation,21,-0.794324844122315,0.898962008443345,cell cycle / growth
+interaction,GO:0044784,metaphase/anaphase transition of cell cycle,28,0.807395628632135,0.899469026548673,cell cycle / growth
+interaction,GO:0051306,mitotic sister chromatid separation,29,-0.808786797741914,0.90254536854632,cell cycle / growth
+interaction,GO:1902749,regulation of cell cycle G2/M phase transition,26,-0.796521019462527,0.903323529611541,cell cycle / growth
+interaction,GO:0045930,negative regulation of mitotic cell cycle,55,-0.833964315742801,0.909270650441778,cell cycle / growth
+interaction,GO:1901987,regulation of cell cycle phase transition,98,-0.849294567241923,0.912082393933183,cell cycle / growth
+interaction,GO:0044818,mitotic G2/M transition checkpoint,16,0.783781940195066,0.912723984875884,cell cycle / growth
+interaction,GO:0044770,cell cycle phase transition,120,-0.836446498158492,0.918852508388459,cell cycle / growth
+interaction,GO:0007346,regulation of mitotic cell cycle,103,-0.836084524641827,0.918852508388459,cell cycle / growth
+interaction,GO:0010948,negative regulation of cell cycle process,87,-0.826543301359447,0.918852508388459,cell cycle / growth
+interaction,GO:0051445,regulation of meiotic cell cycle,46,-0.787311506271709,0.921945802785039,cell cycle / growth
+interaction,GO:1901989,positive regulation of cell cycle phase transition,24,-0.744649627609185,0.92646077995449,cell cycle / growth
+interaction,GO:0030071,regulation of mitotic metaphase/anaphase transition,18,-0.734120177745355,0.92784580166353,cell cycle / growth
+interaction,GO:1901970,positive regulation of mitotic sister chromatid separation,10,0.722687823349204,0.93708507164883,cell cycle / growth
+interaction,GO:0007091,metaphase/anaphase transition of mitotic cell cycle,21,-0.73828879111368,0.937155077887831,cell cycle / growth
+interaction,GO:1902099,regulation of metaphase/anaphase transition of cell cycle,23,0.770056009726342,0.946098995125386,cell cycle / growth
+interaction,GO:0033260,nuclear DNA replication,14,-0.705758642798516,0.953169763154162,cell cycle / growth
+interaction,GO:0090307,mitotic spindle assembly,26,-0.725177270324201,0.955662212801393,cell cycle / growth
+interaction,GO:0010972,negative regulation of G2/M transition of mitotic cell cycle,19,-0.697504489621967,0.955662212801393,cell cycle / growth
+interaction,GO:1902750,negative regulation of cell cycle G2/M phase transition,19,-0.697504489621967,0.955662212801393,cell cycle / growth
+interaction,GO:0061983,meiosis II cell cycle process,11,0.656696861259503,0.97195112579728,cell cycle / growth
+interaction,GO:0061982,meiosis I cell cycle process,71,0.786591007137217,0.976701960885097,cell cycle / growth
+interaction,GO:0044785,metaphase/anaphase transition of meiotic cell cycle,10,0.635388485349803,0.980141102691403,cell cycle / growth
+interaction,GO:0007093,mitotic cell cycle checkpoint signaling,42,-0.700880174437097,0.983428079127429,cell cycle / growth
+interaction,GO:1902410,mitotic cytokinetic process,11,-0.638080586775221,0.983483763875921,cell cycle / growth
+interaction,GO:1902969,mitotic DNA replication,11,-0.59993114124497,0.997171865847614,cell cycle / growth
+interaction,GO:0006260,DNA replication,108,0.712392926154708,1,cell cycle / growth
+interaction,GO:1901988,negative regulation of cell cycle phase transition,69,-0.691881765559371,1,cell cycle / growth
+interaction,GO:1903046,meiotic cell cycle process,161,0.606763196599876,1,cell cycle / growth
+interaction,GO:0044771,meiotic cell cycle phase transition,17,-0.5928264241023,1,cell cycle / growth
+interaction,GO:1901995,positive regulation of meiotic cell cycle phase transition,10,0.587426015828369,1,cell cycle / growth
+interaction,GO:0044773,mitotic DNA damage checkpoint signaling,23,0.58256980389026,1,cell cycle / growth
+interaction,GO:0051321,meiotic cell cycle,225,0.579022044569623,1,cell cycle / growth
+interaction,GO:0006270,DNA replication initiation,19,0.574842713361357,1,cell cycle / growth
+interaction,GO:0000075,cell cycle checkpoint signaling,61,-0.5593676899354,1,cell cycle / growth
+interaction,GO:0009794,"regulation of mitotic cell cycle, embryonic",16,0.553783005643288,1,cell cycle / growth
+interaction,GO:0045448,"mitotic cell cycle, embryonic",17,0.553095595410733,1,cell cycle / growth
+interaction,GO:0006271,DNA strand elongation involved in DNA replication,13,-0.552034311863611,1,cell cycle / growth
+interaction,GO:1901993,regulation of meiotic cell cycle phase transition,13,-0.548989673335301,1,cell cycle / growth
+interaction,GO:0044774,mitotic DNA integrity checkpoint signaling,27,0.523042110341323,1,cell cycle / growth
+interaction,GO:0051446,positive regulation of meiotic cell cycle,33,-0.497489425707623,1,cell cycle / growth
+interaction,GO:0006261,DNA-templated DNA replication,66,-0.478869661131432,1,cell cycle / growth
+interaction,GO:0000076,DNA replication checkpoint signaling,12,0.460243021928388,1,cell cycle / growth
+at_heat,GO:0042303,molting cycle,111,-1.81967517370591,0.000195192011294518,cuticle / collagen / body size
+at_heat,GO:0018996,"molting cycle, collagen and cuticulin-based cuticle",106,-1.79921912087805,0.000414783959505356,cuticle / collagen / body size
+at_heat,GO:0042335,cuticle development,57,-1.71530260203818,0.00624115616736181,cuticle / collagen / body size
+at_heat,GO:0040002,collagen and cuticulin-based cuticle development,49,-1.6668912829769,0.012401778796409,cuticle / collagen / body size
+at_heat,GO:0032963,collagen metabolic process,10,-1.72102648861453,0.0203591903947263,cuticle / collagen / body size
+at_heat,GO:0042338,cuticle development involved in collagen and cuticulin-based cuticle molting cycle,28,-1.48122529505196,0.161938682868915,cuticle / collagen / body size
+at_heat,GO:0030198,extracellular matrix organization,41,-1.40480550171876,0.20117521070643,cuticle / collagen / body size
+at_heat,GO:0042395,"ecdysis, collagen and cuticulin-based cuticle",16,-1.28130772787083,0.392277409773461,cuticle / collagen / body size
+at_heat,GO:0022404,molting cycle process,18,-1.27692144296241,0.395978710821999,cuticle / collagen / body size
+at_heat,GO:0040032,post-embryonic body morphogenesis,16,-1.08437428101956,0.616915422885572,cuticle / collagen / body size
+at_heat,GO:0010172,embryonic body morphogenesis,38,0.671927178578616,1,cuticle / collagen / body size
+at_heat,GO:0010171,body morphogenesis,71,-0.612800666577175,1,cuticle / collagen / body size
+baseline,GO:0010172,embryonic body morphogenesis,38,1.16443076927596,0.477195662370216,cuticle / collagen / body size
+baseline,GO:0042335,cuticle development,57,-1.15823112718796,0.4786246663372,cuticle / collagen / body size
+baseline,GO:0030198,extracellular matrix organization,41,-1.13298990842614,0.545126518680917,cuticle / collagen / body size
+baseline,GO:0042303,molting cycle,111,-1.09012756725367,0.572884749303621,cuticle / collagen / body size
+baseline,GO:0032963,collagen metabolic process,10,-1.11076877199781,0.632611144239051,cuticle / collagen / body size
+baseline,GO:0018996,"molting cycle, collagen and cuticulin-based cuticle",106,-1.05431602225719,0.648228857566766,cuticle / collagen / body size
+baseline,GO:0040002,collagen and cuticulin-based cuticle development,49,-0.94374551435894,0.829725273124545,cuticle / collagen / body size
+baseline,GO:0010171,body morphogenesis,71,0.867929924163016,1,cuticle / collagen / body size
+baseline,GO:0040032,post-embryonic body morphogenesis,16,-0.761851702383083,1,cuticle / collagen / body size
+baseline,GO:0042338,cuticle development involved in collagen and cuticulin-based cuticle molting cycle,28,-0.584036881375586,1,cuticle / collagen / body size
+baseline,GO:0042395,"ecdysis, collagen and cuticulin-based cuticle",16,-0.576079628263021,1,cuticle / collagen / body size
+baseline,GO:0022404,molting cycle process,18,-0.504986298769546,1,cuticle / collagen / body size
+heat_N2,GO:0030198,extracellular matrix organization,41,-1.51650435041927,0.053902828738196,cuticle / collagen / body size
+heat_N2,GO:0042303,molting cycle,111,-1.3776697906716,0.0589153704672156,cuticle / collagen / body size
+heat_N2,GO:0018996,"molting cycle, collagen and cuticulin-based cuticle",106,-1.41571085615844,0.0616142169506916,cuticle / collagen / body size
+heat_N2,GO:0042395,"ecdysis, collagen and cuticulin-based cuticle",16,1.28486218122793,0.259866028708134,cuticle / collagen / body size
+heat_N2,GO:0032963,collagen metabolic process,10,-1.28917385047594,0.278674926694295,cuticle / collagen / body size
+heat_N2,GO:0022404,molting cycle process,18,1.18855545810708,0.33668543845535,cuticle / collagen / body size
+heat_N2,GO:0010172,embryonic body morphogenesis,38,1.16485583030713,0.347442156654638,cuticle / collagen / body size
+heat_N2,GO:0040032,post-embryonic body morphogenesis,16,1.07868867296504,0.488698791834467,cuticle / collagen / body size
+heat_N2,GO:0010171,body morphogenesis,71,0.942829543430854,0.681306261142851,cuticle / collagen / body size
+heat_N2,GO:0042338,cuticle development involved in collagen and cuticulin-based cuticle molting cycle,28,-0.759516194435007,0.889736086965424,cuticle / collagen / body size
+heat_N2,GO:0042335,cuticle development,57,-0.694723033731677,0.977000346142906,cuticle / collagen / body size
+heat_N2,GO:0040002,collagen and cuticulin-based cuticle development,49,-0.529392553246108,0.998080614203455,cuticle / collagen / body size
+heat_sma9,GO:0042303,molting cycle,111,-1.64119529886997,0.00433044043504246,cuticle / collagen / body size
+heat_sma9,GO:0018996,"molting cycle, collagen and cuticulin-based cuticle",106,-1.67268850486123,0.00470956472824998,cuticle / collagen / body size
+heat_sma9,GO:0030198,extracellular matrix organization,41,-1.74354908951382,0.00724709354876876,cuticle / collagen / body size
+heat_sma9,GO:0032963,collagen metabolic process,10,-1.46990360700371,0.118420595691481,cuticle / collagen / body size
+heat_sma9,GO:0042338,cuticle development involved in collagen and cuticulin-based cuticle molting cycle,28,-1.16330349524892,0.344786649395727,cuticle / collagen / body size
+heat_sma9,GO:0042335,cuticle development,57,-1.09072529317612,0.451863147240571,cuticle / collagen / body size
+heat_sma9,GO:0040002,collagen and cuticulin-based cuticle development,49,-1.03126250326395,0.542155716623802,cuticle / collagen / body size
+heat_sma9,GO:0010172,embryonic body morphogenesis,38,0.98950873836111,0.587065352814588,cuticle / collagen / body size
+heat_sma9,GO:0040032,post-embryonic body morphogenesis,16,0.900248171495247,0.697283548344195,cuticle / collagen / body size
+heat_sma9,GO:0042395,"ecdysis, collagen and cuticulin-based cuticle",16,0.85817528466941,0.747246675255926,cuticle / collagen / body size
+heat_sma9,GO:0022404,molting cycle process,18,0.808524658443865,0.818606860654311,cuticle / collagen / body size
+heat_sma9,GO:0010171,body morphogenesis,71,0.836958161289202,0.877205363443896,cuticle / collagen / body size
+interaction,GO:0042303,molting cycle,111,-2.05724405721962,2.64282665969038e-06,cuticle / collagen / body size
+interaction,GO:0018996,"molting cycle, collagen and cuticulin-based cuticle",106,-2.04982578422712,7.42430741190325e-06,cuticle / collagen / body size
+interaction,GO:0042338,cuticle development involved in collagen and cuticulin-based cuticle molting cycle,28,-1.84946171282638,0.00836581391394163,cuticle / collagen / body size
+interaction,GO:0040002,collagen and cuticulin-based cuticle development,49,-1.80377165910502,0.0106757396679652,cuticle / collagen / body size
+interaction,GO:0042335,cuticle development,57,-1.73885208138421,0.0209513397604484,cuticle / collagen / body size
+interaction,GO:0042395,"ecdysis, collagen and cuticulin-based cuticle",16,-1.74370838834089,0.0267229414080574,cuticle / collagen / body size
+interaction,GO:0022404,molting cycle process,18,-1.62999831520933,0.0751610414655843,cuticle / collagen / body size
+interaction,GO:0032963,collagen metabolic process,10,-1.39851116236168,0.289533011272142,cuticle / collagen / body size
+interaction,GO:0010171,body morphogenesis,71,-1.24528051841011,0.356259192264129,cuticle / collagen / body size
+interaction,GO:0010172,embryonic body morphogenesis,38,-1.22589647207827,0.417519846701341,cuticle / collagen / body size
+interaction,GO:0030198,extracellular matrix organization,41,-1.21636569320192,0.434451506420929,cuticle / collagen / body size
+interaction,GO:0040032,post-embryonic body morphogenesis,16,-0.970238389175229,0.775914377212203,cuticle / collagen / body size
+at_heat,GO:0010286,heat acclimation,13,-1.4620619604616,0.197190564537503,heat / temperature response
+at_heat,GO:0009408,response to heat,82,-1.3174706249231,0.224890556597874,heat / temperature response
+at_heat,GO:0009266,response to temperature stimulus,117,-1.23893794984971,0.287432950191571,heat / temperature response
+at_heat,GO:0034605,cellular response to heat,11,1.09239350098211,0.607235205151973,heat / temperature response
+baseline,GO:0009408,response to heat,82,-1.22466314517072,0.339093399377087,heat / temperature response
+baseline,GO:0010286,heat acclimation,13,-1.26761687912673,0.408236242282924,heat / temperature response
+baseline,GO:0034605,cellular response to heat,11,1.21434899591729,0.460066740823137,heat / temperature response
+baseline,GO:0009266,response to temperature stimulus,117,-1.131022288726,0.474583936324168,heat / temperature response
+heat_N2,GO:0009408,response to heat,82,1.83181908602536,0.00185161920882109,heat / temperature response
+heat_N2,GO:0009266,response to temperature stimulus,117,1.56564963282365,0.016987715940244,heat / temperature response
+heat_N2,GO:0034605,cellular response to heat,11,1.40079948669325,0.174239738575036,heat / temperature response
+heat_N2,GO:0010286,heat acclimation,13,-0.897686450025024,0.687035008335318,heat / temperature response
+heat_sma9,GO:0009408,response to heat,82,1.75907138256286,0.00271549198184846,heat / temperature response
+heat_sma9,GO:0009266,response to temperature stimulus,117,1.48240964012326,0.032603782243583,heat / temperature response
+heat_sma9,GO:0034605,cellular response to heat,11,1.43772398974359,0.15519104958756,heat / temperature response
+heat_sma9,GO:0010286,heat acclimation,13,-0.963958694371894,0.6449012093764,heat / temperature response
+interaction,GO:0009408,response to heat,82,-1.21737845765853,0.389507689694257,heat / temperature response
+interaction,GO:0009266,response to temperature stimulus,117,-1.11083253560511,0.561304614275906,heat / temperature response
+interaction,GO:0034605,cellular response to heat,11,0.91525048606144,0.798134478767993,heat / temperature response
+interaction,GO:0010286,heat acclimation,13,-0.877035168671491,0.849327989706854,heat / temperature response
+at_heat,GO:0006955,immune response,360,-2.30354867501933,2.26367684234858e-22,immune / defense
+at_heat,GO:0002376,immune system process,363,-2.29787317698994,3.27303986278309e-22,immune / defense
+at_heat,GO:0006952,defense response,468,-2.16217424075109,2.12611009387558e-21,immune / defense
+at_heat,GO:0140546,defense response to symbiont,332,-2.28851485282374,5.59574447077584e-21,immune / defense
+at_heat,GO:0045087,innate immune response,328,-2.28444528071059,5.59574447077584e-21,immune / defense
+at_heat,GO:0098542,defense response to other organism,463,-2.16168400114676,6.97188122847615e-21,immune / defense
+at_heat,GO:0050829,defense response to Gram-negative bacterium,119,-2.25046609072019,7.4133398183961e-10,immune / defense
+at_heat,GO:0042742,defense response to bacterium,185,-2.03202694382801,1.26339644331128e-08,immune / defense
+at_heat,GO:0009617,response to bacterium,186,-2.0235297077762,1.51860438037671e-08,immune / defense
+at_heat,GO:0050830,defense response to Gram-positive bacterium,76,-1.54209584445708,0.0281899048618131,immune / defense
+at_heat,GO:0050776,regulation of immune response,23,-1.5739720272102,0.0560255178404573,immune / defense
+at_heat,GO:0045088,regulation of innate immune response,13,-1.50897668982492,0.15591848533025,immune / defense
+at_heat,GO:0031347,regulation of defense response,25,-1.46380315874458,0.161938682868915,immune / defense
+at_heat,GO:0002682,regulation of immune system process,25,-1.44414519346473,0.179605112697888,immune / defense
+at_heat,GO:0140367,antibacterial innate immune response,12,-1.45012750905581,0.228045977011494,immune / defense
+at_heat,GO:0031349,positive regulation of defense response,14,-1.27828236841344,0.405886490288373,immune / defense
+at_heat,GO:0050778,positive regulation of immune response,13,-1.18675879567713,0.505365686944634,immune / defense
+at_heat,GO:0050832,defense response to fungus,30,-1.01640617202222,0.685130336884039,immune / defense
+at_heat,GO:0002684,positive regulation of immune system process,14,-0.995918664190563,0.736402017560247,immune / defense
+at_heat,GO:0009620,response to fungus,31,-0.97892515170018,0.748549985231331,immune / defense
+baseline,GO:0006955,immune response,360,-2.39217618439387,2.5932973512851e-22,immune / defense
+baseline,GO:0002376,immune system process,363,-2.38609512075266,7.59555904362589e-22,immune / defense
+baseline,GO:0140546,defense response to symbiont,332,-2.37778105616876,3.54318044511792e-21,immune / defense
+baseline,GO:0045087,innate immune response,328,-2.37282815023502,1.75094268730368e-20,immune / defense
+baseline,GO:0098542,defense response to other organism,463,-2.20066056229735,5.76969353837146e-20,immune / defense
+baseline,GO:0006952,defense response,468,-2.20136241663996,1.10173735420202e-19,immune / defense
+baseline,GO:0050829,defense response to Gram-negative bacterium,119,-2.09928141680424,3.88793795974007e-07,immune / defense
+baseline,GO:0042742,defense response to bacterium,185,-1.89835993772688,5.21278584113219e-06,immune / defense
+baseline,GO:0009617,response to bacterium,186,-1.89643563238486,1.193237440329e-05,immune / defense
+baseline,GO:0050832,defense response to fungus,30,1.65482570965892,0.0439414557279441,immune / defense
+baseline,GO:0050830,defense response to Gram-positive bacterium,76,-1.52474476315088,0.0563391366935235,immune / defense
+baseline,GO:0009620,response to fungus,31,1.60821897296594,0.0762653872535638,immune / defense
+baseline,GO:0031347,regulation of defense response,25,-1.14975816624201,0.517384469143024,immune / defense
+baseline,GO:0045088,regulation of innate immune response,13,-1.16184591349773,0.555963521645768,immune / defense
+baseline,GO:0050776,regulation of immune response,23,-1.11686727637207,0.581938102486048,immune / defense
+baseline,GO:0140367,antibacterial innate immune response,12,-1.13019055740353,0.613254884547069,immune / defense
+baseline,GO:0002682,regulation of immune system process,25,-1.00341486423892,0.740787725678942,immune / defense
+baseline,GO:0050778,positive regulation of immune response,13,-0.53658721133869,1,immune / defense
+baseline,GO:0031349,positive regulation of defense response,14,-0.474359067314075,1,immune / defense
+baseline,GO:0002684,positive regulation of immune system process,14,0.409996458323141,1,immune / defense
+heat_N2,GO:0050830,defense response to Gram-positive bacterium,76,-1.55077247903991,0.0168106995157043,immune / defense
+heat_N2,GO:0006952,defense response,468,-1.215762063676,0.0584921391227623,immune / defense
+heat_N2,GO:0098542,defense response to other organism,463,-1.20028972176437,0.105865395276638,immune / defense
+heat_N2,GO:0042742,defense response to bacterium,185,-1.26505229107637,0.126507601658544,immune / defense
+heat_N2,GO:0002684,positive regulation of immune system process,14,1.46287082232929,0.128030465565329,immune / defense
+heat_N2,GO:0009617,response to bacterium,186,-1.24363486102263,0.135897893047792,immune / defense
+heat_N2,GO:0050778,positive regulation of immune response,13,1.43277907858916,0.142580881200021,immune / defense
+heat_N2,GO:0031349,positive regulation of defense response,14,1.4205061064873,0.157565145490582,immune / defense
+heat_N2,GO:0002376,immune system process,363,-1.13811059616113,0.223214952197755,immune / defense
+heat_N2,GO:0006955,immune response,360,-1.13823094224813,0.223362445414847,immune / defense
+heat_N2,GO:0140546,defense response to symbiont,332,-1.13442275939326,0.253695968710476,immune / defense
+heat_N2,GO:0045087,innate immune response,328,-1.10442112758373,0.304146285974292,immune / defense
+heat_N2,GO:0050776,regulation of immune response,23,1.19476101559353,0.341997008227375,immune / defense
+heat_N2,GO:0002682,regulation of immune system process,25,1.1720391984942,0.369896575585853,immune / defense
+heat_N2,GO:0045088,regulation of innate immune response,13,1.17439045341379,0.372541879096868,immune / defense
+heat_N2,GO:0050829,defense response to Gram-negative bacterium,119,1.08408174382038,0.390920554854981,immune / defense
+heat_N2,GO:0031347,regulation of defense response,25,1.01607228204481,0.539865184677406,immune / defense
+heat_N2,GO:0050832,defense response to fungus,30,-0.96257836509129,0.64633172224253,immune / defense
+heat_N2,GO:0009620,response to fungus,31,-0.94080411733488,0.665026107295218,immune / defense
+heat_N2,GO:0140367,antibacterial innate immune response,12,0.842367758949895,0.743468950749465,immune / defense
+heat_sma9,GO:0006952,defense response,468,-1.35922429543695,0.00862493653757145,immune / defense
+heat_sma9,GO:0098542,defense response to other organism,463,-1.34206821294048,0.0177505974139178,immune / defense
+heat_sma9,GO:0050830,defense response to Gram-positive bacterium,76,-1.56634004010467,0.0261217916086404,immune / defense
+heat_sma9,GO:0042742,defense response to bacterium,185,-1.41548867111477,0.0337535765813501,immune / defense
+heat_sma9,GO:0009617,response to bacterium,186,-1.39363721062583,0.0415223532220567,immune / defense
+heat_sma9,GO:0006955,immune response,360,-1.29233804828822,0.0423407513500269,immune / defense
+heat_sma9,GO:0002376,immune system process,363,-1.29098484777495,0.0452633847177845,immune / defense
+heat_sma9,GO:0140546,defense response to symbiont,332,-1.31159436629431,0.0467363743557764,immune / defense
+heat_sma9,GO:0045087,innate immune response,328,-1.2931862691427,0.0474791033856556,immune / defense
+heat_sma9,GO:0050832,defense response to fungus,30,-1.40396484348825,0.15177240897282,immune / defense
+heat_sma9,GO:0009620,response to fungus,31,-1.37399859232059,0.163472146904277,immune / defense
+heat_sma9,GO:0050778,positive regulation of immune response,13,1.31132174830002,0.257435397367138,immune / defense
+heat_sma9,GO:0002684,positive regulation of immune system process,14,1.3177190055275,0.257951802888945,immune / defense
+heat_sma9,GO:0031349,positive regulation of defense response,14,1.2174199338454,0.33593876866116,immune / defense
+heat_sma9,GO:0050829,defense response to Gram-negative bacterium,119,-1.11860233926178,0.3481079887983,immune / defense
+heat_sma9,GO:0045088,regulation of innate immune response,13,1.07151076457337,0.48422,immune / defense
+heat_sma9,GO:0050776,regulation of immune response,23,1.00693043174004,0.547092645831401,immune / defense
+heat_sma9,GO:0002682,regulation of immune system process,25,0.991633564813443,0.566476034858388,immune / defense
+heat_sma9,GO:0140367,antibacterial innate immune response,12,-0.905133938534573,0.693289786791691,immune / defense
+heat_sma9,GO:0031347,regulation of defense response,25,-0.85087400700527,0.773165847442199,immune / defense
+interaction,GO:0098542,defense response to other organism,463,-1.64396278013496,7.42430741190325e-06,immune / defense
+interaction,GO:0006952,defense response,468,-1.64846558005863,8.73191728942275e-06,immune / defense
+interaction,GO:0140546,defense response to symbiont,332,-1.64146894348294,6.24200256397813e-05,immune / defense
+interaction,GO:0006955,immune response,360,-1.62193282807242,7.63821980301209e-05,immune / defense
+interaction,GO:0002376,immune system process,363,-1.61710678688058,9.11943015309901e-05,immune / defense
+interaction,GO:0045087,innate immune response,328,-1.62977319487281,0.000139785331978942,immune / defense
+interaction,GO:0009617,response to bacterium,186,-1.69163308907375,0.000523077097182432,immune / defense
+interaction,GO:0042742,defense response to bacterium,185,-1.705649345588,0.000525055859686163,immune / defense
+interaction,GO:0009620,response to fungus,31,-1.96896605579771,0.00219321399913333,immune / defense
+interaction,GO:0050832,defense response to fungus,30,-1.95960400334663,0.00229049016150257,immune / defense
+interaction,GO:0050829,defense response to Gram-negative bacterium,119,-1.68659903230323,0.00632546735424874,immune / defense
+interaction,GO:0050776,regulation of immune response,23,-1.60031109375529,0.0686983401302112,immune / defense
+interaction,GO:0031347,regulation of defense response,25,-1.63111340429158,0.0784085858598536,immune / defense
+interaction,GO:0050778,positive regulation of immune response,13,-1.56919476870429,0.10765550408786,immune / defense
+interaction,GO:0031349,positive regulation of defense response,14,-1.59072884377077,0.113777431541198,immune / defense
+interaction,GO:0002684,positive regulation of immune system process,14,-1.57533354754364,0.124858553608245,immune / defense
+interaction,GO:0140367,antibacterial innate immune response,12,-1.54927545007785,0.125782872725769,immune / defense
+interaction,GO:0002682,regulation of immune system process,25,-1.56806013761853,0.132296161562026,immune / defense
+interaction,GO:0045088,regulation of innate immune response,13,-1.41436468885149,0.253427774070254,immune / defense
+interaction,GO:0050830,defense response to Gram-positive bacterium,76,-1.2494387052136,0.346442169221361,immune / defense
+at_heat,GO:0006631,fatty acid metabolic process,181,-2.26920487770298,2.72521946226254e-13,lipid / fatty acid metabolism
+at_heat,GO:0008610,lipid biosynthetic process,239,-2.12236933817,1.3902526512941e-12,lipid / fatty acid metabolism
+at_heat,GO:0006633,fatty acid biosynthetic process,59,-2.2549428469694,9.57984480875899e-08,lipid / fatty acid metabolism
+at_heat,GO:0010876,lipid localization,120,-2.07285207699175,4.50724796500321e-07,lipid / fatty acid metabolism
+at_heat,GO:0006869,lipid transport,110,-2.02619989823734,1.0676828902305e-06,lipid / fatty acid metabolism
+at_heat,GO:0006635,fatty acid beta-oxidation,46,-2.12461225047621,4.80869932142668e-06,lipid / fatty acid metabolism
+at_heat,GO:0030258,lipid modification,81,-2.01521610256505,8.37735230278732e-06,lipid / fatty acid metabolism
+at_heat,GO:0009062,fatty acid catabolic process,74,-2.01861495979753,9.90678944479468e-06,lipid / fatty acid metabolism
+at_heat,GO:0016042,lipid catabolic process,163,-1.83752503281518,2.32133205054532e-05,lipid / fatty acid metabolism
+at_heat,GO:0006643,membrane lipid metabolic process,94,-1.964897033824,2.67486296603536e-05,lipid / fatty acid metabolism
+at_heat,GO:0006665,sphingolipid metabolic process,58,-2.01164771130577,3.28563679176802e-05,lipid / fatty acid metabolism
+at_heat,GO:1905952,regulation of lipid localization,21,-2.04302763809814,5.95155446113639e-05,lipid / fatty acid metabolism
+at_heat,GO:0019395,fatty acid oxidation,53,-2.0017994911096,0.000127327182310732,lipid / fatty acid metabolism
+at_heat,GO:0034440,lipid oxidation,53,-2.0017994911096,0.000127327182310732,lipid / fatty acid metabolism
+at_heat,GO:0019915,lipid storage,53,-1.97075286754418,0.000233572345435783,lipid / fatty acid metabolism
+at_heat,GO:0000038,very long-chain fatty acid metabolic process,19,-1.9670799135628,0.000403165689875857,lipid / fatty acid metabolism
+at_heat,GO:0046467,membrane lipid biosynthetic process,75,-1.8571260731651,0.000497947537958145,lipid / fatty acid metabolism
+at_heat,GO:0015908,fatty acid transport,26,-1.91546380170238,0.00091143525441184,lipid / fatty acid metabolism
+at_heat,GO:0030148,sphingolipid biosynthetic process,41,-1.90584216020648,0.00117555689977803,lipid / fatty acid metabolism
+at_heat,GO:0010883,regulation of lipid storage,18,-1.88547870190454,0.00147853474667319,lipid / fatty acid metabolism
+at_heat,GO:0008654,phospholipid biosynthetic process,110,-1.6482573464649,0.00443855927281637,lipid / fatty acid metabolism
+at_heat,GO:0032368,regulation of lipid transport,10,-1.82723116609382,0.00466446693536154,lipid / fatty acid metabolism
+at_heat,GO:0030149,sphingolipid catabolic process,17,-1.7806366691196,0.00647974424703375,lipid / fatty acid metabolism
+at_heat,GO:0046466,membrane lipid catabolic process,17,-1.7806366691196,0.00647974424703375,lipid / fatty acid metabolism
+at_heat,GO:0045017,glycerolipid biosynthetic process,107,-1.6168976188634,0.00951434777661464,lipid / fatty acid metabolism
+at_heat,GO:0033559,unsaturated fatty acid metabolic process,12,-1.76361364984138,0.0111088624439388,lipid / fatty acid metabolism
+at_heat,GO:1905954,positive regulation of lipid localization,13,-1.71465618627697,0.0179185031871434,lipid / fatty acid metabolism
+at_heat,GO:0046474,glycerophospholipid biosynthetic process,96,-1.57169905113537,0.0189299096237308,lipid / fatty acid metabolism
+at_heat,GO:0006644,phospholipid metabolic process,179,-1.45794299110873,0.0202700470469528,lipid / fatty acid metabolism
+at_heat,GO:0042761,very long-chain fatty acid biosynthetic process,12,-1.68384202263433,0.0270921867200463,lipid / fatty acid metabolism
+at_heat,GO:0030497,fatty acid elongation,17,-1.61030238027774,0.0438836824293031,lipid / fatty acid metabolism
+at_heat,GO:0001676,long-chain fatty acid metabolic process,14,-1.60345587699754,0.0593956844601552,lipid / fatty acid metabolism
+at_heat,GO:0017121,plasma membrane phospholipid scrambling,10,1.70662852184972,0.0602229012946505,lipid / fatty acid metabolism
+at_heat,GO:0015909,long-chain fatty acid transport,18,-1.54973916705037,0.0620297558747425,lipid / fatty acid metabolism
+at_heat,GO:0034204,lipid translocation,18,1.61031898383036,0.0733910940529737,lipid / fatty acid metabolism
+at_heat,GO:0045332,phospholipid translocation,17,1.5800248526267,0.116707287290599,lipid / fatty acid metabolism
+at_heat,GO:0046486,glycerolipid metabolic process,154,-1.3424149897285,0.126324368378158,lipid / fatty acid metabolism
+at_heat,GO:0006650,glycerophospholipid metabolic process,130,-1.34455436258891,0.143141103991506,lipid / fatty acid metabolism
+at_heat,GO:0097035,regulation of membrane lipid distribution,24,1.43926885343676,0.22538358643481,lipid / fatty acid metabolism
+at_heat,GO:0046890,regulation of lipid biosynthetic process,16,-1.38044855893891,0.250537070773038,lipid / fatty acid metabolism
+at_heat,GO:0006664,glycolipid metabolic process,49,-1.3285059110953,0.268172115492641,lipid / fatty acid metabolism
+at_heat,GO:0045834,positive regulation of lipid metabolic process,14,-1.37225029357443,0.269278516268332,lipid / fatty acid metabolism
+at_heat,GO:0019216,regulation of lipid metabolic process,33,-1.30753454938816,0.296483728396025,lipid / fatty acid metabolism
+at_heat,GO:0055088,lipid homeostasis,24,-1.25419423070643,0.385381276119324,lipid / fatty acid metabolism
+at_heat,GO:0009395,phospholipid catabolic process,17,-1.25043982024651,0.413187072422741,lipid / fatty acid metabolism
+at_heat,GO:0046460,neutral lipid biosynthetic process,12,-1.23176446924021,0.458128078817734,lipid / fatty acid metabolism
+at_heat,GO:0019217,regulation of fatty acid metabolic process,17,-1.18274739075954,0.509224691492106,lipid / fatty acid metabolism
+at_heat,GO:0009247,glycolipid biosynthetic process,40,-1.12808883451279,0.541334285827678,lipid / fatty acid metabolism
+at_heat,GO:0006687,glycosphingolipid metabolic process,14,-1.05435418501649,0.659693769218066,lipid / fatty acid metabolism
+at_heat,GO:0046503,glycerolipid catabolic process,14,-0.966521909203455,0.77970297029703,lipid / fatty acid metabolism
+at_heat,GO:0046839,phospholipid dephosphorylation,21,-0.93816679542151,0.823250354575243,lipid / fatty acid metabolism
+at_heat,GO:0006638,neutral lipid metabolic process,28,-0.93086319128327,0.836070247462652,lipid / fatty acid metabolism
+at_heat,GO:0015914,phospholipid transport,29,-0.78083228462206,0.977113258146284,lipid / fatty acid metabolism
+baseline,GO:0006631,fatty acid metabolic process,181,-2.42231853428216,7.89474203200342e-16,lipid / fatty acid metabolism
+baseline,GO:0008610,lipid biosynthetic process,239,-2.22754122914851,1.54163026025065e-13,lipid / fatty acid metabolism
+baseline,GO:0006633,fatty acid biosynthetic process,59,-2.38175884777034,7.69070475778405e-09,lipid / fatty acid metabolism
+baseline,GO:0006635,fatty acid beta-oxidation,46,-2.19143286669899,2.10779956311402e-06,lipid / fatty acid metabolism
+baseline,GO:0009062,fatty acid catabolic process,74,-2.16747188164745,2.69794055699873e-06,lipid / fatty acid metabolism
+baseline,GO:0030258,lipid modification,81,-2.09338744658986,7.31957640329723e-06,lipid / fatty acid metabolism
+baseline,GO:0019395,fatty acid oxidation,53,-2.11894542732147,1.55750886592404e-05,lipid / fatty acid metabolism
+baseline,GO:0034440,lipid oxidation,53,-2.11894542732147,1.55750886592404e-05,lipid / fatty acid metabolism
+baseline,GO:0010876,lipid localization,120,-1.94737335764701,1.97447316654218e-05,lipid / fatty acid metabolism
+baseline,GO:0006643,membrane lipid metabolic process,94,-1.98947902232385,2.69705343935519e-05,lipid / fatty acid metabolism
+baseline,GO:0016042,lipid catabolic process,163,-1.77183467408579,0.000149731865052992,lipid / fatty acid metabolism
+baseline,GO:1905952,regulation of lipid localization,21,-2.04227995648502,0.000175213843142385,lipid / fatty acid metabolism
+baseline,GO:0019915,lipid storage,53,-2.01051461569633,0.000182812687485066,lipid / fatty acid metabolism
+baseline,GO:0006869,lipid transport,110,-1.87150807710297,0.0001886966641622,lipid / fatty acid metabolism
+baseline,GO:0006665,sphingolipid metabolic process,58,-2.03119936392101,0.000266219479636973,lipid / fatty acid metabolism
+baseline,GO:0000038,very long-chain fatty acid metabolic process,19,-1.9607603370185,0.00170839944746256,lipid / fatty acid metabolism
+baseline,GO:0046467,membrane lipid biosynthetic process,75,-1.83264840561466,0.00197684802611001,lipid / fatty acid metabolism
+baseline,GO:0033559,unsaturated fatty acid metabolic process,12,-1.88915280065098,0.00244065825373905,lipid / fatty acid metabolism
+baseline,GO:0010883,regulation of lipid storage,18,-1.83190802500435,0.00450294910035828,lipid / fatty acid metabolism
+baseline,GO:0030148,sphingolipid biosynthetic process,41,-1.80493945603209,0.00621308659888376,lipid / fatty acid metabolism
+baseline,GO:0015908,fatty acid transport,26,-1.79270394818312,0.00961106422516417,lipid / fatty acid metabolism
+baseline,GO:1905954,positive regulation of lipid localization,13,-1.82631781030458,0.0100946961348504,lipid / fatty acid metabolism
+baseline,GO:0032368,regulation of lipid transport,10,-1.80331254409607,0.011792893887282,lipid / fatty acid metabolism
+baseline,GO:0008654,phospholipid biosynthetic process,110,-1.58687256034848,0.0150752727044914,lipid / fatty acid metabolism
+baseline,GO:0001676,long-chain fatty acid metabolic process,14,-1.78458109931309,0.0157131795256851,lipid / fatty acid metabolism
+baseline,GO:0045017,glycerolipid biosynthetic process,107,-1.57707238871845,0.0196567101242916,lipid / fatty acid metabolism
+baseline,GO:0042761,very long-chain fatty acid biosynthetic process,12,-1.71597660409786,0.0259606895413422,lipid / fatty acid metabolism
+baseline,GO:0030497,fatty acid elongation,17,-1.69465116931732,0.0352931840209941,lipid / fatty acid metabolism
+baseline,GO:0030149,sphingolipid catabolic process,17,-1.6750699004649,0.0402791517695333,lipid / fatty acid metabolism
+baseline,GO:0046466,membrane lipid catabolic process,17,-1.6750699004649,0.0402791517695333,lipid / fatty acid metabolism
+baseline,GO:0046474,glycerophospholipid biosynthetic process,96,-1.47155160070758,0.0684409056464983,lipid / fatty acid metabolism
+baseline,GO:0006644,phospholipid metabolic process,179,-1.36434604430705,0.0762653872535638,lipid / fatty acid metabolism
+baseline,GO:0045332,phospholipid translocation,17,1.58330117132362,0.086066918717353,lipid / fatty acid metabolism
+baseline,GO:0097035,regulation of membrane lipid distribution,24,1.5067976839575,0.107529040705226,lipid / fatty acid metabolism
+baseline,GO:0017121,plasma membrane phospholipid scrambling,10,1.52187210928369,0.114595774949574,lipid / fatty acid metabolism
+baseline,GO:0034204,lipid translocation,18,1.56353707962809,0.122982861860307,lipid / fatty acid metabolism
+baseline,GO:0006664,glycolipid metabolic process,49,-1.46227688781414,0.139411987381703,lipid / fatty acid metabolism
+baseline,GO:0045834,positive regulation of lipid metabolic process,14,-1.5040089480714,0.165657703423378,lipid / fatty acid metabolism
+baseline,GO:0046460,neutral lipid biosynthetic process,12,-1.45404248391246,0.17662061803352,lipid / fatty acid metabolism
+baseline,GO:0015909,long-chain fatty acid transport,18,-1.46237324622528,0.184901795397036,lipid / fatty acid metabolism
+baseline,GO:0006687,glycosphingolipid metabolic process,14,-1.38671302608373,0.217984231834647,lipid / fatty acid metabolism
+baseline,GO:0046890,regulation of lipid biosynthetic process,16,-1.379913693773,0.259452316276338,lipid / fatty acid metabolism
+baseline,GO:0009247,glycolipid biosynthetic process,40,-1.31920598014496,0.292850497387819,lipid / fatty acid metabolism
+baseline,GO:0046486,glycerolipid metabolic process,154,-1.19153822839349,0.326073098172546,lipid / fatty acid metabolism
+baseline,GO:0019217,regulation of fatty acid metabolic process,17,-1.26683447400606,0.382875894988067,lipid / fatty acid metabolism
+baseline,GO:0006650,glycerophospholipid metabolic process,130,-1.16386675370374,0.415455297936256,lipid / fatty acid metabolism
+baseline,GO:0019216,regulation of lipid metabolic process,33,-1.20508922993819,0.442309852825525,lipid / fatty acid metabolism
+baseline,GO:0009395,phospholipid catabolic process,17,-1.2010228754375,0.467054975549381,lipid / fatty acid metabolism
+baseline,GO:0006638,neutral lipid metabolic process,28,-0.977645745586091,0.784374488341167,lipid / fatty acid metabolism
+baseline,GO:0015914,phospholipid transport,29,0.925969708706299,0.845933828076685,lipid / fatty acid metabolism
+baseline,GO:0055088,lipid homeostasis,24,-0.873410057297354,0.913092441916548,lipid / fatty acid metabolism
+baseline,GO:0046503,glycerolipid catabolic process,14,-0.775016670386901,1,lipid / fatty acid metabolism
+baseline,GO:0046839,phospholipid dephosphorylation,21,-0.714995881875722,1,lipid / fatty acid metabolism
+heat_N2,GO:0000038,very long-chain fatty acid metabolic process,19,-1.90110102800712,0.0029627482234766,lipid / fatty acid metabolism
+heat_N2,GO:0015909,long-chain fatty acid transport,18,-1.79316942757702,0.0142796887537309,lipid / fatty acid metabolism
+heat_N2,GO:0015908,fatty acid transport,26,-1.66231181984451,0.0237526579858931,lipid / fatty acid metabolism
+heat_N2,GO:0033559,unsaturated fatty acid metabolic process,12,1.73721767467069,0.032034662968766,lipid / fatty acid metabolism
+heat_N2,GO:0042761,very long-chain fatty acid biosynthetic process,12,-1.64881657495701,0.0372180913097376,lipid / fatty acid metabolism
+heat_N2,GO:0030148,sphingolipid biosynthetic process,41,-1.57135078767956,0.0372180913097376,lipid / fatty acid metabolism
+heat_N2,GO:0006665,sphingolipid metabolic process,58,-1.47415944133024,0.0470783474983221,lipid / fatty acid metabolism
+heat_N2,GO:1905954,positive regulation of lipid localization,13,-1.618011362838,0.0508526417266212,lipid / fatty acid metabolism
+heat_N2,GO:0019216,regulation of lipid metabolic process,33,1.55337207756947,0.0635642202949303,lipid / fatty acid metabolism
+heat_N2,GO:0006643,membrane lipid metabolic process,94,-1.349942148165,0.0962290184714933,lipid / fatty acid metabolism
+heat_N2,GO:0046467,membrane lipid biosynthetic process,75,-1.38533468635901,0.0962864307350946,lipid / fatty acid metabolism
+heat_N2,GO:0046890,regulation of lipid biosynthetic process,16,1.53831721201185,0.109401334383424,lipid / fatty acid metabolism
+heat_N2,GO:1905952,regulation of lipid localization,21,-1.43531506653184,0.122165887338536,lipid / fatty acid metabolism
+heat_N2,GO:0030258,lipid modification,81,-1.32120374302534,0.130118421052632,lipid / fatty acid metabolism
+heat_N2,GO:0030497,fatty acid elongation,17,-1.42850398717503,0.14799962904572,lipid / fatty acid metabolism
+heat_N2,GO:0006631,fatty acid metabolic process,181,-1.21961030803581,0.16577500601722,lipid / fatty acid metabolism
+heat_N2,GO:0006635,fatty acid beta-oxidation,46,-1.28847736776719,0.169411441376686,lipid / fatty acid metabolism
+heat_N2,GO:0009062,fatty acid catabolic process,74,-1.27452472971456,0.176480248152541,lipid / fatty acid metabolism
+heat_N2,GO:0006687,glycosphingolipid metabolic process,14,-1.34783874350735,0.223362445414847,lipid / fatty acid metabolism
+heat_N2,GO:0016042,lipid catabolic process,163,-1.17473856780255,0.228253992511653,lipid / fatty acid metabolism
+heat_N2,GO:0006633,fatty acid biosynthetic process,59,-1.22190992372665,0.229555604016346,lipid / fatty acid metabolism
+heat_N2,GO:0009395,phospholipid catabolic process,17,1.29519621123003,0.254954613424317,lipid / fatty acid metabolism
+heat_N2,GO:0019395,fatty acid oxidation,53,-1.19984604996661,0.257811687841205,lipid / fatty acid metabolism
+heat_N2,GO:0034440,lipid oxidation,53,-1.19984604996661,0.257811687841205,lipid / fatty acid metabolism
+heat_N2,GO:0032368,regulation of lipid transport,10,-1.19228341125098,0.387946133825142,lipid / fatty acid metabolism
+heat_N2,GO:0010883,regulation of lipid storage,18,-1.14411847899731,0.40548523206751,lipid / fatty acid metabolism
+heat_N2,GO:0019915,lipid storage,53,-1.09237978296011,0.436356927714784,lipid / fatty acid metabolism
+heat_N2,GO:0097035,regulation of membrane lipid distribution,24,1.04954039128606,0.511697129221913,lipid / fatty acid metabolism
+heat_N2,GO:0055088,lipid homeostasis,24,1.02315739879384,0.538899050186112,lipid / fatty acid metabolism
+heat_N2,GO:0030149,sphingolipid catabolic process,17,-1.03251986073823,0.540858229223248,lipid / fatty acid metabolism
+heat_N2,GO:0046466,membrane lipid catabolic process,17,-1.03251986073823,0.540858229223248,lipid / fatty acid metabolism
+heat_N2,GO:0006869,lipid transport,110,1.00700578071693,0.553031144254765,lipid / fatty acid metabolism
+heat_N2,GO:0017121,plasma membrane phospholipid scrambling,10,1.01124963444242,0.568398564258809,lipid / fatty acid metabolism
+heat_N2,GO:0010876,lipid localization,120,0.981023261837058,0.609466691821152,lipid / fatty acid metabolism
+heat_N2,GO:0006664,glycolipid metabolic process,49,-0.981168209361084,0.616195816735144,lipid / fatty acid metabolism
+heat_N2,GO:0046839,phospholipid dephosphorylation,21,-0.970213051245586,0.628571428571428,lipid / fatty acid metabolism
+heat_N2,GO:0008610,lipid biosynthetic process,239,-0.9705182530035,0.65458844368839,lipid / fatty acid metabolism
+heat_N2,GO:0001676,long-chain fatty acid metabolic process,14,-0.924229349800169,0.670877439355599,lipid / fatty acid metabolism
+heat_N2,GO:0019217,regulation of fatty acid metabolic process,17,-0.915933296635969,0.671187425831295,lipid / fatty acid metabolism
+heat_N2,GO:0009247,glycolipid biosynthetic process,40,-0.883231591296972,0.762562483556959,lipid / fatty acid metabolism
+heat_N2,GO:0046460,neutral lipid biosynthetic process,12,-0.805020074007681,0.796219879967753,lipid / fatty acid metabolism
+heat_N2,GO:0034204,lipid translocation,18,0.772911533940819,0.867687301716424,lipid / fatty acid metabolism
+heat_N2,GO:0045017,glycerolipid biosynthetic process,107,-0.83630475694932,0.885576305181781,lipid / fatty acid metabolism
+heat_N2,GO:0006644,phospholipid metabolic process,179,-0.853794630622932,0.898702527368563,lipid / fatty acid metabolism
+heat_N2,GO:0046486,glycerolipid metabolic process,154,-0.843006569856475,0.899421855972382,lipid / fatty acid metabolism
+heat_N2,GO:0006638,neutral lipid metabolic process,28,-0.745003324830335,0.902627220862631,lipid / fatty acid metabolism
+heat_N2,GO:0015914,phospholipid transport,29,0.724949463680055,0.923097453103553,lipid / fatty acid metabolism
+heat_N2,GO:0045332,phospholipid translocation,17,0.680941912075879,0.93097280334728,lipid / fatty acid metabolism
+heat_N2,GO:0046474,glycerophospholipid biosynthetic process,96,-0.778637758200615,0.937368084214243,lipid / fatty acid metabolism
+heat_N2,GO:0045834,positive regulation of lipid metabolic process,14,-0.629386300691171,0.944133034379671,lipid / fatty acid metabolism
+heat_N2,GO:0046503,glycerolipid catabolic process,14,0.640367931927044,0.950647980711272,lipid / fatty acid metabolism
+heat_N2,GO:0008654,phospholipid biosynthetic process,110,0.742806235459141,0.977000346142906,lipid / fatty acid metabolism
+heat_N2,GO:0006650,glycerophospholipid metabolic process,130,-0.746709489862946,0.986355618776671,lipid / fatty acid metabolism
+heat_sma9,GO:0000038,very long-chain fatty acid metabolic process,19,-1.89280385432297,0.00223148235591357,lipid / fatty acid metabolism
+heat_sma9,GO:0015909,long-chain fatty acid transport,18,-1.79338318850433,0.00846475883622624,lipid / fatty acid metabolism
+heat_sma9,GO:0015908,fatty acid transport,26,-1.70214287624438,0.013172201645959,lipid / fatty acid metabolism
+heat_sma9,GO:0042761,very long-chain fatty acid biosynthetic process,12,-1.6882808490173,0.02161787507654,lipid / fatty acid metabolism
+heat_sma9,GO:0033559,unsaturated fatty acid metabolic process,12,1.72080488051836,0.0382195504308633,lipid / fatty acid metabolism
+heat_sma9,GO:0030148,sphingolipid biosynthetic process,41,-1.57296184133165,0.0390364995138239,lipid / fatty acid metabolism
+heat_sma9,GO:0006631,fatty acid metabolic process,181,-1.33638242508229,0.050864396639332,lipid / fatty acid metabolism
+heat_sma9,GO:0046467,membrane lipid biosynthetic process,75,-1.40441623493602,0.0631070820287783,lipid / fatty acid metabolism
+heat_sma9,GO:0019216,regulation of lipid metabolic process,33,1.465878897942,0.0713124631966165,lipid / fatty acid metabolism
+heat_sma9,GO:0046890,regulation of lipid biosynthetic process,16,1.50964842292699,0.101468253073879,lipid / fatty acid metabolism
+heat_sma9,GO:1905954,positive regulation of lipid localization,13,-1.49634687963851,0.103504146805024,lipid / fatty acid metabolism
+heat_sma9,GO:0009062,fatty acid catabolic process,74,-1.3714543173592,0.108472853449946,lipid / fatty acid metabolism
+heat_sma9,GO:0030258,lipid modification,81,-1.3604630936931,0.111361079865017,lipid / fatty acid metabolism
+heat_sma9,GO:0006643,membrane lipid metabolic process,94,-1.31370751299498,0.121652682525741,lipid / fatty acid metabolism
+heat_sma9,GO:0006665,sphingolipid metabolic process,58,-1.36740037942807,0.129126812712126,lipid / fatty acid metabolism
+heat_sma9,GO:0030497,fatty acid elongation,17,-1.4237610827305,0.142126609063657,lipid / fatty acid metabolism
+heat_sma9,GO:0016042,lipid catabolic process,163,-1.25000463308073,0.142504445761707,lipid / fatty acid metabolism
+heat_sma9,GO:0006635,fatty acid beta-oxidation,46,-1.35914198394114,0.147592301807787,lipid / fatty acid metabolism
+heat_sma9,GO:1905952,regulation of lipid localization,21,-1.30767842030527,0.218823529411765,lipid / fatty acid metabolism
+heat_sma9,GO:0006633,fatty acid biosynthetic process,59,-1.24149576688565,0.236095084237249,lipid / fatty acid metabolism
+heat_sma9,GO:0019395,fatty acid oxidation,53,-1.24492341728931,0.236469115756715,lipid / fatty acid metabolism
+heat_sma9,GO:0034440,lipid oxidation,53,-1.24492341728931,0.236469115756715,lipid / fatty acid metabolism
+heat_sma9,GO:0009395,phospholipid catabolic process,17,1.1987738620222,0.352500163219708,lipid / fatty acid metabolism
+heat_sma9,GO:0046839,phospholipid dephosphorylation,21,-1.12473734682779,0.44181331069013,lipid / fatty acid metabolism
+heat_sma9,GO:0032368,regulation of lipid transport,10,-1.14136651817701,0.451863147240571,lipid / fatty acid metabolism
+heat_sma9,GO:0019915,lipid storage,53,-1.09676769415211,0.451863147240571,lipid / fatty acid metabolism
+heat_sma9,GO:0006687,glycosphingolipid metabolic process,14,-1.10572494612903,0.494712596259626,lipid / fatty acid metabolism
+heat_sma9,GO:0008610,lipid biosynthetic process,239,-1.00374306961727,0.571802380222194,lipid / fatty acid metabolism
+heat_sma9,GO:0010883,regulation of lipid storage,18,-1.01232111485443,0.574505743669239,lipid / fatty acid metabolism
+heat_sma9,GO:0019217,regulation of fatty acid metabolic process,17,-0.959496737645233,0.640528703094875,lipid / fatty acid metabolism
+heat_sma9,GO:0030149,sphingolipid catabolic process,17,-0.924535635963142,0.681266846361186,lipid / fatty acid metabolism
+heat_sma9,GO:0046466,membrane lipid catabolic process,17,-0.924535635963142,0.681266846361186,lipid / fatty acid metabolism
+heat_sma9,GO:0010876,lipid localization,120,-0.926254123081603,0.711197129909366,lipid / fatty acid metabolism
+heat_sma9,GO:0046486,glycerolipid metabolic process,154,-0.943962375126695,0.711711846339301,lipid / fatty acid metabolism
+heat_sma9,GO:0006644,phospholipid metabolic process,179,-0.945061453665269,0.713319844050733,lipid / fatty acid metabolism
+heat_sma9,GO:0006664,glycolipid metabolic process,49,-0.908184734205426,0.724839793562958,lipid / fatty acid metabolism
+heat_sma9,GO:0045017,glycerolipid biosynthetic process,107,-0.918740499355046,0.751813822578964,lipid / fatty acid metabolism
+heat_sma9,GO:0046474,glycerophospholipid biosynthetic process,96,-0.892385535733643,0.780415637648711,lipid / fatty acid metabolism
+heat_sma9,GO:0097035,regulation of membrane lipid distribution,24,0.83165135335687,0.791475683551169,lipid / fatty acid metabolism
+heat_sma9,GO:0017121,plasma membrane phospholipid scrambling,10,0.788766130441088,0.798648286937901,lipid / fatty acid metabolism
+heat_sma9,GO:0006638,neutral lipid metabolic process,28,-0.819149694675723,0.820281273908545,lipid / fatty acid metabolism
+heat_sma9,GO:0001676,long-chain fatty acid metabolic process,14,-0.775759553644789,0.822311046511628,lipid / fatty acid metabolism
+heat_sma9,GO:0009247,glycolipid biosynthetic process,40,-0.808812652568321,0.837372572237123,lipid / fatty acid metabolism
+heat_sma9,GO:0045834,positive regulation of lipid metabolic process,14,-0.74687241221549,0.85013440860215,lipid / fatty acid metabolism
+heat_sma9,GO:0006869,lipid transport,110,-0.85743640384542,0.850523261052023,lipid / fatty acid metabolism
+heat_sma9,GO:0006650,glycerophospholipid metabolic process,130,-0.856007893427722,0.854196178296849,lipid / fatty acid metabolism
+heat_sma9,GO:0046503,glycerolipid catabolic process,14,-0.724060985900264,0.872985077817684,lipid / fatty acid metabolism
+heat_sma9,GO:0055088,lipid homeostasis,24,0.759411795567367,0.876922374614511,lipid / fatty acid metabolism
+heat_sma9,GO:0046460,neutral lipid biosynthetic process,12,-0.678722966127341,0.900353773584906,lipid / fatty acid metabolism
+heat_sma9,GO:0008654,phospholipid biosynthetic process,110,-0.801116585866617,0.912865838550213,lipid / fatty acid metabolism
+heat_sma9,GO:0015914,phospholipid transport,29,-0.672275261248512,0.964003172618315,lipid / fatty acid metabolism
+heat_sma9,GO:0045332,phospholipid translocation,17,-0.5858581179233,0.969734841772447,lipid / fatty acid metabolism
+heat_sma9,GO:0034204,lipid translocation,18,-0.561419146656894,0.982021285464195,lipid / fatty acid metabolism
+interaction,GO:0046460,neutral lipid biosynthetic process,12,1.93426162144012,0.0230977499546749,lipid / fatty acid metabolism
+interaction,GO:0006869,lipid transport,110,-1.45047026865676,0.0969075472917491,lipid / fatty acid metabolism
+interaction,GO:0032368,regulation of lipid transport,10,-1.53154976741017,0.170037429385804,lipid / fatty acid metabolism
+interaction,GO:0010876,lipid localization,120,-1.30025135837499,0.233408319456898,lipid / fatty acid metabolism
+interaction,GO:0001676,long-chain fatty acid metabolic process,14,1.52441839504879,0.241240228126561,lipid / fatty acid metabolism
+interaction,GO:0006687,glycosphingolipid metabolic process,14,1.48798603318983,0.250281012633171,lipid / fatty acid metabolism
+interaction,GO:0055088,lipid homeostasis,24,-1.29456448374305,0.387877010244377,lipid / fatty acid metabolism
+interaction,GO:0006650,glycerophospholipid metabolic process,130,-1.19864964192583,0.389507689694257,lipid / fatty acid metabolism
+interaction,GO:0016042,lipid catabolic process,163,-1.13433238204118,0.480414364640884,lipid / fatty acid metabolism
+interaction,GO:0046486,glycerolipid metabolic process,154,-1.13003751409436,0.50220913107511,lipid / fatty acid metabolism
+interaction,GO:0046503,glycerolipid catabolic process,14,-1.19974122803383,0.523437367555563,lipid / fatty acid metabolism
+interaction,GO:0030148,sphingolipid biosynthetic process,41,-1.16594088149948,0.523437367555563,lipid / fatty acid metabolism
+interaction,GO:0015909,long-chain fatty acid transport,18,-1.16838808658111,0.558252040246976,lipid / fatty acid metabolism
+interaction,GO:0019216,regulation of lipid metabolic process,33,-1.1246787797391,0.568591114278926,lipid / fatty acid metabolism
+interaction,GO:0015908,fatty acid transport,26,-1.14747273963967,0.576080295476754,lipid / fatty acid metabolism
+interaction,GO:0030497,fatty acid elongation,17,1.10915580828077,0.578289286729184,lipid / fatty acid metabolism
+interaction,GO:0006665,sphingolipid metabolic process,58,-1.10508124916601,0.588445263929272,lipid / fatty acid metabolism
+interaction,GO:1905954,positive regulation of lipid localization,13,1.14359258149671,0.593134764873393,lipid / fatty acid metabolism
+interaction,GO:0015914,phospholipid transport,29,-1.11422173136201,0.599846967752792,lipid / fatty acid metabolism
+interaction,GO:0033559,unsaturated fatty acid metabolic process,12,1.12190371232968,0.604423936131253,lipid / fatty acid metabolism
+interaction,GO:0006643,membrane lipid metabolic process,94,-1.0587493652107,0.632916666666667,lipid / fatty acid metabolism
+interaction,GO:0046474,glycerophospholipid biosynthetic process,96,-1.06248509127081,0.634208046189348,lipid / fatty acid metabolism
+interaction,GO:0046839,phospholipid dephosphorylation,21,-1.08010612469259,0.635649425977039,lipid / fatty acid metabolism
+interaction,GO:0019915,lipid storage,53,1.0298119392723,0.643369250765167,lipid / fatty acid metabolism
+interaction,GO:0006644,phospholipid metabolic process,179,-1.04190497762572,0.666362688900469,lipid / fatty acid metabolism
+interaction,GO:0008654,phospholipid biosynthetic process,110,-1.04301409825408,0.677229860603944,lipid / fatty acid metabolism
+interaction,GO:0006638,neutral lipid metabolic process,28,-1.05055016423299,0.680856770348296,lipid / fatty acid metabolism
+interaction,GO:0000038,very long-chain fatty acid metabolic process,19,-1.04158404209909,0.691229280462681,lipid / fatty acid metabolism
+interaction,GO:0045834,positive regulation of lipid metabolic process,14,-1.04546151372661,0.696642151400342,lipid / fatty acid metabolism
+interaction,GO:0046467,membrane lipid biosynthetic process,75,-1.01945767344281,0.702358329103764,lipid / fatty acid metabolism
+interaction,GO:1905952,regulation of lipid localization,21,-1.00882257552562,0.725376398351417,lipid / fatty acid metabolism
+interaction,GO:0046890,regulation of lipid biosynthetic process,16,0.962080126341472,0.753749431904257,lipid / fatty acid metabolism
+interaction,GO:0006635,fatty acid beta-oxidation,46,-0.960626221668539,0.769528932021807,lipid / fatty acid metabolism
+interaction,GO:0030258,lipid modification,81,-0.973193058640627,0.771226695166845,lipid / fatty acid metabolism
+interaction,GO:0019217,regulation of fatty acid metabolic process,17,-0.96339615821686,0.771552528969191,lipid / fatty acid metabolism
+interaction,GO:0006664,glycolipid metabolic process,49,0.94699170633272,0.801915408472785,lipid / fatty acid metabolism
+interaction,GO:0009062,fatty acid catabolic process,74,-0.941421218132759,0.801915408472785,lipid / fatty acid metabolism
+interaction,GO:0030149,sphingolipid catabolic process,17,-0.938857314622297,0.802067761527927,lipid / fatty acid metabolism
+interaction,GO:0046466,membrane lipid catabolic process,17,-0.938857314622297,0.802067761527927,lipid / fatty acid metabolism
+interaction,GO:0034204,lipid translocation,18,-0.907943406341178,0.826925130019675,lipid / fatty acid metabolism
+interaction,GO:0097035,regulation of membrane lipid distribution,24,-0.883620850187903,0.826925130019675,lipid / fatty acid metabolism
+interaction,GO:0006631,fatty acid metabolic process,181,-0.933060691816806,0.837442201537616,lipid / fatty acid metabolism
+interaction,GO:0006633,fatty acid biosynthetic process,59,0.917310316367316,0.844717899223871,lipid / fatty acid metabolism
+interaction,GO:0009247,glycolipid biosynthetic process,40,0.891072315767569,0.852065127403183,lipid / fatty acid metabolism
+interaction,GO:0042761,very long-chain fatty acid biosynthetic process,12,-0.85683015281059,0.855339773484344,lipid / fatty acid metabolism
+interaction,GO:0045332,phospholipid translocation,17,-0.855552493713848,0.863132724311256,lipid / fatty acid metabolism
+interaction,GO:0017121,plasma membrane phospholipid scrambling,10,0.793903976331274,0.887536880085693,lipid / fatty acid metabolism
+interaction,GO:0045017,glycerolipid biosynthetic process,107,-0.862744521627517,0.89683743382124,lipid / fatty acid metabolism
+interaction,GO:0019395,fatty acid oxidation,53,-0.785233568462513,0.942247305377804,lipid / fatty acid metabolism
+interaction,GO:0034440,lipid oxidation,53,-0.785233568462513,0.942247305377804,lipid / fatty acid metabolism
+interaction,GO:0010883,regulation of lipid storage,18,0.735130047487809,0.953832209270594,lipid / fatty acid metabolism
+interaction,GO:0009395,phospholipid catabolic process,17,-0.666370842297643,0.966032541986757,lipid / fatty acid metabolism
+interaction,GO:0008610,lipid biosynthetic process,239,-0.815362599110738,0.975530563102434,lipid / fatty acid metabolism
+at_heat,GO:0009060,aerobic respiration,74,-2.24870965660866,9.17733780785768e-09,mitochondrial / respiration
+at_heat,GO:0006119,oxidative phosphorylation,53,-2.19636619740563,1.10030874593696e-06,mitochondrial / respiration
+at_heat,GO:0022900,electron transport chain,49,-2.14427973299649,2.31952847429946e-06,mitochondrial / respiration
+at_heat,GO:0042773,ATP synthesis coupled electron transport,44,-2.14949421326874,2.56772175184997e-06,mitochondrial / respiration
+at_heat,GO:0042775,mitochondrial ATP synthesis coupled electron transport,44,-2.14949421326874,2.56772175184997e-06,mitochondrial / respiration
+at_heat,GO:0022904,respiratory electron transport chain,47,-2.12471603477997,4.02818746439977e-06,mitochondrial / respiration
+at_heat,GO:0019646,aerobic electron transport chain,43,-2.13800534834616,5.59199393509206e-06,mitochondrial / respiration
+at_heat,GO:0006120,"mitochondrial electron transport, NADH to ubiquinone",23,-1.97899099229407,0.000240219606257774,mitochondrial / respiration
+at_heat,GO:0015986,proton motive force-driven ATP synthesis,22,-1.97538344514637,0.000757294687577368,mitochondrial / respiration
+at_heat,GO:0033108,mitochondrial respiratory chain complex assembly,40,-1.86961873895514,0.00191086392241962,mitochondrial / respiration
+at_heat,GO:0007005,mitochondrion organization,121,-1.60253923423195,0.0099292558429271,mitochondrial / respiration
+at_heat,GO:0032543,mitochondrial translation,49,-1.67868081551144,0.0116203888634157,mitochondrial / respiration
+at_heat,GO:0140053,mitochondrial gene expression,61,-1.60897228752367,0.0255876219990809,mitochondrial / respiration
+at_heat,GO:0032981,mitochondrial respiratory chain complex I assembly,15,-1.62310061912539,0.0430330342562603,mitochondrial / respiration
+at_heat,GO:0090151,establishment of protein localization to mitochondrial membrane,12,-1.56346014943694,0.0717342028637328,mitochondrial / respiration
+at_heat,GO:0006122,"mitochondrial electron transport, ubiquinol to cytochrome c",10,-1.53912171708937,0.148084961187409,mitochondrial / respiration
+at_heat,GO:0008535,respiratory chain complex IV assembly,12,-1.53435404201489,0.149038461538462,mitochondrial / respiration
+at_heat,GO:0070585,protein localization to mitochondrion,37,-1.49093486624948,0.149038461538462,mitochondrial / respiration
+at_heat,GO:0072655,establishment of protein localization to mitochondrion,37,-1.49093486624948,0.149038461538462,mitochondrial / respiration
+at_heat,GO:0007007,inner mitochondrial membrane organization,19,-1.47805593463509,0.163516483516484,mitochondrial / respiration
+at_heat,GO:0033617,mitochondrial cytochrome c oxidase assembly,11,-1.49799662333702,0.204575051822948,mitochondrial / respiration
+at_heat,GO:0006626,protein targeting to mitochondrion,33,-1.41745548792021,0.216018751187786,mitochondrial / respiration
+at_heat,GO:0008637,apoptotic mitochondrial changes,13,1.29785955240899,0.377816441178253,mitochondrial / respiration
+at_heat,GO:0051646,mitochondrion localization,10,-1.16452304640573,0.538937464846347,mitochondrial / respiration
+at_heat,GO:0007006,mitochondrial membrane organization,29,-1.07504624272583,0.594874393687106,mitochondrial / respiration
+at_heat,GO:0030150,protein import into mitochondrial matrix,17,-1.11152489433706,0.595592676224937,mitochondrial / respiration
+at_heat,GO:0000266,mitochondrial fission,11,-1.0808375272292,0.630828577124762,mitochondrial / respiration
+at_heat,GO:0034514,mitochondrial unfolded protein response,23,-0.989635266736921,0.745599218872919,mitochondrial / respiration
+at_heat,GO:0006839,mitochondrial transport,67,-0.909588971843895,0.86265436735675,mitochondrial / respiration
+at_heat,GO:0170036,import into the mitochondrion,31,0.817303784233845,0.977113258146284,mitochondrial / respiration
+at_heat,GO:0010821,regulation of mitochondrion organization,16,0.762467086787749,0.982890575816582,mitochondrial / respiration
+at_heat,GO:1990542,mitochondrial transmembrane transport,59,-0.772070305914476,1,mitochondrial / respiration
+at_heat,GO:0000422,autophagy of mitochondrion,33,0.722292680711369,1,mitochondrial / respiration
+at_heat,GO:0000959,mitochondrial RNA metabolic process,16,-0.675662900127552,1,mitochondrial / respiration
+baseline,GO:0009060,aerobic respiration,74,-2.52614550563951,2.44730963473166e-12,mitochondrial / respiration
+baseline,GO:0006119,oxidative phosphorylation,53,-2.49314702292835,6.81800669984289e-11,mitochondrial / respiration
+baseline,GO:0022900,electron transport chain,49,-2.43607494566899,1.35612963324062e-09,mitochondrial / respiration
+baseline,GO:0022904,respiratory electron transport chain,47,-2.40948610979576,1.83360713672342e-09,mitochondrial / respiration
+baseline,GO:0042773,ATP synthesis coupled electron transport,44,-2.42803195670783,3.27053003659833e-09,mitochondrial / respiration
+baseline,GO:0042775,mitochondrial ATP synthesis coupled electron transport,44,-2.42803195670783,3.27053003659833e-09,mitochondrial / respiration
+baseline,GO:0019646,aerobic electron transport chain,43,-2.41112870105265,5.39313659675303e-09,mitochondrial / respiration
+baseline,GO:0006120,"mitochondrial electron transport, NADH to ubiquinone",23,-2.26153983311209,4.61739993012255e-07,mitochondrial / respiration
+baseline,GO:0033108,mitochondrial respiratory chain complex assembly,40,-2.22832432341097,4.80021818250771e-06,mitochondrial / respiration
+baseline,GO:0007005,mitochondrion organization,121,-2.00973775897375,6.25440284224324e-06,mitochondrial / respiration
+baseline,GO:0032543,mitochondrial translation,49,-2.12915817884101,2.20029029585098e-05,mitochondrial / respiration
+baseline,GO:0140053,mitochondrial gene expression,61,-2.04091674316293,6.01476515275881e-05,mitochondrial / respiration
+baseline,GO:0015986,proton motive force-driven ATP synthesis,22,-2.07868198368797,0.00010793982485823,mitochondrial / respiration
+baseline,GO:0032981,mitochondrial respiratory chain complex I assembly,15,-1.86432096408474,0.0057533226464887,mitochondrial / respiration
+baseline,GO:0070585,protein localization to mitochondrion,37,-1.77607454751304,0.0136683292971928,mitochondrial / respiration
+baseline,GO:0072655,establishment of protein localization to mitochondrion,37,-1.77607454751304,0.0136683292971928,mitochondrial / respiration
+baseline,GO:0090151,establishment of protein localization to mitochondrial membrane,12,-1.72641793783232,0.0228802583091282,mitochondrial / respiration
+baseline,GO:0008535,respiratory chain complex IV assembly,12,-1.71065337874392,0.0271767107155111,mitochondrial / respiration
+baseline,GO:0006626,protein targeting to mitochondrion,33,-1.68556254837098,0.0277979734042767,mitochondrial / respiration
+baseline,GO:0007007,inner mitochondrial membrane organization,19,-1.71862619673227,0.0370238339799437,mitochondrial / respiration
+baseline,GO:0033617,mitochondrial cytochrome c oxidase assembly,11,-1.66190018448482,0.0638796191414665,mitochondrial / respiration
+baseline,GO:0006122,"mitochondrial electron transport, ubiquinol to cytochrome c",10,-1.5712387261289,0.0976464063552266,mitochondrial / respiration
+baseline,GO:0007006,mitochondrial membrane organization,29,-1.49806830418653,0.135281332483146,mitochondrial / respiration
+baseline,GO:0030150,protein import into mitochondrial matrix,17,-1.33026203127821,0.30662972779707,mitochondrial / respiration
+baseline,GO:0006839,mitochondrial transport,67,-1.1587386285647,0.473015873015873,mitochondrial / respiration
+baseline,GO:1990542,mitochondrial transmembrane transport,59,-1.09130644652335,0.579653159340659,mitochondrial / respiration
+baseline,GO:0000266,mitochondrial fission,11,-1.01015417476816,0.753195599227345,mitochondrial / respiration
+baseline,GO:0034514,mitochondrial unfolded protein response,23,-0.974438940705503,0.787429462429462,mitochondrial / respiration
+baseline,GO:0170036,import into the mitochondrion,31,0.961742807843999,0.800413396860987,mitochondrial / respiration
+baseline,GO:0010821,regulation of mitochondrion organization,16,-0.959343169581383,0.808404781774402,mitochondrial / respiration
+baseline,GO:0051646,mitochondrion localization,10,-0.906841038460811,0.874171631279406,mitochondrial / respiration
+baseline,GO:0008637,apoptotic mitochondrial changes,13,-0.782848371235995,1,mitochondrial / respiration
+baseline,GO:0000959,mitochondrial RNA metabolic process,16,-0.598481724226872,1,mitochondrial / respiration
+baseline,GO:0000422,autophagy of mitochondrion,33,-0.584145257802328,1,mitochondrial / respiration
+heat_N2,GO:0009060,aerobic respiration,74,2.44775527001812,4.6024411797962e-09,mitochondrial / respiration
+heat_N2,GO:0019646,aerobic electron transport chain,43,2.5190188713419,5.92833823110459e-09,mitochondrial / respiration
+heat_N2,GO:0042773,ATP synthesis coupled electron transport,44,2.52467722216971,1.00439260089595e-08,mitochondrial / respiration
+heat_N2,GO:0042775,mitochondrial ATP synthesis coupled electron transport,44,2.52467722216971,1.00439260089595e-08,mitochondrial / respiration
+heat_N2,GO:0022900,electron transport chain,49,2.52526330530688,1.24657458127948e-08,mitochondrial / respiration
+heat_N2,GO:0140053,mitochondrial gene expression,61,2.44617683315388,1.34439657669148e-08,mitochondrial / respiration
+heat_N2,GO:0022904,respiratory electron transport chain,47,2.4894334782396,1.55215746020403e-08,mitochondrial / respiration
+heat_N2,GO:0006119,oxidative phosphorylation,53,2.50711900172381,3.35204487654674e-08,mitochondrial / respiration
+heat_N2,GO:0032543,mitochondrial translation,49,2.42706248259596,2.24552215163115e-07,mitochondrial / respiration
+heat_N2,GO:0033108,mitochondrial respiratory chain complex assembly,40,2.19811232824003,3.28441323952172e-05,mitochondrial / respiration
+heat_N2,GO:0007005,mitochondrion organization,121,1.97429907277437,3.28441323952172e-05,mitochondrial / respiration
+heat_N2,GO:0006120,"mitochondrial electron transport, NADH to ubiquinone",23,2.25212496052778,4.43980675381605e-05,mitochondrial / respiration
+heat_N2,GO:0000959,mitochondrial RNA metabolic process,16,1.9602250670309,0.00634271700907695,mitochondrial / respiration
+heat_N2,GO:0070585,protein localization to mitochondrion,37,1.86190617692486,0.0066074752661334,mitochondrial / respiration
+heat_N2,GO:0072655,establishment of protein localization to mitochondrion,37,1.86190617692486,0.0066074752661334,mitochondrial / respiration
+heat_N2,GO:0006122,"mitochondrial electron transport, ubiquinol to cytochrome c",10,1.78163135566627,0.0138922350043216,mitochondrial / respiration
+heat_N2,GO:0006626,protein targeting to mitochondrion,33,1.7813415934424,0.014654953512213,mitochondrial / respiration
+heat_N2,GO:0032981,mitochondrial respiratory chain complex I assembly,15,1.84420269221677,0.0191270834306898,mitochondrial / respiration
+heat_N2,GO:0034514,mitochondrial unfolded protein response,23,1.72432212646664,0.0316770390847733,mitochondrial / respiration
+heat_N2,GO:0051646,mitochondrion localization,10,1.69020991636653,0.0335236429924927,mitochondrial / respiration
+heat_N2,GO:0008535,respiratory chain complex IV assembly,12,1.67781028108821,0.0431646168612932,mitochondrial / respiration
+heat_N2,GO:0007007,inner mitochondrial membrane organization,19,1.67196580588221,0.0488444341388373,mitochondrial / respiration
+heat_N2,GO:0090151,establishment of protein localization to mitochondrial membrane,12,1.63478257332378,0.0545403627408186,mitochondrial / respiration
+heat_N2,GO:0033617,mitochondrial cytochrome c oxidase assembly,11,1.62502245967364,0.0635642202949303,mitochondrial / respiration
+heat_N2,GO:0015986,proton motive force-driven ATP synthesis,22,1.47832916959503,0.11401619129823,mitochondrial / respiration
+heat_N2,GO:0170036,import into the mitochondrion,31,1.43058262255919,0.116415152433802,mitochondrial / respiration
+heat_N2,GO:0030150,protein import into mitochondrial matrix,17,1.43822592961858,0.132937711166941,mitochondrial / respiration
+heat_N2,GO:0000422,autophagy of mitochondrion,33,1.33948684489807,0.158822375839584,mitochondrial / respiration
+heat_N2,GO:0006839,mitochondrial transport,67,1.28793613318158,0.176648044692737,mitochondrial / respiration
+heat_N2,GO:1990542,mitochondrial transmembrane transport,59,1.1640034010829,0.309568782487737,mitochondrial / respiration
+heat_N2,GO:0007006,mitochondrial membrane organization,29,1.17197666030143,0.364107883817427,mitochondrial / respiration
+heat_N2,GO:0000266,mitochondrial fission,11,1.17052532062323,0.385412349772068,mitochondrial / respiration
+heat_N2,GO:0008637,apoptotic mitochondrial changes,13,-0.932155821728298,0.661833542641854,mitochondrial / respiration
+heat_N2,GO:0010821,regulation of mitochondrion organization,16,-0.850169276441179,0.749636991384595,mitochondrial / respiration
+heat_sma9,GO:0140053,mitochondrial gene expression,61,2.55742892739344,1.48248507753484e-09,mitochondrial / respiration
+heat_sma9,GO:0006119,oxidative phosphorylation,53,2.51723795650058,1.96131471800933e-09,mitochondrial / respiration
+heat_sma9,GO:0032543,mitochondrial translation,49,2.53223428197838,5.68661942675501e-09,mitochondrial / respiration
+heat_sma9,GO:0009060,aerobic respiration,74,2.47266681829724,8.95320830705596e-09,mitochondrial / respiration
+heat_sma9,GO:0019646,aerobic electron transport chain,43,2.48771832756593,4.44674171424076e-08,mitochondrial / respiration
+heat_sma9,GO:0042773,ATP synthesis coupled electron transport,44,2.47009690305021,6.55333336835343e-08,mitochondrial / respiration
+heat_sma9,GO:0042775,mitochondrial ATP synthesis coupled electron transport,44,2.47009690305021,6.55333336835343e-08,mitochondrial / respiration
+heat_sma9,GO:0022904,respiratory electron transport chain,47,2.44102113200302,1.35158557488037e-07,mitochondrial / respiration
+heat_sma9,GO:0022900,electron transport chain,49,2.4230668807934,1.39261394043851e-07,mitochondrial / respiration
+heat_sma9,GO:0007005,mitochondrion organization,121,2.18931051352601,3.48550128887112e-07,mitochondrial / respiration
+heat_sma9,GO:0006120,"mitochondrial electron transport, NADH to ubiquinone",23,2.18618924657108,5.53373626979177e-05,mitochondrial / respiration
+heat_sma9,GO:0033108,mitochondrial respiratory chain complex assembly,40,2.1846663436345,0.000131013937446035,mitochondrial / respiration
+heat_sma9,GO:0070585,protein localization to mitochondrion,37,2.06318408015378,0.000321734686613749,mitochondrial / respiration
+heat_sma9,GO:0072655,establishment of protein localization to mitochondrion,37,2.06318408015378,0.000321734686613749,mitochondrial / respiration
+heat_sma9,GO:0006626,protein targeting to mitochondrion,33,1.91291990316725,0.00261596603327858,mitochondrial / respiration
+heat_sma9,GO:0032981,mitochondrial respiratory chain complex I assembly,15,1.81037559175985,0.014236954435943,mitochondrial / respiration
+heat_sma9,GO:0007007,inner mitochondrial membrane organization,19,1.81112287212173,0.0148803938911109,mitochondrial / respiration
+heat_sma9,GO:0000959,mitochondrial RNA metabolic process,16,1.82670334178806,0.0178525877271872,mitochondrial / respiration
+heat_sma9,GO:0170036,import into the mitochondrion,31,1.5804804410169,0.0314458091451271,mitochondrial / respiration
+heat_sma9,GO:0030150,protein import into mitochondrial matrix,17,1.70932501051239,0.034753643804581,mitochondrial / respiration
+heat_sma9,GO:0006122,"mitochondrial electron transport, ubiquinol to cytochrome c",10,1.70063689496822,0.0395701242704925,mitochondrial / respiration
+heat_sma9,GO:0015986,proton motive force-driven ATP synthesis,22,1.65285606985213,0.0415822602924589,mitochondrial / respiration
+heat_sma9,GO:0090151,establishment of protein localization to mitochondrial membrane,12,1.69309752604152,0.0442620010033052,mitochondrial / respiration
+heat_sma9,GO:0006839,mitochondrial transport,67,1.48709622077877,0.0497577495728881,mitochondrial / respiration
+heat_sma9,GO:0051646,mitochondrion localization,10,1.67072627151625,0.0497949441023403,mitochondrial / respiration
+heat_sma9,GO:0034514,mitochondrial unfolded protein response,23,1.55197638915667,0.0497949441023403,mitochondrial / respiration
+heat_sma9,GO:0007006,mitochondrial membrane organization,29,1.4927756669225,0.0639713995731545,mitochondrial / respiration
+heat_sma9,GO:1990542,mitochondrial transmembrane transport,59,1.40494301015703,0.0639713995731545,mitochondrial / respiration
+heat_sma9,GO:0008535,respiratory chain complex IV assembly,12,1.60170000982251,0.0741737373646403,mitochondrial / respiration
+heat_sma9,GO:0033617,mitochondrial cytochrome c oxidase assembly,11,1.60428599803495,0.0768090609047306,mitochondrial / respiration
+heat_sma9,GO:0000422,autophagy of mitochondrion,33,1.36079354262343,0.164897241455105,mitochondrial / respiration
+heat_sma9,GO:0000266,mitochondrial fission,11,1.06988404830929,0.511986387067714,mitochondrial / respiration
+heat_sma9,GO:0008637,apoptotic mitochondrial changes,13,0.768504096384351,0.822311046511628,mitochondrial / respiration
+heat_sma9,GO:0010821,regulation of mitochondrion organization,16,0.6978902168435,0.911973460509843,mitochondrial / respiration
+interaction,GO:0032543,mitochondrial translation,49,1.97763063040015,0.00543754656100226,mitochondrial / respiration
+interaction,GO:0007006,mitochondrial membrane organization,29,1.91010784860038,0.0106536710669087,mitochondrial / respiration
+interaction,GO:0140053,mitochondrial gene expression,61,1.8570074843243,0.0106757396679652,mitochondrial / respiration
+interaction,GO:0008637,apoptotic mitochondrial changes,13,1.94825157672416,0.0128274698351248,mitochondrial / respiration
+interaction,GO:0007005,mitochondrion organization,121,1.59289376948631,0.0148466012047935,mitochondrial / respiration
+interaction,GO:0010821,regulation of mitochondrion organization,16,1.92073676118216,0.0171676484316977,mitochondrial / respiration
+interaction,GO:0030150,protein import into mitochondrial matrix,17,1.53083423131794,0.131139339081401,mitochondrial / respiration
+interaction,GO:0000266,mitochondrial fission,11,-1.55720393271073,0.136665823901557,mitochondrial / respiration
+interaction,GO:0070585,protein localization to mitochondrion,37,1.41999382360792,0.170037429385804,mitochondrial / respiration
+interaction,GO:0072655,establishment of protein localization to mitochondrion,37,1.41999382360792,0.170037429385804,mitochondrial / respiration
+interaction,GO:0006119,oxidative phosphorylation,53,1.39680508902084,0.170037429385804,mitochondrial / respiration
+interaction,GO:0033108,mitochondrial respiratory chain complex assembly,40,1.45758757669696,0.180912153498937,mitochondrial / respiration
+interaction,GO:0006626,protein targeting to mitochondrion,33,1.46916490601993,0.189265231428946,mitochondrial / respiration
+interaction,GO:0006839,mitochondrial transport,67,1.30377046688472,0.211447972225662,mitochondrial / respiration
+interaction,GO:1990542,mitochondrial transmembrane transport,59,1.28518579075982,0.250281012633171,mitochondrial / respiration
+interaction,GO:0007007,inner mitochondrial membrane organization,19,1.41329741586893,0.258050519719123,mitochondrial / respiration
+interaction,GO:0019646,aerobic electron transport chain,43,1.27490816733058,0.32556836518808,mitochondrial / respiration
+interaction,GO:0009060,aerobic respiration,74,1.21828515051548,0.36127665209906,mitochondrial / respiration
+interaction,GO:0022900,electron transport chain,49,1.2419759766848,0.373723279566892,mitochondrial / respiration
+interaction,GO:0033617,mitochondrial cytochrome c oxidase assembly,11,1.32394205873939,0.407810894141829,mitochondrial / respiration
+interaction,GO:0022904,respiratory electron transport chain,47,1.19303919090036,0.434451506420929,mitochondrial / respiration
+interaction,GO:0042773,ATP synthesis coupled electron transport,44,1.16348151278841,0.452454666076957,mitochondrial / respiration
+interaction,GO:0042775,mitochondrial ATP synthesis coupled electron transport,44,1.16348151278841,0.452454666076957,mitochondrial / respiration
+interaction,GO:0008535,respiratory chain complex IV assembly,12,1.18861106071257,0.532031314835818,mitochondrial / respiration
+interaction,GO:0015986,proton motive force-driven ATP synthesis,22,1.12396593465107,0.559180270800125,mitochondrial / respiration
+interaction,GO:0034514,mitochondrial unfolded protein response,23,-1.05962911823137,0.669721767594108,mitochondrial / respiration
+interaction,GO:0006122,"mitochondrial electron transport, ubiquinol to cytochrome c",10,0.991131682974967,0.718764385221078,mitochondrial / respiration
+interaction,GO:0051646,mitochondrion localization,10,-0.996262336588421,0.741735589447859,mitochondrial / respiration
+interaction,GO:0000422,autophagy of mitochondrion,33,0.981451344379001,0.759052023121387,mitochondrial / respiration
+interaction,GO:0170036,import into the mitochondrion,31,0.89455846629157,0.824492449540471,mitochondrial / respiration
+interaction,GO:0032981,mitochondrial respiratory chain complex I assembly,15,0.847358807250559,0.863598253946888,mitochondrial / respiration
+interaction,GO:0006120,"mitochondrial electron transport, NADH to ubiquinone",23,0.843150689730738,0.879947622165347,mitochondrial / respiration
+interaction,GO:0000959,mitochondrial RNA metabolic process,16,-0.62783460246274,0.992029406891712,mitochondrial / respiration
+interaction,GO:0090151,establishment of protein localization to mitochondrial membrane,12,0.588493915902758,1,mitochondrial / respiration
+at_heat,GO:0010038,response to metal ion,69,-1.9060593780607,0.000395709103438842,oxidative / xenobiotic stress
+at_heat,GO:0009410,response to xenobiotic stimulus,60,-1.89890523611383,0.000774808846260893,oxidative / xenobiotic stress
+at_heat,GO:0006979,response to oxidative stress,135,-1.66250964115106,0.00280059674203523,oxidative / xenobiotic stress
+at_heat,GO:0097501,stress response to metal ion,25,-1.83002964400199,0.0033411579051421,oxidative / xenobiotic stress
+at_heat,GO:0006805,xenobiotic metabolic process,42,-1.80038689836128,0.00483706608041095,oxidative / xenobiotic stress
+at_heat,GO:0071466,cellular response to xenobiotic stimulus,42,-1.80038689836128,0.00483706608041095,oxidative / xenobiotic stress
+at_heat,GO:0046686,response to cadmium ion,20,-1.78653464742457,0.00625620180753521,oxidative / xenobiotic stress
+at_heat,GO:1990748,cellular detoxification,52,-1.65711829724485,0.0118282522310295,oxidative / xenobiotic stress
+at_heat,GO:0098754,detoxification,54,-1.67614542953077,0.012401778796409,oxidative / xenobiotic stress
+at_heat,GO:1990170,stress response to cadmium ion,12,-1.71784731411077,0.0208780806861014,oxidative / xenobiotic stress
+at_heat,GO:0098869,cellular oxidant detoxification,45,-1.56410784884585,0.0703951022156197,oxidative / xenobiotic stress
+at_heat,GO:0034599,cellular response to oxidative stress,20,-1.42004762936613,0.238105817754785,oxidative / xenobiotic stress
+at_heat,GO:0071248,cellular response to metal ion,24,-1.19775086655237,0.449094567404427,oxidative / xenobiotic stress
+at_heat,GO:1902884,positive regulation of response to oxidative stress,29,-1.08497953151954,0.576513959659051,oxidative / xenobiotic stress
+at_heat,GO:1902882,regulation of response to oxidative stress,39,-1.04648796162627,0.65689891103622,oxidative / xenobiotic stress
+baseline,GO:0009410,response to xenobiotic stimulus,60,-1.8534692216198,0.00180926934696183,oxidative / xenobiotic stress
+baseline,GO:0010038,response to metal ion,69,-1.77075287335511,0.00392764451956841,oxidative / xenobiotic stress
+baseline,GO:0098754,detoxification,54,-1.74352794339382,0.00843543000658244,oxidative / xenobiotic stress
+baseline,GO:0006805,xenobiotic metabolic process,42,-1.79064739676189,0.00976949601327496,oxidative / xenobiotic stress
+baseline,GO:0071466,cellular response to xenobiotic stimulus,42,-1.79064739676189,0.00976949601327496,oxidative / xenobiotic stress
+baseline,GO:0097501,stress response to metal ion,25,-1.798956490515,0.012718995895754,oxidative / xenobiotic stress
+baseline,GO:1990748,cellular detoxification,52,-1.71420101164551,0.0134058386822305,oxidative / xenobiotic stress
+baseline,GO:1990170,stress response to cadmium ion,12,-1.72755384756166,0.0228802583091282,oxidative / xenobiotic stress
+baseline,GO:0006979,response to oxidative stress,135,-1.52389015004634,0.0233374014574079,oxidative / xenobiotic stress
+baseline,GO:0046686,response to cadmium ion,20,-1.67812898767199,0.0454697561453289,oxidative / xenobiotic stress
+baseline,GO:0098869,cellular oxidant detoxification,45,-1.58625365370085,0.050970689195098,oxidative / xenobiotic stress
+baseline,GO:0071248,cellular response to metal ion,24,-1.23050137319198,0.411013739529483,oxidative / xenobiotic stress
+baseline,GO:1902882,regulation of response to oxidative stress,39,-1.17917570450111,0.471703395329076,oxidative / xenobiotic stress
+baseline,GO:0034599,cellular response to oxidative stress,20,-1.16051206538842,0.513330206717414,oxidative / xenobiotic stress
+baseline,GO:1902884,positive regulation of response to oxidative stress,29,-0.987823063288517,0.773263575820663,oxidative / xenobiotic stress
+heat_N2,GO:0009410,response to xenobiotic stimulus,60,-1.8649719193042,0.000492734697657342,oxidative / xenobiotic stress
+heat_N2,GO:0006805,xenobiotic metabolic process,42,-1.89716098340255,0.0018015442190338,oxidative / xenobiotic stress
+heat_N2,GO:0071466,cellular response to xenobiotic stimulus,42,-1.89716098340255,0.0018015442190338,oxidative / xenobiotic stress
+heat_N2,GO:0034599,cellular response to oxidative stress,20,1.62998060267496,0.0468834867263469,oxidative / xenobiotic stress
+heat_N2,GO:0006979,response to oxidative stress,135,1.27902046044811,0.133384675658445,oxidative / xenobiotic stress
+heat_N2,GO:0098754,detoxification,54,1.24988493521208,0.195888173320411,oxidative / xenobiotic stress
+heat_N2,GO:1990748,cellular detoxification,52,1.23231330127627,0.223199724869368,oxidative / xenobiotic stress
+heat_N2,GO:0010038,response to metal ion,69,-1.12180001910331,0.370783573994804,oxidative / xenobiotic stress
+heat_N2,GO:0098869,cellular oxidant detoxification,45,1.06682778758425,0.46090734560231,oxidative / xenobiotic stress
+heat_N2,GO:1902884,positive regulation of response to oxidative stress,29,-1.00284668226692,0.595131659522351,oxidative / xenobiotic stress
+heat_N2,GO:0097501,stress response to metal ion,25,-0.903589214319397,0.698387391531758,oxidative / xenobiotic stress
+heat_N2,GO:0071248,cellular response to metal ion,24,-0.842870132578129,0.778166679515843,oxidative / xenobiotic stress
+heat_N2,GO:1902882,regulation of response to oxidative stress,39,-0.826646394935587,0.830717731115183,oxidative / xenobiotic stress
+heat_N2,GO:1990170,stress response to cadmium ion,12,-0.706392412688957,0.874069380643117,oxidative / xenobiotic stress
+heat_N2,GO:0046686,response to cadmium ion,20,-0.628805663676928,0.972686471222939,oxidative / xenobiotic stress
+heat_sma9,GO:0006805,xenobiotic metabolic process,42,-1.96959758021605,0.000227058473253146,oxidative / xenobiotic stress
+heat_sma9,GO:0071466,cellular response to xenobiotic stimulus,42,-1.96959758021605,0.000227058473253146,oxidative / xenobiotic stress
+heat_sma9,GO:0009410,response to xenobiotic stimulus,60,-1.84806467932718,0.00106356043770024,oxidative / xenobiotic stress
+heat_sma9,GO:0010038,response to metal ion,69,-1.33163617681435,0.139788774178237,oxidative / xenobiotic stress
+heat_sma9,GO:0097501,stress response to metal ion,25,-1.28701665495902,0.237874194770747,oxidative / xenobiotic stress
+heat_sma9,GO:0034599,cellular response to oxidative stress,20,1.26436503063086,0.264734424532574,oxidative / xenobiotic stress
+heat_sma9,GO:1990170,stress response to cadmium ion,12,-1.15713631933701,0.439517525297218,oxidative / xenobiotic stress
+heat_sma9,GO:0098754,detoxification,54,1.06312112339371,0.462270058708415,oxidative / xenobiotic stress
+heat_sma9,GO:1990748,cellular detoxification,52,1.06030862280989,0.470779393179911,oxidative / xenobiotic stress
+heat_sma9,GO:0046686,response to cadmium ion,20,-1.07183976986513,0.484705243805187,oxidative / xenobiotic stress
+heat_sma9,GO:1902884,positive regulation of response to oxidative stress,29,-1.04150696950404,0.537544918299546,oxidative / xenobiotic stress
+heat_sma9,GO:0071248,cellular response to metal ion,24,-1.00159205928754,0.567771659180612,oxidative / xenobiotic stress
+heat_sma9,GO:0006979,response to oxidative stress,135,0.985631674880506,0.600646599777034,oxidative / xenobiotic stress
+heat_sma9,GO:0098869,cellular oxidant detoxification,45,0.946366888714233,0.654782423599183,oxidative / xenobiotic stress
+heat_sma9,GO:1902882,regulation of response to oxidative stress,39,-0.782619271433846,0.867575909242576,oxidative / xenobiotic stress
+interaction,GO:0010038,response to metal ion,69,-1.55754813880049,0.0372594348441505,oxidative / xenobiotic stress
+interaction,GO:0034599,cellular response to oxidative stress,20,-1.62893919022591,0.0817404606471128,oxidative / xenobiotic stress
+interaction,GO:0046686,response to cadmium ion,20,-1.61511945039262,0.0876953753135472,oxidative / xenobiotic stress
+interaction,GO:0009410,response to xenobiotic stimulus,60,-1.34765254684637,0.210875659630607,oxidative / xenobiotic stress
+interaction,GO:0097501,stress response to metal ion,25,-1.4165631063909,0.252106349737752,oxidative / xenobiotic stress
+interaction,GO:0071248,cellular response to metal ion,24,-1.39071318420154,0.29918455821635,oxidative / xenobiotic stress
+interaction,GO:1990170,stress response to cadmium ion,12,-1.35553359491388,0.32556836518808,oxidative / xenobiotic stress
+interaction,GO:0006979,response to oxidative stress,135,-1.19576884688077,0.384050087697875,oxidative / xenobiotic stress
+interaction,GO:0006805,xenobiotic metabolic process,42,-1.11258953675965,0.599192102021066,oxidative / xenobiotic stress
+interaction,GO:0071466,cellular response to xenobiotic stimulus,42,-1.11258953675965,0.599192102021066,oxidative / xenobiotic stress
+interaction,GO:0098754,detoxification,54,-1.07950866309673,0.627190111934024,oxidative / xenobiotic stress
+interaction,GO:1990748,cellular detoxification,52,-1.0616416561524,0.646730419916658,oxidative / xenobiotic stress
+interaction,GO:0098869,cellular oxidant detoxification,45,-0.925623059599791,0.822221451579014,oxidative / xenobiotic stress
+interaction,GO:1902884,positive regulation of response to oxidative stress,29,-0.905204913041843,0.824492449540471,oxidative / xenobiotic stress
+interaction,GO:1902882,regulation of response to oxidative stress,39,-0.76598205070134,0.949344202864871,oxidative / xenobiotic stress
+at_heat,GO:0006986,response to unfolded protein,205,-1.61806624096566,0.00136287747736836,protein folding / chaperone / UPR
+at_heat,GO:0030968,endoplasmic reticulum unfolded protein response,177,-1.62181752686359,0.0016279357653834,protein folding / chaperone / UPR
+at_heat,GO:0034620,cellular response to unfolded protein,201,-1.61580122245737,0.00202993697562403,protein folding / chaperone / UPR
+at_heat,GO:0034976,response to endoplasmic reticulum stress,232,-1.57430618069098,0.00264528012914919,protein folding / chaperone / UPR
+at_heat,GO:0036498,IRE1-mediated unfolded protein response,118,-1.62561712509163,0.00503489932863535,protein folding / chaperone / UPR
+at_heat,GO:0006457,protein folding,130,-1.4445213593975,0.0503652229850819,protein folding / chaperone / UPR
+at_heat,GO:1901800,positive regulation of proteasomal protein catabolic process,39,1.4759579013417,0.113237072529511,protein folding / chaperone / UPR
+at_heat,GO:0032436,positive regulation of proteasomal ubiquitin-dependent protein catabolic process,27,1.38523655938269,0.243243243243243,protein folding / chaperone / UPR
+at_heat,GO:1905897,regulation of response to endoplasmic reticulum stress,17,-1.37352211735052,0.270811506124047,protein folding / chaperone / UPR
+at_heat,GO:0036499,PERK-mediated unfolded protein response,24,-1.25067397520949,0.387983930172645,protein folding / chaperone / UPR
+at_heat,GO:2000060,positive regulation of ubiquitin-dependent protein catabolic process,28,1.23214553752459,0.398311306901615,protein folding / chaperone / UPR
+at_heat,GO:0006511,ubiquitin-dependent protein catabolic process,237,1.074085597058,0.438708437155722,protein folding / chaperone / UPR
+at_heat,GO:0051084,'de novo' post-translational protein folding,16,-1.22259620202295,0.449094567404427,protein folding / chaperone / UPR
+at_heat,GO:0051085,chaperone cofactor-dependent protein refolding,16,-1.22259620202295,0.449094567404427,protein folding / chaperone / UPR
+at_heat,GO:0006458,'de novo' protein folding,18,-1.20507736318451,0.477433247001689,protein folding / chaperone / UPR
+at_heat,GO:0061136,regulation of proteasomal protein catabolic process,46,1.13555422055208,0.480981996726678,protein folding / chaperone / UPR
+at_heat,GO:0061077,chaperone-mediated protein folding,21,-1.15803932976733,0.505365686944634,protein folding / chaperone / UPR
+at_heat,GO:0032434,regulation of proteasomal ubiquitin-dependent protein catabolic process,30,1.10125351173787,0.541334285827678,protein folding / chaperone / UPR
+at_heat,GO:2000058,regulation of ubiquitin-dependent protein catabolic process,31,1.01076233982033,0.670984272589573,protein folding / chaperone / UPR
+at_heat,GO:0043161,proteasome-mediated ubiquitin-dependent protein catabolic process,157,1.00356585590989,0.745445712897741,protein folding / chaperone / UPR
+at_heat,GO:0034514,mitochondrial unfolded protein response,23,-0.989635266736921,0.745599218872919,protein folding / chaperone / UPR
+at_heat,GO:0010498,proteasomal protein catabolic process,208,0.799872535497831,1,protein folding / chaperone / UPR
+at_heat,GO:0031146,SCF-dependent proteasomal ubiquitin-dependent protein catabolic process,30,0.673350403572932,1,protein folding / chaperone / UPR
+baseline,GO:0030968,endoplasmic reticulum unfolded protein response,177,-1.57126897840203,0.00870448114690349,protein folding / chaperone / UPR
+baseline,GO:0034976,response to endoplasmic reticulum stress,232,-1.50636600345921,0.00954611876005726,protein folding / chaperone / UPR
+baseline,GO:0034620,cellular response to unfolded protein,201,-1.51568049567405,0.0106675918821004,protein folding / chaperone / UPR
+baseline,GO:0006511,ubiquitin-dependent protein catabolic process,237,1.39231913864215,0.0158643851530946,protein folding / chaperone / UPR
+baseline,GO:0006986,response to unfolded protein,205,-1.51193353851646,0.0163179078286679,protein folding / chaperone / UPR
+baseline,GO:0036498,IRE1-mediated unfolded protein response,118,-1.55868602835015,0.0222999082188819,protein folding / chaperone / UPR
+baseline,GO:1901800,positive regulation of proteasomal protein catabolic process,39,1.69572369461842,0.0261929438523188,protein folding / chaperone / UPR
+baseline,GO:0032436,positive regulation of proteasomal ubiquitin-dependent protein catabolic process,27,1.61189888823695,0.0529091750254981,protein folding / chaperone / UPR
+baseline,GO:0043161,proteasome-mediated ubiquitin-dependent protein catabolic process,157,1.32347491450364,0.0709921762142009,protein folding / chaperone / UPR
+baseline,GO:2000060,positive regulation of ubiquitin-dependent protein catabolic process,28,1.44838644431706,0.175240248728095,protein folding / chaperone / UPR
+baseline,GO:0006457,protein folding,130,-1.30348697986757,0.185585117567751,protein folding / chaperone / UPR
+baseline,GO:1905897,regulation of response to endoplasmic reticulum stress,17,-1.42675235997592,0.213995913601868,protein folding / chaperone / UPR
+baseline,GO:0036499,PERK-mediated unfolded protein response,24,-1.27126685419213,0.370523700290923,protein folding / chaperone / UPR
+baseline,GO:0061136,regulation of proteasomal protein catabolic process,46,1.20039052826228,0.382875894988067,protein folding / chaperone / UPR
+baseline,GO:0010498,proteasomal protein catabolic process,208,1.11882378360503,0.411457136290508,protein folding / chaperone / UPR
+baseline,GO:0032434,regulation of proteasomal ubiquitin-dependent protein catabolic process,30,1.19173062221779,0.443180895134433,protein folding / chaperone / UPR
+baseline,GO:2000058,regulation of ubiquitin-dependent protein catabolic process,31,1.0769193219688,0.604269801980198,protein folding / chaperone / UPR
+baseline,GO:0034514,mitochondrial unfolded protein response,23,-0.974438940705503,0.787429462429462,protein folding / chaperone / UPR
+baseline,GO:0051084,'de novo' post-translational protein folding,16,-0.973226484855193,0.788666213175658,protein folding / chaperone / UPR
+baseline,GO:0051085,chaperone cofactor-dependent protein refolding,16,-0.973226484855193,0.788666213175658,protein folding / chaperone / UPR
+baseline,GO:0006458,'de novo' protein folding,18,-0.946428866581867,0.823482660063888,protein folding / chaperone / UPR
+baseline,GO:0061077,chaperone-mediated protein folding,21,-0.907550178612428,0.859648725554574,protein folding / chaperone / UPR
+baseline,GO:0031146,SCF-dependent proteasomal ubiquitin-dependent protein catabolic process,30,0.726990698424093,1,protein folding / chaperone / UPR
+heat_N2,GO:0006457,protein folding,130,2.59300991936586,2.0298590947475e-14,protein folding / chaperone / UPR
+heat_N2,GO:0061077,chaperone-mediated protein folding,21,2.3154201013552,4.79710965498886e-06,protein folding / chaperone / UPR
+heat_N2,GO:0051084,'de novo' post-translational protein folding,16,2.23701027867113,9.71940677061651e-05,protein folding / chaperone / UPR
+heat_N2,GO:0051085,chaperone cofactor-dependent protein refolding,16,2.23701027867113,9.71940677061651e-05,protein folding / chaperone / UPR
+heat_N2,GO:0006458,'de novo' protein folding,18,2.1849896736263,0.000125850053191189,protein folding / chaperone / UPR
+heat_N2,GO:0006511,ubiquitin-dependent protein catabolic process,237,1.58491403798326,0.00102948782154625,protein folding / chaperone / UPR
+heat_N2,GO:0010498,proteasomal protein catabolic process,208,1.56845545099865,0.00336847084574955,protein folding / chaperone / UPR
+heat_N2,GO:0043161,proteasome-mediated ubiquitin-dependent protein catabolic process,157,1.60766892303627,0.00749456936892409,protein folding / chaperone / UPR
+heat_N2,GO:0034514,mitochondrial unfolded protein response,23,1.72432212646664,0.0316770390847733,protein folding / chaperone / UPR
+heat_N2,GO:0061136,regulation of proteasomal protein catabolic process,46,1.45672232561832,0.0982807689909118,protein folding / chaperone / UPR
+heat_N2,GO:0034620,cellular response to unfolded protein,201,1.25415927089512,0.11393575485617,protein folding / chaperone / UPR
+heat_N2,GO:0006986,response to unfolded protein,205,1.2357275632326,0.12935351062646,protein folding / chaperone / UPR
+heat_N2,GO:0036498,IRE1-mediated unfolded protein response,118,1.18121901979955,0.237584989068544,protein folding / chaperone / UPR
+heat_N2,GO:0030968,endoplasmic reticulum unfolded protein response,177,1.10706614023447,0.298773364485981,protein folding / chaperone / UPR
+heat_N2,GO:0032434,regulation of proteasomal ubiquitin-dependent protein catabolic process,30,1.18621448423196,0.325652420574887,protein folding / chaperone / UPR
+heat_N2,GO:2000058,regulation of ubiquitin-dependent protein catabolic process,31,1.1720004858446,0.348289901124934,protein folding / chaperone / UPR
+heat_N2,GO:1901800,positive regulation of proteasomal protein catabolic process,39,1.15515589884075,0.350938937311006,protein folding / chaperone / UPR
+heat_N2,GO:0034976,response to endoplasmic reticulum stress,232,1.06156693477651,0.404008667388949,protein folding / chaperone / UPR
+heat_N2,GO:0032436,positive regulation of proteasomal ubiquitin-dependent protein catabolic process,27,0.989845204679953,0.587266090890397,protein folding / chaperone / UPR
+heat_N2,GO:0036499,PERK-mediated unfolded protein response,24,-1.00373959849962,0.588452756333587,protein folding / chaperone / UPR
+heat_N2,GO:2000060,positive regulation of ubiquitin-dependent protein catabolic process,28,0.966936555616482,0.616195816735144,protein folding / chaperone / UPR
+heat_N2,GO:0031146,SCF-dependent proteasomal ubiquitin-dependent protein catabolic process,30,0.911256243095442,0.688742937853107,protein folding / chaperone / UPR
+heat_N2,GO:1905897,regulation of response to endoplasmic reticulum stress,17,-0.845900973758335,0.749933428222048,protein folding / chaperone / UPR
+heat_sma9,GO:0006457,protein folding,130,2.57011658912554,2.58015747479108e-13,protein folding / chaperone / UPR
+heat_sma9,GO:0061077,chaperone-mediated protein folding,21,2.2869703949962,1.13093832037985e-05,protein folding / chaperone / UPR
+heat_sma9,GO:0006458,'de novo' protein folding,18,2.16982048767004,0.000251208341316799,protein folding / chaperone / UPR
+heat_sma9,GO:0051084,'de novo' post-translational protein folding,16,2.14661672285467,0.000251625040521794,protein folding / chaperone / UPR
+heat_sma9,GO:0051085,chaperone cofactor-dependent protein refolding,16,2.14661672285467,0.000251625040521794,protein folding / chaperone / UPR
+heat_sma9,GO:0006511,ubiquitin-dependent protein catabolic process,237,1.35355463508874,0.0290466282536269,protein folding / chaperone / UPR
+heat_sma9,GO:0034514,mitochondrial unfolded protein response,23,1.55197638915667,0.0497949441023403,protein folding / chaperone / UPR
+heat_sma9,GO:0010498,proteasomal protein catabolic process,208,1.31954856609416,0.0578559746334625,protein folding / chaperone / UPR
+heat_sma9,GO:0043161,proteasome-mediated ubiquitin-dependent protein catabolic process,157,1.33583865044408,0.0636599958299529,protein folding / chaperone / UPR
+heat_sma9,GO:0061136,regulation of proteasomal protein catabolic process,46,1.32169626878905,0.141787941787942,protein folding / chaperone / UPR
+heat_sma9,GO:0034620,cellular response to unfolded protein,201,1.08966580899406,0.324588018323517,protein folding / chaperone / UPR
+heat_sma9,GO:0006986,response to unfolded protein,205,1.08329050928013,0.361124811292176,protein folding / chaperone / UPR
+heat_sma9,GO:0030968,endoplasmic reticulum unfolded protein response,177,-1.06661735582357,0.424769741808848,protein folding / chaperone / UPR
+heat_sma9,GO:0036499,PERK-mediated unfolded protein response,24,-1.10183566259344,0.4522410341276,protein folding / chaperone / UPR
+heat_sma9,GO:1905897,regulation of response to endoplasmic reticulum stress,17,-1.09433360736718,0.475014293882218,protein folding / chaperone / UPR
+heat_sma9,GO:0034976,response to endoplasmic reticulum stress,232,-1.0214321343479,0.526301667256162,protein folding / chaperone / UPR
+heat_sma9,GO:0036498,IRE1-mediated unfolded protein response,118,-1.01894161585844,0.528687306321097,protein folding / chaperone / UPR
+heat_sma9,GO:0032434,regulation of proteasomal ubiquitin-dependent protein catabolic process,30,1.01142984589893,0.565807667324797,protein folding / chaperone / UPR
+heat_sma9,GO:2000058,regulation of ubiquitin-dependent protein catabolic process,31,0.971755500273725,0.627949907698448,protein folding / chaperone / UPR
+heat_sma9,GO:1901800,positive regulation of proteasomal protein catabolic process,39,0.939693505864139,0.654458216713315,protein folding / chaperone / UPR
+heat_sma9,GO:0032436,positive regulation of proteasomal ubiquitin-dependent protein catabolic process,27,0.823184279063044,0.8003767024051,protein folding / chaperone / UPR
+heat_sma9,GO:0031146,SCF-dependent proteasomal ubiquitin-dependent protein catabolic process,30,-0.802292951643097,0.828236359613237,protein folding / chaperone / UPR
+heat_sma9,GO:2000060,positive regulation of ubiquitin-dependent protein catabolic process,28,0.779385182656752,0.852732759665057,protein folding / chaperone / UPR
+interaction,GO:0034976,response to endoplasmic reticulum stress,232,-1.49694686383157,0.0178503412831115,protein folding / chaperone / UPR
+interaction,GO:0006986,response to unfolded protein,205,-1.47518864238182,0.0247462736765882,protein folding / chaperone / UPR
+interaction,GO:0036498,IRE1-mediated unfolded protein response,118,-1.54408780051456,0.0297011840348413,protein folding / chaperone / UPR
+interaction,GO:0030968,endoplasmic reticulum unfolded protein response,177,-1.46283278643415,0.0352427932267079,protein folding / chaperone / UPR
+interaction,GO:0034620,cellular response to unfolded protein,201,-1.44473513683672,0.04359882102275,protein folding / chaperone / UPR
+interaction,GO:0051084,'de novo' post-translational protein folding,16,-1.31534107733354,0.379901960784314,protein folding / chaperone / UPR
+interaction,GO:0051085,chaperone cofactor-dependent protein refolding,16,-1.31534107733354,0.379901960784314,protein folding / chaperone / UPR
+interaction,GO:0010498,proteasomal protein catabolic process,208,-1.14797679923844,0.444831808247289,protein folding / chaperone / UPR
+interaction,GO:0006511,ubiquitin-dependent protein catabolic process,237,-1.12758747949765,0.449774207490648,protein folding / chaperone / UPR
+interaction,GO:0006458,'de novo' protein folding,18,-1.25616674340011,0.457694849763587,protein folding / chaperone / UPR
+interaction,GO:1905897,regulation of response to endoplasmic reticulum stress,17,-1.24467369690822,0.462731860453341,protein folding / chaperone / UPR
+interaction,GO:0043161,proteasome-mediated ubiquitin-dependent protein catabolic process,157,-1.11057248710329,0.541685294230352,protein folding / chaperone / UPR
+interaction,GO:0006457,protein folding,130,-1.08834405569464,0.589766336031891,protein folding / chaperone / UPR
+interaction,GO:1901800,positive regulation of proteasomal protein catabolic process,39,-1.09068020496815,0.609235070442891,protein folding / chaperone / UPR
+interaction,GO:0061077,chaperone-mediated protein folding,21,-1.113071054828,0.613035319101962,protein folding / chaperone / UPR
+interaction,GO:0034514,mitochondrial unfolded protein response,23,-1.05962911823137,0.669721767594108,protein folding / chaperone / UPR
+interaction,GO:2000060,positive regulation of ubiquitin-dependent protein catabolic process,28,-1.05419811263722,0.675805119735756,protein folding / chaperone / UPR
+interaction,GO:0032436,positive regulation of proteasomal ubiquitin-dependent protein catabolic process,27,-1.01361504407839,0.722630997958377,protein folding / chaperone / UPR
+interaction,GO:0061136,regulation of proteasomal protein catabolic process,46,-0.979662249940164,0.746695862985845,protein folding / chaperone / UPR
+interaction,GO:0031146,SCF-dependent proteasomal ubiquitin-dependent protein catabolic process,30,-0.968690802432315,0.771552528969191,protein folding / chaperone / UPR
+interaction,GO:0036499,PERK-mediated unfolded protein response,24,-0.901009986292997,0.822221451579014,protein folding / chaperone / UPR
+interaction,GO:2000058,regulation of ubiquitin-dependent protein catabolic process,31,-0.896784589926632,0.837442201537616,protein folding / chaperone / UPR
+interaction,GO:0032434,regulation of proteasomal ubiquitin-dependent protein catabolic process,30,-0.850656701263607,0.867137441933467,protein folding / chaperone / UPR

@@ -647,6 +647,40 @@ get_colpch_set <- function(
   list(colorset = colorset, pchset = pchset)
 }
 
+# p_binom_test ----
+# Likelihood-ratio-type test of a nested pair of binomial-count models (cbind(alive, dead) ~ ...).
+#  "quasi_floor": quasibinomial F test. Extra-binomial (plate-to-plate) variation is estimated from the
+#                 residual scatter among plates (dispersion phi) and standard errors are scaled by sqrt(phi).
+#                 phi is floored at 1, so estimated under-dispersion (often an artifact of few plates) is
+#                 never used to make a comparison more significant than the binomial model would.
+#  "firth":       Firth bias-reduced logistic regression, binomial chi-square (animals treated as independent).
+#  "glm":          ordinary binomial GLM chi-square.
+p_binom_test <- function(form_full, form_null, data, method = c("quasi_floor", "firth", "glm"), firth = TRUE) {
+  method <- match.arg(method)
+  if (method == "quasi_floor") {
+    fit_full <- stats::glm(form_full, family = stats::quasibinomial, data = data)
+    fit_null <- stats::glm(form_null, family = stats::quasibinomial, data = data)
+    df  <- fit_null$df.residual - fit_full$df.residual
+    dev <- fit_null$deviance    - fit_full$deviance
+    if (!(is.finite(df) && df > 0 && is.finite(dev))) return(NA_real_)
+    if (fit_full$df.residual > 0) {
+      phi <- max(1, summary(fit_full)$dispersion)
+      return(stats::pf(dev / df / phi, df, fit_full$df.residual, lower.tail = FALSE))
+    }
+    return(stats::pchisq(dev, df, lower.tail = FALSE))   # no residual df to estimate dispersion
+  }
+  if (method == "firth" && isTRUE(firth) && requireNamespace("brglm", quietly = TRUE)) {
+    fit_full <- brglm::brglm(form_full, family = binomial, data = data)
+    fit_null <- brglm::brglm(form_null, family = binomial, data = data)
+  } else {
+    fit_full <- stats::glm(form_full, family = binomial, data = data)
+    fit_null <- stats::glm(form_null, family = binomial, data = data)
+  }
+  df  <- fit_null$df.residual - fit_full$df.residual
+  chi <- fit_null$deviance    - fit_full$deviance
+  if (is.finite(df) && df > 0 && is.finite(chi)) stats::pchisq(chi, df, lower.tail = FALSE) else NA_real_
+}
+
 # plot_thermo ----
 plot_thermo <- function(
     dt,
@@ -661,7 +695,8 @@ plot_thermo <- function(
     hours = NULL,
     culture = NULL,
     legend_pos = "topright",
-    firth = TRUE,
+    firth = TRUE,          # used only when p_method = "firth"
+    p_method = "quasi_floor",  # "quasi_floor" (default), "firth" (previous behavior), or "glm"
     override = FALSE,      # deprecated and unused, but left alone because some older plots were made with this
     italicize = "word",
     legendlabel = NULL,
@@ -960,16 +995,7 @@ plot_thermo <- function(
                 pval <- tryCatch({
                   form_full <- stats::as.formula("cbind(alive, dead) ~ h + g")
                   form_null <- stats::as.formula("cbind(alive, dead) ~ h")
-                  if (isTRUE(firth) && requireNamespace("brglm", quietly = TRUE)) {
-                    fit_full <- brglm::brglm(form_full, family = binomial, data = ydat)
-                    fit_null <- brglm::brglm(form_null, family = binomial, data = ydat)
-                  } else {
-                    fit_full <- stats::glm(form_full, family = binomial, data = ydat)
-                    fit_null <- stats::glm(form_null, family = binomial, data = ydat)
-                  }
-                  df  <- fit_null$df.residual - fit_full$df.residual
-                  chi <- fit_null$deviance    - fit_full$deviance
-                  if (is.finite(df) && df > 0 && is.finite(chi)) stats::pchisq(chi, df, lower.tail = FALSE) else NA_real_
+                  p_binom_test(form_full, form_null, ydat, method = p_method, firth = firth)
                 }, error = function(e) NA_real_)
                 
                 p.marker <- marker_from_p(pval)
@@ -1000,16 +1026,7 @@ plot_thermo <- function(
                 pval <- tryCatch({
                   form_full <- stats::as.formula("cbind(alive, dead) ~ g")
                   form_null <- stats::as.formula("cbind(alive, dead) ~ 1")
-                  if (isTRUE(firth) && requireNamespace("brglm", quietly = TRUE)) {
-                    fit_full <- brglm::brglm(form_full, family = binomial, data = ydat)
-                    fit_null <- brglm::brglm(form_null, family = binomial, data = ydat)
-                  } else {
-                    fit_full <- stats::glm(form_full, family = binomial, data = ydat)
-                    fit_null <- stats::glm(form_null, family = binomial, data = ydat)
-                  }
-                  df  <- fit_null$df.residual - fit_full$df.residual
-                  chi <- fit_null$deviance    - fit_full$deviance
-                  if (is.finite(df) && df > 0 && is.finite(chi)) stats::pchisq(chi, df, lower.tail = FALSE) else NA_real_
+                  p_binom_test(form_full, form_null, ydat, method = p_method, firth = firth)
                 }, error = function(e) NA_real_)
                 
                 p.marker <- marker_from_p(pval)
@@ -1044,18 +1061,9 @@ plot_thermo <- function(
                 form_full <- stats::as.formula("cbind(alive, dead) ~ orderlabel")
                 form_null <- stats::as.formula("cbind(alive, dead) ~ 1")
                 
-                # Try Firth (brglm) if requested; fallback to glm if brglm not available
+                # test chosen by p_method (default: quasibinomial with dispersion floored at 1)
                 omni_p <- tryCatch({
-                  if (isTRUE(firth) && requireNamespace("brglm", quietly = TRUE)) {
-                    fit_full <- brglm::brglm(form_full, family = binomial, data = ydat)
-                    fit_null <- brglm::brglm(form_null, family = binomial, data = ydat)
-                  } else {
-                    fit_full <- stats::glm(form_full, family = binomial, data = ydat)
-                    fit_null <- stats::glm(form_null, family = binomial, data = ydat)
-                  }
-                  df  <- fit_null$df.residual - fit_full$df.residual
-                  chi <- fit_null$deviance    - fit_full$deviance
-                  if (is.finite(df) && df > 0 && is.finite(chi)) stats::pchisq(chi, df, lower.tail = FALSE) else NA_real_
+                  p_binom_test(form_full, form_null, ydat, method = p_method, firth = firth)
                 }, error = function(e) NA_real_)
                 
                 p.marker <-

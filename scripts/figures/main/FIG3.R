@@ -1,5 +1,6 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genotype_labels.R")
 
 outdir <- normalizePath("outputs/figures/main", mustWork = FALSE)
 cairo_pdf(file.path(outdir, "FIG3.pdf"), width = 7.2, height = 8.2) # 10 x 7.5 for slides
@@ -84,7 +85,7 @@ genotypes <- c("sma-9(wk55)", "dpy-18(ldh102); sma-9(wk55)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = c("20°C"))
 data <- data[!(data$strain %in% c("DHL123")), ]
 temp <- plot_thermo(dt = data, control = "genotype", hours = c(2, 2.5, 3, 3.5), jitter = TRUE, 
-                    orderlabel = genotypes, trim = FALSE, inset = c(-0.08, -0.32),
+                    orderlabel = genotypes, trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label_allele", inset = c(-0.08, -0.32),
                     xlab = FALSE, legend_lty = 1,
                     p_y = 105, p_show_ns = TRUE, limy = c(0, 107))
 fig_label("B", cex = 1.5, font = 2)
@@ -92,7 +93,7 @@ fig_label("B", cex = 1.5, font = 2)
 genotypes <- c("sma-9(wk55)", "zip-3(ldh103); sma-9(wk55)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = c("20°C"))
 temp <- plot_thermo(dt = data, control = "genotype", hours = c(2, 2.5, 3, 3.5), jitter = TRUE, 
-                    orderlabel = genotypes, trim = FALSE, inset = c(-0.07, -0.32),
+                    orderlabel = genotypes, trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label", inset = c(-0.07, -0.32),
                     xlab = FALSE, ylab = FALSE, legend_lty = 1,
                     p_y = 105, p_show_ns = TRUE, limy = c(0, 107))
 fig_label("C", cex = 1.5, font = 2)
@@ -101,7 +102,7 @@ par(mar = c(2.0, 2.5, 1.0, 0.2)) #  c(bottom,left,top,right)
 genotypes <- c("wild type", "sma-9(wk55)", "zip-3(ldh103); sma-9(wk55)")
 daty3 <- daty2[daty2$bacteria == "OP50", ]
 plotdim_combined(groups = genotypes, category = "genotype", datz = daty3, dati = dati, 
-                 cxdata100 = cxdata100, strain_name = FALSE, trim = TRUE, 
+                 cxdata100 = cxdata100, strain_name = FALSE, trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label", 
                  legend_pos = "bottomleft", inset = c(-0.0, -0.036), cex_ind = 0.25,
                  xlab = TRUE, ylab = TRUE,
                  pch_ind = 16, alpha_ind = 0.25,        
@@ -113,7 +114,7 @@ par(mar = c(2.0, 2.7, 1.7, 0.4)) #  c(bottom,left,top,right)
 genotypes <- c("sma-4(jj278)", "sma-4(jj278); rbm-17(ldh101)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = c("20°C"))
 temp <- plot_thermo(dt = data, control = "genotype", hours = c(2, 2.5, 3, 3.5), jitter = TRUE, 
-                    orderlabel = genotypes, trim = FALSE, inset = c(-0.07, -0.32),
+                    orderlabel = genotypes, trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label_allele", inset = c(-0.07, -0.32),
                     xlab = FALSE, ylab = FALSE, legend_lty = 1,
                     p_y = 105, p_show_ns = TRUE, limy = c(0, 107))
 fig_label("E", cex = 1.5, font = 2)
@@ -122,7 +123,7 @@ genotypes <- c("sma-6(wk7)", "sma-6(wk7); rbm-17(ldh101)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = c("20°C"))
 data <- data[!(data$strain %in% c("DHL108", "DHL109", "DHL167")), ]
 temp <- plot_thermo(dt = data, control = "genotype", hours = c(2, 2.5, 3, 3.5), jitter = TRUE, 
-                    orderlabel = genotypes, trim = FALSE, inset = c(-0.07, -0.32),
+                    orderlabel = genotypes, trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label_allele", inset = c(-0.07, -0.32),
                     xlab = TRUE, ylab = FALSE, legend_lty = 1,
                     p_y = 105, p_show_ns = TRUE, limy = c(0, 107))
 fig_label("F", cex = 1.5, font = 2)
@@ -130,7 +131,7 @@ fig_label("F", cex = 1.5, font = 2)
 genotypes <- c("sma-9(wk55)", "rbm-17(ldh101); sma-9(wk55)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = c("20°C"))
 temp <- plot_thermo(dt = data, control = "genotype", hours = c(2, 2.5, 3, 3.5), jitter = TRUE, 
-                    orderlabel = genotypes, trim = FALSE, inset = c(-0.07, -0.32),
+                    orderlabel = genotypes, trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label", inset = c(-0.07, -0.32),
                     xlab = FALSE, ylab = FALSE, legend_lty = 1,
                     p_y = 105, p_show_ns = TRUE, limy = c(0, 107))
 fig_label("G", cex = 1.5, font = 2)
@@ -141,7 +142,7 @@ par(mar = c(2.0, 2.5, 1.0, 0.2)) #  c(bottom,left,top,right)
 genotypes <- c("wild type", "sma-4(jj278)", "sma-4(jj278); rbm-17(ldh101)")
 daty3 <- daty2[daty2$bacteria == "OP50", ]
 plotdim_combined(groups = genotypes, category = "genotype", datz = daty3, dati = dati, 
-                 cxdata100 = cxdata100, strain_name = FALSE, trim = TRUE, 
+                 cxdata100 = cxdata100, strain_name = FALSE, trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label", 
                  legend_pos = "bottomleft", inset = c(-0.0, -0.036), cex_ind = 0.25,
                  pch_ind = 16, alpha_ind = 0.25, xlab = FALSE,    
                  cex_mean = 1.4, legend_n = TRUE, limy = c(17, 45))
@@ -154,7 +155,7 @@ daty3 <- daty2[daty2$bacteria == "OP50", ]
 daty3 <- daty3[!(daty3$strain %in% c("DHL108", "DHL109", "DHL167")), ]
 
 plotdim_combined(groups = genotypes, category = "genotype", datz = daty3, dati = dati, 
-                 cxdata100 = cxdata100, strain_name = FALSE, trim = TRUE, 
+                 cxdata100 = cxdata100, strain_name = FALSE, trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label", 
                  legend_pos = "bottomleft", inset = c(-0.0, -0.036), cex_ind = 0.25,
                  xlab = TRUE, ylab = FALSE,
                  pch_ind = 16, alpha_ind = 0.25,        
@@ -165,7 +166,7 @@ fig_label("I", cex = 1.5, font = 2)
 genotypes <- c("wild type", "sma-9(wk55)", "rbm-17(ldh101); sma-9(wk55)")
 daty3 <- daty2[daty2$bacteria == "OP50", ]
 plotdim_combined(groups = genotypes, category = "genotype", datz = daty3, dati = dati, 
-                 cxdata100 = cxdata100, strain_name = FALSE, trim = TRUE, 
+                 cxdata100 = cxdata100, strain_name = FALSE, trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label", 
                  legend_pos = "bottomleft", inset = c(-0.0, -0.036), cex_ind = 0.25,
                  xlab = FALSE, ylab = FALSE,
                  pch_ind = 16, alpha_ind = 0.25,        

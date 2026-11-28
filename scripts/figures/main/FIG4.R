@@ -1,5 +1,6 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genotype_labels.R")
 
 outdir <- normalizePath("outputs/figures/main", mustWork = FALSE)
 cairo_pdf(file.path(outdir, "FIG4.pdf"), width = 7.2, 
@@ -28,7 +29,7 @@ data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C"
 temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = TRUE, show_legend = FALSE, 
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
                     xlab = FALSE)
-title(main = expression(italic("dbl-1")), adj = 1, line = 0.4)
+title(main = expression(italic("dbl-1(nk3)")), adj = 1, line = 0.4)
 fig_label("A", cex = 1.5, font = 2)
 
 genotypes <- c("sma-9(wk55)", "sma-2(e502); sma-9(wk55)")
@@ -36,28 +37,28 @@ data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C"
 temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = TRUE, show_legend = FALSE, 
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
                     xlab = FALSE, ylab = FALSE)
-title(main = expression(italic("sma-2")), adj = 1, line = 0.4)
+title(main = expression(italic("sma-2(e502)")), adj = 1, line = 0.4)
 
 genotypes <- c("sma-9(wk55)", "sma-3(e491); sma-9(wk55)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C")
 temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = TRUE, show_legend = FALSE, 
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
                     xlab = FALSE, ylab = FALSE)
-title(main = expression(italic("sma-3")), adj = 1, line = 0.4)
+title(main = expression(italic("sma-3(e491)")), adj = 1, line = 0.4)
 
 genotypes <- c("sma-9(wk55)", "sma-4(jj278); sma-9(wk55)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C")
 temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = TRUE, show_legend = FALSE, 
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
                     ylab = FALSE)
-title(main = expression(italic("sma-4")), adj = 1, line = 0.4)
+title(main = expression(italic("sma-4(jj278)")), adj = 1, line = 0.4)
 
 genotypes <- c("sma-9(wk55)", "sma-6(wk7); sma-9(wk55)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C")
 temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = TRUE, show_legend = FALSE, 
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
                     xlab = FALSE, ylab = FALSE)
-title(main = expression(italic("sma-6")), adj = 1, line = 0.4)
+title(main = expression(italic("sma-6(wk7)")), adj = 1, line = 0.4)
 
 ## ---------- Panel 6 prep: collect data once ----------
 hours_keep <- c(2, 2.5, 3, 3.5)
@@ -91,7 +92,7 @@ par(mar = c(0,0,0,0))
 genotypes <- c("sma-9(wk55)", "dbl-1(nk3); sma-9(wk55)", "sma-2(e502); sma-9(wk55)", "sma-3(e491); sma-9(wk55)",
                "sma-4(jj278); sma-9(wk55)", "sma-6(wk7); sma-9(wk55)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C")
-temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = TRUE, legend_only = TRUE,
+temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = FALSE, legend_only = TRUE, datg = datg_v2, lookup = TRUE, label_col = "label_allele",
                     legend_pos = "bottomright", legend_lty = 1, legend_ncol = 3, inset = c(-0.03, -0.15),
                     legend.x.intersp = 0.8, legend.y.intersp = 0.9, legend.text.width = 0.18)
 
@@ -105,7 +106,7 @@ temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, tri
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
                     xlab = FALSE, inset = c(0, -0.55))
 mtext(expression("grown at 20°C"), adj = 1.85, line = -0.2, cex = 0.9)
-mtext(expression(italic("tax-2")), adj = 0.5, line = -0.2, cex = 0.9)
+mtext(expression(italic("tax-2(gk117937)")), adj = 0.5, line = -0.2, cex = 0.9)
 fig_label("C", cex = 1.5, font = 2)
 
 genotypes <- c("daf-2(e1370)", "daf-2(e1370); dbl-1(nk3)")
@@ -113,14 +114,14 @@ data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C"
 temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = TRUE, show_legend = FALSE, 
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
                     xlab = FALSE, ylab = FALSE, inset = c(0, -0.55))
-mtext(expression(italic("dbl-1")), adj = 0.5, line = -0.2, cex = 0.9)
+mtext(expression(italic("dbl-1(nk3)")), adj = 0.5, line = -0.2, cex = 0.9)
 
 genotypes <- c("sma-9(wk55)", "daf-2(e1370); sma-9(wk55)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "15°C")
 temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = TRUE, show_legend = FALSE, 
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
                     ylab = FALSE, inset = c(0, -0.55))
-mtext(expression(italic("daf-2")), adj = 0.5, line = -0.2, cex = 0.9)
+mtext(expression(italic("daf-2(e1370)")), adj = 0.5, line = -0.2, cex = 0.9)
 mtext(expression("grown at 15°C"), adj = 1.85, line = -0.2, cex = 0.9)
 
 genotypes <- c("daf-2(e1370)", "daf-2(e1370); dbl-1(nk3)")
@@ -128,14 +129,14 @@ data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "15°C"
 temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = TRUE, show_legend = FALSE, 
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
                     xlab = FALSE, ylab = FALSE, inset = c(0, -0.55))
-mtext(expression(italic("dbl-1")), adj = 0.5, line = -0.2, cex = 0.9)
+mtext(expression(italic("dbl-1(nk3)")), adj = 0.5, line = -0.2, cex = 0.9)
 
 par(mar = c(0,0,0,0))
 
 genotypes <- c("tax-2(gk117937); sma-9(wk55)", "sma-9(wk55)", "daf-2(e1370); sma-9(wk55)", 
                "daf-2(e1370); dbl-1(nk3)", "daf-2(e1370)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = c("20°C", "15°C"))
-temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = FALSE, legend_only = TRUE,
+temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = FALSE, legend_only = TRUE, datg = datg_v2, lookup = TRUE, label_col = "label",
                     legend_pos = "bottomleft", legend_lty = 1, legend_ncol = 1, inset = c(-0.00, -0.00),
                     legend.x.intersp = 0.7, legend.y.intersp = 0.9, legend.text.width = 0.31)
 

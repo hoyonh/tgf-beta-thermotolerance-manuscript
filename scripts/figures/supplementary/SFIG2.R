@@ -1,5 +1,6 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genotype_labels.R")
 
 outdir <- normalizePath("outputs/figures/supplementary", mustWork = FALSE)
 cairo_pdf(file.path(outdir, "SFIG2.pdf"), width = 7.2, height = 1.7*2 + 0.2*4)
@@ -254,7 +255,8 @@ for (i in 1:length(list_genotypes)) {
   genotypes <- c("wild type", list_genotypes[i])
   data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C")
   temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, inset = c(-0.02, 0),
-                      legend_only = TRUE, legend_pos = "topleft", legend_lty = 1)
+                      legend_only = TRUE, legend_pos = "topleft", legend_lty = 1,
+                      lookup = TRUE, datg = datg_v2, label_col = "label", trim = FALSE)
   
   if (i != 6) plot.new()
   draw_nodes(nodes,
@@ -380,6 +382,7 @@ par(mar = c(0,0,0,0))
 
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C")
 temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, inset = c(0, 0),
-                    legend_only = TRUE, legend_pos = "center", legend_lty = 1)
+                    legend_only = TRUE, legend_pos = "center", legend_lty = 1,
+                    lookup = TRUE, datg = datg_v2, label_col = "label", trim = FALSE)
 
 dev.off()

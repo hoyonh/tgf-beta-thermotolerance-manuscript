@@ -1,0 +1,2 @@
+n_tested,n_osc_tested,pct_osc_among_tested,n_DE,n_DE_osc,pct_osc_among_DE,pct_DE_among_osc,pct_DE_among_nonosc,risk_ratio,odds_ratio,fisher_p
+17538,3634,20.7,2854,712,24.9,19.6,15.4,1.27,1.34,2.5e-09

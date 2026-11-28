@@ -1,5 +1,6 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genotype_labels.R")
 
 outdir <- normalizePath("outputs/figures/supplementary", mustWork = FALSE)
 cairo_pdf(file.path(outdir, "SFIG4.pdf"), width = 7.2, height = 7.2 + 0.4) # 10 x 7.5 for slides
@@ -42,7 +43,7 @@ xlab_list <- c(rep(FALSE, 6), TRUE, FALSE, FALSE)
 title_label <- c(expression("DHL108"~italic("sma-6; ldh101")),
                  expression("DHL109"~italic("sma-6; ldh101")),
                  expression("DHL167"~italic("sma-6; ldh101")),
-                 expression("DHL110"~italic("sma-6")),
+                 expression("DHL110"~italic("sma-6(wk7)")),
                  expression("DHL115"~italic("sma-6")),
                  expression("DHL116"~italic("sma-6")),
                  expression("DHL168"~italic("sma-6"))
@@ -63,8 +64,8 @@ par(mar = c(0,0,0,0)) #  c(bottom,left,top,right)
 genotypes <- c("wild type", "sma-6(wk7); rbm-17(ldh101)",
                "sma-6(wk7)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C")
-temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, legend_only = TRUE, legend_pos = "topleft", trim = TRUE,
-                    lookup = TRUE, datg = datg, label_col = "label3", legend_ncol = 1, legend_lty = 1, inset = c(0, 0.1))
+temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, legend_only = TRUE, legend_pos = "topleft", trim = FALSE,
+                    lookup = TRUE, datg = datg_v2, label_col = "label_ldh", legend_ncol = 1, legend_lty = 1, inset = c(0, 0.1))
 
 nodes_sma6 <- data.frame(
   name  = c("LT186", "DHL108", "DHL109", "DHL110", "DHL115", "DHL116", "DHL167", "DHL168", "NK"),
@@ -199,7 +200,7 @@ genotypes <- c("wild type", "sma-2(e502); sma-9(wk55)", "sma-2(e502) dpy-18(ldh1
                "dpy-18(ldh102)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C")
 temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, legend_only = TRUE, legend_pos = "bottomright",
-                    lookup = TRUE, datg = datg, label_col = "label3", legend_ncol = 1, trim = TRUE, legend_lty = 1)
+                    lookup = TRUE, datg = datg_v2, label_col = "label_ldh", legend_ncol = 1, trim = FALSE, legend_lty = 1)
 
 
 par(mar = c(1.9, 2.7, 1.4, 0.4)) #  c(bottom,left,top,right)

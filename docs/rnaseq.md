@@ -76,11 +76,18 @@ as Figure 6.
 strain-specific heat-response DE tables directly, then joins the frozen project
 annotations. Table S3 includes genes with interaction adjusted P value `< 0.05`
 and absolute apeglm-shrunken interaction log2 fold change `>= 0.25`. The
-`GO_BP_coverage` and `CelEsT_coverage` columns use `Y`/`-`, following the former
-Supplementary Figure S14 table. GO:BP coverage is taken from the gene universe
+`GO_BP_coverage` and `CelEsT_coverage` columns use `Y`/`-`, following an earlier version
+of this table. GO:BP coverage is taken from the gene universe
 used for gseGO, and CelEsT coverage is taken from
-`data/rnaseq/celest/celest_target_wbgene_ids.tsv`.
-The canonical output is
-`outputs/supplementary_tables/Table_S3_interaction_genes.tsv`.
+`data/rnaseq/celest/celest_target_wbgene_ids.tsv`. The canonical outputs are
+`outputs/supplementary_tables/Table_S3_interaction_genes.csv` and the
+equivalent tab-delimited `Table_S3_interaction_genes.tsv`.
 
 Raw RNA-seq data are available from GEO under accession `GSE338100`.
+
+## Additional comparisons and Supplementary Table S4
+
+The scripts in `scripts/rnaseq/` and `scripts/tables/build_supp_table4.R` use the result tables above, without refitting,
+to summarize selected GO and CelEsT categories, test published SMA-3/SMA-9 and HSF-1-dependent gene sets, compare the
+heat responses of N2 and `sma-9`, and check developmental-oscillation effects. These gene sets were chosen after
+inspecting the initial results, so the tests are hypothesis-focused rather than a priori. Outputs are in `outputs/rnaseq/`.

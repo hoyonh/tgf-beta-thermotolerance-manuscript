@@ -1,5 +1,6 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genotype_labels.R")
 
 outdir <- normalizePath("outputs/figures/supplementary", mustWork = FALSE)
 cairo_pdf(file.path(outdir, "SFIG10.pdf"), width = 7.2, height = 1.6*5) 
@@ -24,7 +25,7 @@ plot.new()
 text(x = -0.03, y = 0.8, cex = par("cex.main"), font = 2, adj = 0, 
      labels = 
        expression(bold("Heat stress environment, culture history, and thermotolerance in wild type and"~
-                         bolditalic("sma-9"))), xpd = NA)
+                         bolditalic("sma-9(wk55)"))), xpd = NA)
 text(x = -0.03, y = 0.3, cex = par("cex.main"), font = 2, adj = 0, 
      labels = expression(bold("(page 1) Expanded comparisons underlying Main Fig. 5A, B")), xpd = NA)
 
@@ -645,6 +646,6 @@ data <- select_set_unified(datv = datk, strain = "DHL107", config = configlist)
 plot_auc_single(dt_all = data, genotypes = configlist, labels = config_labels, category_col = "config", xlab = FALSE,
                 aes_source = "dati3", ci="bar", error_bar_height = 0.18, xlim = c(20, 80))
 mtext("AUCnorm (% alive 2 — 3.5 h)", side = 1, line = 1.0, cex = cex.text, xpd = NA, adj = 0.5)
-mtext(expression("DHL107"~italic("sma-9(wk55)")), side = 3, line = -0.2, cex = cex.text, xpd = NA, adj = 0.5)
+mtext(expression("DHL107"~italic("sma-9")), side = 3, line = -0.2, cex = cex.text, xpd = NA, adj = 0.5)
 
 dev.off()

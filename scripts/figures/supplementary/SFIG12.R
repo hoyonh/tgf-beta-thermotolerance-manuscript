@@ -1,5 +1,6 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genotype_labels.R")
 
 outdir <- normalizePath("outputs/figures/supplementary", mustWork = FALSE)
 cairo_pdf(file.path(outdir, "SFIG12.pdf"), width = 7.2, height = 1.6*5 + 0.2*2)
@@ -32,17 +33,32 @@ for (j in 1:length(analyses)) {
   list_strains <- c("DHL273", "DHL258", "DHL274", "DHL169", "DHL271", "DHL270", "DHL136")
   list_titles <- c(expression("wild type"~italic("")), 
                    expression(italic("daf-4(e1364)")~"— 2 strains"), 
-                   expression(italic("daf-7")~"— 3 strains"), 
-                   expression(italic("daf-1")~"— 2 strains"), expression(italic("daf-14")~"— 2 strains"),
-                   expression(italic("sma-6")~"- 2 strains"),
-                   expression(italic("sma-9")~"— 2 strains"))
+                   expression(italic("daf-7(ok3125)")~"— 3 strains"), 
+                   expression(italic("daf-1(m40)")~"— 2 strains"), expression(italic("daf-14(ok3647)")~"— 2 strains"),
+                   expression(italic("sma-6(wk7)")~"- 2 strains"),
+                   expression(italic("sma-9(wk55)")~"— 2 strains"))
   list_titles2 <- c(expression(italic("daf-4(ok827)")~"- DHL273"),
                     expression(italic("dbl-1(nk3)")~"- DHL258"),
                     expression(italic("dbl-1(ok3749)")~"- DHL274"),
-                    expression(italic("sma-2")~"- DHL169"),
-                    expression(italic("sma-3")~"- DHL271"),
-                    expression(italic("sma-4")~"- DHL270"),
-                   expression(italic("daf-2")~"— DHL136"))
+                    expression(italic("sma-2(e502)")~"- DHL169"),
+                    expression(italic("sma-3(e491)")~"- DHL271"),
+                    expression(italic("sma-4(jj278)")~"- DHL270"),
+                   expression(italic("daf-2(e1370)")~"— DHL136"))
+  if (j == 2) {  # alleles of single mutants were shown on page 1; later pages use gene names
+    list_titles <- c(expression("wild type"~italic("")),
+                     expression(italic("daf-4(e1364)")~"— 2 strains"),
+                     expression(italic("daf-7")~"— 3 strains"),
+                     expression(italic("daf-1")~"— 2 strains"), expression(italic("daf-14")~"— 2 strains"),
+                     expression(italic("sma-6")~"- 2 strains"),
+                     expression(italic("sma-9")~"— 2 strains"))
+    list_titles2 <- c(expression(italic("daf-4(ok827)")~"- DHL273"),
+                      expression(italic("dbl-1(nk3)")~"- DHL258"),
+                      expression(italic("dbl-1(ok3749)")~"- DHL274"),
+                      expression(italic("sma-2")~"- DHL169"),
+                      expression(italic("sma-3")~"- DHL271"),
+                      expression(italic("sma-4")~"- DHL270"),
+                      expression(italic("daf-2")~"— DHL136"))
+  }
   
   list_xlabs <- c(rep(FALSE, 6), TRUE)
   list_xlabs2 <- c(rep(FALSE, 5), FALSE, FALSE, FALSE)
@@ -170,6 +186,7 @@ for (j in 1:length(analyses)) {
     partners <- expression()
     for (i in seq_len(nrow(strains))) {
       geno  <- as.character(strains$genotype[i])
+      geno  <- ifelse(is.na(datg_v2$label[match(geno, datg_v2$genotype)]), geno, datg_v2$label[match(geno, datg_v2$genotype)])
       strain <- strains$strain[i]
       partners[[i]] <- if (grepl("-", geno)) bquote(italic(.(geno)) ~ .(strain)) else bquote(.(geno) ~ .(strain))
     }
@@ -214,7 +231,7 @@ for (j in 1:length(analyses)) {
       expression(bold("(page 3): Thermotolerance of"~bolditalic("daf-4")~"mutants")),
       expression(bold("(page 4): Thermotolerance of DAF-7 pathway mutants")),
       expression(bold("(page 5): Thermotolerance of DBL-1/SMA pathway mutants")),
-      expression(bold("(page 6): Thermotolerance of"~ bolditalic("daf-2(e1370)")~"mutant"))
+      expression(bold("(page 6): Thermotolerance of"~ bolditalic("daf-2")~"mutant"))
     )
     
     list_strains <- list(c("DHL129", "DHL264", "lineage1", "legend", "skip", "skip", "DHL273", "lineage2"),
@@ -397,7 +414,8 @@ for (j in 1:length(analyses)) {
           genotypes <- list_genotypes[[i]]
           data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C", bacteria = "6C4M")
           temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, inset = c(0, 0.1),
-                              legend_only = TRUE, legend_pos = "center", legend_lty = 1)
+                              legend_only = TRUE, legend_pos = "center", legend_lty = 1,
+                              lookup = TRUE, datg = datg_v2, label_col = "label", trim = FALSE)
         } else plot.new()
       }
     } 
@@ -455,7 +473,7 @@ for (i in 1:8) {
     limx = c(315, 785), limy = c(26, 46),
     xlab = xlabs[i], ylab = ylabs[i]
   )
-  mtext_ital(text = genotypes[i], side = 3, cex = cex.text, line = 0.4)
+  mtext_ital(text = ifelse(is.na(datg_v2$label[match(genotypes[i], datg_v2$genotype)]), genotypes[i], datg_v2$label[match(genotypes[i], datg_v2$genotype)]), side = 3, cex = cex.text, line = 0.4)
 }
 
 ##
@@ -538,7 +556,7 @@ plotdim_combined(
   category = "genotype",
   datz = data, dati = dati,
   strain_name = FALSE, 
-  trim = FALSE,
+  trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label",
   cex_ind = 0.35,
   pch_ind = 16, alpha_ind = 0.35,        # NEW
   cex_mean = 1.4,                        # NEW

@@ -1,5 +1,6 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genotype_labels.R")
 
 outdir <- normalizePath("outputs/figures/main", mustWork = FALSE)
 cairo_pdf(file.path(outdir, "FIG2.pdf"), width = 7.2, height = 8.2) # 10 x 7.5 for slides
@@ -59,12 +60,12 @@ draw_arrows(nodes_sma6,
             label_x_left = 0.37,
             direction = "vertical")
 
-text_ital(x = 0.82, y = 0.80, txt = "sma-6; ldh101\nsource", cex = cex.text)
+text_ital(x = 0.82, y = 0.80, txt = "sma-6(wk7);\nldh101 source", cex = cex.text)
 
 #text_ital(x = 0.27, y = 0.80, txt = "sma-6;\nldh101", cex = cex.text)
 text_ital(x = 0.13, y = 0.065, txt = "sma-6;\nldh101", cex = cex.text)
 #text_ital(x = 0.38, y = 0.10, txt = "sma-6", cex = cex.text)
-text_ital(x = 0.63, y = 0.065, txt = "sma-6", cex = cex.text)
+text_ital(x = 0.63, y = 0.065, txt = "sma-6(wk7)", cex = cex.text)
 #text_ital(x = 0.88, y = 0.10, txt = "sma-6", cex = cex.text)
 segments(x0 = 0.26, y0 = 0.1, x1 = 1, y1 = 0.1, lty = 1)
 segments(x0 = 0.26, y0 = 0.1, x1 = 0.26, y1 = 0.12, lty = 1)
@@ -78,9 +79,9 @@ genotypes <- c("wild type", "sma-6(wk7)", "sma-6(wk7); rbm-17(ldh101)")
 daty3 <- daty2[daty2$bacteria == "OP50", ]
 
 plotdim_combined(groups = genotypes, category = "genotype", datz = daty3, dati = dati, 
-                 cxdata100 = cxdata100, strain_name = FALSE, trim = TRUE, 
+                 cxdata100 = cxdata100, strain_name = FALSE, trim = FALSE, 
                  legend_pos = "bottomleft", inset = c(-0.0, -0.036), cex_ind = 0.25,
-                 datg = datg, lookup = TRUE, label_col = "label3", xlab = FALSE,
+                 datg = datg_v2, lookup = TRUE, label_col = "label_ldh", xlab = FALSE,
                  pch_ind = 16, alpha_ind = 0.25,        
                  cex_mean = 1.4, legend_n = TRUE, limy = c(17, 45))
 title(main = expression(bold("L4 size (width and length)")))
@@ -93,8 +94,8 @@ genotypes <- c("sma-6(wk7)", "sma-6(wk7); rbm-17(ldh101)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = c("20°C"))
 data <- data[!(data$strain %in% c("DHL249", "DHL250")), ]
 temp <- plot_thermo(dt = data, control = "genotype", hours = c(2, 2.5, 3, 3.5), jitter = TRUE, 
-                    orderlabel = genotypes, trim = TRUE, inset = c(0, -0.32),
-                    datg = datg, lookup = TRUE, label_col = "label3", xlab = FALSE, legend_lty = 1,
+                    orderlabel = genotypes, trim = FALSE, inset = c(0, -0.32),
+                    datg = datg_v2, lookup = TRUE, label_col = "label_ldh", xlab = FALSE, legend_lty = 1,
                     p_y = 105, p_show_ns = TRUE, limy = c(0, 107))
 fig_label("C", cex = 1.5, font = 2)
 
@@ -138,10 +139,10 @@ draw_arrows(nodes_sma2,
             label_x_right = 0.95,
             label_x_left = 0.16,
             direction = "vertical")
-text_ital(x = 0.71, y = 0.90, txt = "sma-2 source", cex = cex.text)
+text_ital(x = 0.73, y = 0.90, txt = "sma-2(e502)\nsource", cex = cex.text, patterns = c("-", "iw", "ldh", "e502"))
 
 text_ital(x = 0.92, y = 0.30, txt = "sma-2;\nldh103", cex = cex.text)
-text_ital(x = 0.16, y = 0.50, txt = "sma-2", cex = cex.text)
+text_ital(x = 0.16, y = 0.50, txt = "sma-2\n(e502)", cex = cex.text, patterns = c("-", "iw", "ldh", "e502"))
 segments(x0 = 0.25, y0 = 0.96, x1 = 0.25, y1 = 0.04, lty = 1)
 segments(x0 = 0.25, y0 = 0.96, x1 = 0.27, y1 = 0.96, lty = 1)
 segments(x0 = 0.25, y0 = 0.04, x1 = 0.27, y1 = 0.04, lty = 1)
@@ -156,9 +157,9 @@ genotypes <- c("wild type", "sma-2(e502)", "sma-2(e502); zip-3(ldh103)")
 daty3 <- daty2[daty2$bacteria == "OP50", ]
 
 plotdim_combined(groups = genotypes, category = "genotype", datz = daty3, dati = dati, 
-                 cxdata100 = cxdata100, strain_name = FALSE, trim = TRUE, 
+                 cxdata100 = cxdata100, strain_name = FALSE, trim = FALSE, 
                  legend_pos = "bottomleft", inset = c(-0.00, -0.036), cex_ind = 0.25, 
-                 datg = datg, lookup = TRUE, label_col = "label3", ylab = FALSE, xlab = FALSE,
+                 datg = datg_v2, lookup = TRUE, label_col = "label_ldh", ylab = FALSE, xlab = FALSE,
                  pch_ind = 16, alpha_ind = 0.25,        
                  cex_mean = 1.4, legend_n = TRUE, limy = c(17, 45))
 
@@ -169,8 +170,8 @@ par(mar = c(2.0, 2.7, 1.6, 0.4)) #  c(bottom,left,top,right)
 genotypes <- c("sma-2(e502)", "sma-2(e502); zip-3(ldh103)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = c("20°C"))
 temp <- plot_thermo(dt = data, control = "genotype", hours = c(2, 2.5, 3, 3.5), jitter = TRUE, 
-                    orderlabel = genotypes, trim = TRUE, inset = c(0, -0.32), 
-                    datg = datg, lookup = TRUE, label_col = "label3", ylab = FALSE, legend_lty = 1,
+                    orderlabel = genotypes, trim = FALSE, inset = c(0, -0.32), 
+                    datg = datg_v2, lookup = TRUE, label_col = "label_ldh", ylab = FALSE, legend_lty = 1,
                     p_y = 105, p_show_ns = TRUE, limy = c(0, 107))
 fig_label("F", cex = 1.5, font = 2)
 
@@ -236,44 +237,44 @@ par(mar = c(2.0, 2.5, 1.0, 0.2)) #  c(bottom,left,top,right)
 genotypes <- c("wild type", "sma-2(e502); sma-9(wk55)", "sma-2(e502) dpy-18(ldh102); sma-9(wk55)")
 daty3 <- daty2[daty2$bacteria == "OP50", ]
 plotdim_combined(groups = genotypes, category = "genotype", datz = daty3, dati = dati, 
-                 cxdata100 = cxdata100, strain_name = FALSE, trim = TRUE, 
+                 cxdata100 = cxdata100, strain_name = FALSE, trim = FALSE, 
                  legend_pos = "bottomleft", inset = c(-0.01, -0.02), cex_ind = 0.25,
-                 datg = datg, label_col = "label3", lookup = TRUE, ylab = FALSE, legend_n = TRUE, limy = c(17, 45))
+                 datg = datg_v2, label_col = "label_ldh", lookup = TRUE, ylab = FALSE, legend_n = TRUE, limy = c(17, 45))
 
 fig_label("H", cex = 1.5, font = 2)
 
 genotypes <- c("wild type", "dpy-18(ldh102)", "sma-9(wk55)", "dpy-18(ldh102); sma-9(wk55)")
 daty3 <- daty2[daty2$bacteria == "OP50", ]
 plotdim_combined(groups = genotypes, category = "genotype", datz = daty3, dati = dati, 
-                 cxdata100 = cxdata100, strain_name = FALSE, trim = TRUE, 
+                 cxdata100 = cxdata100, strain_name = FALSE, trim = FALSE, 
                  legend_pos = "bottomleft", inset = c(-0.01, -0.02), cex_ind = 0.25, ylab = FALSE,
-                 datg = datg, label_col = "label3", lookup = TRUE, xlab = FALSE, legend_n = TRUE, limy = c(17, 45))
+                 datg = datg_v2, label_col = "label_ldh_allele", lookup = TRUE, xlab = FALSE, legend_n = TRUE, limy = c(17, 45))
 fig_label("I", cex = 1.5, font = 2)
 
 par(mar = c(2.0, 2.7, 1.6, 0.4)) #  c(bottom,left,top,right)
 
 genotypes <- c("sma-2(e502); sma-9(wk55)", "sma-2(e502) dpy-18(ldh102); sma-9(wk55)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = c("20°C"))
-temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = TRUE, inset = c(0, -0.32), 
+temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = FALSE, inset = c(0, -0.32), 
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
-                    lookup = TRUE, label_col = "label3", datg = datg, legend_lty = 1)
+                    lookup = TRUE, label_col = "label_ldh", datg = datg_v2, legend_lty = 1)
 
 fig_label("J", cex = 1.5, font = 2)
 
 genotypes <- c("wild type", "dpy-18(ldh102)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = c("20°C"))
 data <- data[!(data$strain %in% c("DHL232", "DHL246")),]
-temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = TRUE, inset = c(0, -0.32), 
+temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = FALSE, inset = c(0, -0.32), 
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
-                    lookup = TRUE, label_col = "label3", datg = datg, ylab = FALSE, xlab = FALSE, legend_lty = 1)
+                    lookup = TRUE, label_col = "label_ldh", datg = datg_v2, ylab = FALSE, xlab = FALSE, legend_lty = 1)
 fig_label("K", cex = 1.5, font = 2)
 
 genotypes <- c("sma-9(wk55)", "dpy-18(ldh102); sma-9(wk55)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = c("20°C"))
 data <- data[!(data$strain %in% c("DHL244", "DHL246")),]
-temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = TRUE, inset = c(0, -0.32), 
+temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, trim = FALSE, inset = c(0, -0.32), 
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
-                    lookup = TRUE, label_col = "label3", datg = datg, ylab = FALSE, xlab = FALSE, legend_lty = 1)
+                    lookup = TRUE, label_col = "label_ldh", datg = datg_v2, ylab = FALSE, xlab = FALSE, legend_lty = 1)
 fig_label("L", cex = 1.5, font = 2)
 
 dev.off()

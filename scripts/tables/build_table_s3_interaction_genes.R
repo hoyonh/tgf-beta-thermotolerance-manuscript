@@ -17,9 +17,13 @@ celest_coverage_path <- file.path(
   repo_root, "data", "rnaseq", "celest",
   "celest_target_wbgene_ids.tsv"
 )
-output_path <- file.path(
+tsv_output_path <- file.path(
   repo_root, "outputs", "supplementary_tables",
   "Table_S3_interaction_genes.tsv"
+)
+csv_output_path <- file.path(
+  repo_root, "outputs", "supplementary_tables",
+  "Table_S3_interaction_genes.csv"
 )
 
 input_paths <- c(
@@ -321,10 +325,19 @@ if (sum(table_data$GO_BP_coverage == "Y") != 13L ||
   stop("Expected GO:BP coverage for 13 genes and CelEsT coverage for 29 genes")
 }
 
-dir.create(dirname(output_path), recursive = TRUE, showWarnings = FALSE)
+dir.create(dirname(tsv_output_path), recursive = TRUE, showWarnings = FALSE)
 write.table(
   table_data,
-  output_path,
-  sep = "\t", quote = FALSE, row.names = FALSE, na = ""
+  tsv_output_path,
+  sep = "\t", quote = FALSE, row.names = FALSE, na = "",
+  fileEncoding = "UTF-8"
 )
-message("Created ", output_path, " with ", nrow(table_data), " genes")
+write.csv(
+  table_data,
+  csv_output_path,
+  row.names = FALSE, na = "", fileEncoding = "UTF-8"
+)
+message(
+  "Created ", tsv_output_path, " and ", csv_output_path,
+  " with ", nrow(table_data), " genes"
+)

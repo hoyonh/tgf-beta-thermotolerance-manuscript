@@ -1,11 +1,11 @@
 # TGF-beta signaling and thermotolerance in *Caenorhabditis elegans*
 
 This repository contains analysis-ready data, code, and reference outputs for
-the manuscript “Branch-specific and context-dependent effects of TGF-beta
-signaling on acute thermotolerance in *Caenorhabditis elegans*.”
+the manuscript
+“Branch-specific effects of TGF-β signaling on acute thermotolerance across genetic and environmental contexts in *Caenorhabditis elegans*”.
 
-The repository reproduces Main Figures 1–6, Supplementary Figures S1–S13,
-Supplementary Tables S2–S3, and the processed whole-genome variant tables.
+The repository reproduces Main Figures 1–6, Supplementary Figures S1–S14,
+Supplementary Tables S2–S4, and the processed whole-genome variant tables.
 
 ## Repository layout
 
@@ -20,11 +20,15 @@ Supplementary Tables S2–S3, and the processed whole-genome variant tables.
   See the [Figure S5 annotation-subset documentation](data/genome_annotations/README.md).
 - [`data/rnaseq/`](data/rnaseq/): differential-expression, PCA, GO, WormCat,
   annotation, and figure-label inputs. See the [RNA-seq documentation](docs/rnaseq.md).
+- [`data/position_effect/`](data/position_effect/): input for the row-position analysis (Figure S14). See its
+  [documentation](data/position_effect/README.md).
+- [`data/external/`](data/external/): download instructions for published tables used by some RNA-seq analyses.
 - [`data/wgs/annotated_vcfs/`](data/wgs/annotated_vcfs/): processed
   SnpEff-annotated small-variant VCFs. See the [WGS documentation](docs/wgs.md).
 - [`scripts/figures/`](scripts/figures/): main and supplementary figure builders.
 - [`scripts/common/`](scripts/common/): shared R functions and RNA-seq figure preparation code.
-- [`scripts/tables/`](scripts/tables/): Supplementary Table S3 builder.
+- [`scripts/tables/`](scripts/tables/): Supplementary Table S3 and S4 builders.
+- [`scripts/rnaseq/`](scripts/rnaseq/): comparisons with published gene sets and the heat-response analysis.
 - [`scripts/data_processing/`](scripts/data_processing/): builder for the Figure S13 GO annotation summary.
 - [`scripts/wgs/`](scripts/wgs/): processed variant-table builder.
 - [`scripts/worm_size/`](scripts/worm_size/): Cellpose-based L4 body-size measurement program.
@@ -48,12 +52,12 @@ Rscript scripts/figures/supplementary/SFIG13.R
 ```
 
 The complete figure sets are `FIG1.R` through `FIG6.R` and `SFIG1.R` through
-`SFIG13.R` in their respective directories.
+`SFIG14.R` in their respective directories.
 
 Key manuscript-facing outputs include [Figure 6](outputs/figures/main/FIG6.pdf),
 [Figure S5](outputs/figures/supplementary/SFIG5.pdf),
 [Figure S13](outputs/figures/supplementary/SFIG13.pdf), and
-[Table S3](outputs/supplementary_tables/Table_S3_interaction_genes.tsv).
+[Table S3](outputs/supplementary_tables/Table_S3_interaction_genes.csv).
 
 [Supplementary Table S2](outputs/supplementary_tables/Supplementary_Table_2.csv)
 is a manually curated record of genotyping primers and expected products and
@@ -65,6 +69,20 @@ Rebuild Supplementary Table S3 and the Figure S13 page-9 GO summary with:
 Rscript scripts/tables/build_table_s3_interaction_genes.R
 Rscript scripts/data_processing/build_sfig13_go_annotation_summary.R
 ```
+
+Rebuild Supplementary Table S4 and the additional RNA-seq comparisons, after downloading the files described in
+[`data/external/`](data/external/), with:
+
+```bash
+Rscript scripts/rnaseq/rnaseq_existing_summary.R
+Rscript scripts/rnaseq/rnaseq_vora_sets.R
+Rscript scripts/rnaseq/rnaseq_heat_stress_dev.R
+Rscript scripts/tables/build_supp_table4.R
+```
+
+Their results are in [`outputs/rnaseq/`](outputs/rnaseq/). The submitted tables are combined in
+[`Supplementary_Tables1-4.xlsx`](outputs/supplementary_tables/Supplementary_Tables1-4.xlsx); Supplementary Table S1
+(strains) is manually curated. `Supplementary_Table_3.csv` and `Table_S3_interaction_genes.csv` are identical.
 
 Rebuild the processed WGS tables with:
 
@@ -85,16 +103,20 @@ Close a preserved debugging device manually with `dev.off()` when finished.
 
 ## Software requirements
 
-The figure scripts require R with Cairo PDF support. Figures 1–5 and S1–S12 use
+The figure scripts require R with Cairo PDF support. Figures 1–5, S1–S12, and S14 use
 base R graphics with `dplyr`, `brglm`, `png`, and `jpeg`. The RNA-seq figures
 additionally require `SummarizedExperiment`, `DESeq2`, `AnnotationDbi`,
-`org.Ce.eg.db`, `Matrix`, and `igraph`.
+`org.Ce.eg.db`, `Matrix`, and `igraph`. The additional RNA-seq comparisons and Table S4 also require
+`data.table`, `readxl`, `openxlsx`, and `clusterProfiler`.
 
 The WGS table builder uses base R only. The body-size environment and usage are
 documented in [`environments/worm_size_cellpose.yml`](environments/worm_size_cellpose.yml)
 and the [worm-size measurement documentation](docs/worm_size_measurement.md).
 
 ## Analysis conventions
+
+- Pairwise significance marks in thermotolerance panels come from a quasibinomial F test with the dispersion floored
+  at 1 (`p_binom_test()` in `scripts/common/plot_functions.R`).
 
 - Each row of `data/phenotypes/thermotolerance.csv` represents one assay plate.
   Records are retained when the recorded total is at least 15 and `note` is not

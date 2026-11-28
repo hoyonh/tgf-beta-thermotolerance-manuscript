@@ -1,5 +1,6 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genotype_labels.R")
 
 outdir <- normalizePath("outputs/figures/supplementary", mustWork = FALSE)
 cairo_pdf(file.path(outdir, "SFIG9.pdf"), width = 7.2, height = 1.7*3 + 0.2*3)
@@ -29,15 +30,15 @@ list_strains <- list( c("N2", "IW412", "DHL136", "skip", "legend", "skip", "diag
                       c("IW849", "DHL120", "skip", "skip", "legend", rep("skip", 2), "hold", "skip"),
                       c("IW959", "DHL105", "DHL104", "DHL106", "DHL110", "DHL115", "DHL116", "DHL107", "legend")
                       )
-list_titles <- list( c(expression("N2 wild type"~italic("")), expression("IW412"~italic("tax-2")), 
-                       expression("DHL136"~italic("daf-2"))),
+list_titles <- list( c(expression("N2 wild type"~italic("")), expression("IW412"~italic("tax-2(gk117937)")), 
+                       expression("DHL136"~italic("daf-2(e1370)"))),
                      
-                     c(expression("IW849"~italic("daf-7")), expression("DHL120"~italic("daf-7"))),
+                     c(expression("IW849"~italic("daf-7(ok3125)")), expression("DHL120"~italic("daf-7"))),
                      
-                     c(expression("IW959"~italic("dbl-1")), expression("DHL105"~italic("sma-2")),
-                       expression("DHL104"~italic("sma-3")), expression("DHL106"~italic("sma-4")),
-                       expression("DHL110"~italic("sma-6")), expression("DHL115"~italic("sma-6")),
-                       expression("DHL116"~italic("sma-6")), expression("DHL107"~italic("sma-9")))
+                     c(expression("IW959"~italic("dbl-1(nk3)")), expression("DHL105"~italic("sma-2(e502)")),
+                       expression("DHL104"~italic("sma-3(e491)")), expression("DHL106"~italic("sma-4(jj278)")),
+                       expression("DHL110"~italic("sma-6(wk7)")), expression("DHL115"~italic("sma-6")),
+                       expression("DHL116"~italic("sma-6")), expression("DHL107"~italic("sma-9(wk55)")))
                      )
 list_xlabs <- list( c(TRUE, rep(FALSE, 8)),
                     c(TRUE, rep(FALSE, 8)),
@@ -105,13 +106,13 @@ for (i in 1:length(titles)) {
                   cex_label = cex.text,
                   label_x_left = 0.52,
                   direction = "vertical")
-      text_ital(0.36, 0.9, txt = "daf-2(e1370)", cex = cex.text, adj = 1)
+      text_ital(0.36, 0.9, txt = "daf-2", cex = cex.text, adj = 1)
       
       par(new = TRUE)
       genotypes <- c("wild type", "daf-2(e1370)")
       data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "15°C")
       temp <- plot_thermo(dt = data, control = "genotype", trim = FALSE, legend_only = TRUE,
-                          legend_pos = "bottomright", inset = c(0, 0), legend_lty = 1,  
+                          legend_pos = "bottomright", inset = c(0, 0), legend_lty = 1, lookup = TRUE, datg = datg_v2, label_col = "label",
                           hours = c(2, 2.5, 3, 3.5))
       
     } else if (list_strains[[i]][j] == "hold") {

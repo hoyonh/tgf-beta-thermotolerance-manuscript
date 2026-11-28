@@ -1,0 +1,11 @@
+contrast,ID,setSize,NES,padj
+baseline,HSF-1-dependent heat-induced,677,-2.38,2.4e-39
+baseline,heat-induced HSF-1-independent,31,-1.26,0.16
+at_heat,HSF-1-dependent heat-induced,677,-2.38,5.8e-48
+at_heat,heat-induced HSF-1-independent,31,-0.95,0.55
+heat_N2,HSF-1-dependent heat-induced,677,2.31,1.3e-30
+heat_N2,heat-induced HSF-1-independent,31,1.52,0.033
+heat_sma9,HSF-1-dependent heat-induced,677,2.14,2e-24
+heat_sma9,heat-induced HSF-1-independent,31,1.43,0.059
+interaction,HSF-1-dependent heat-induced,677,-1.7,4.4e-11
+interaction,heat-induced HSF-1-independent,31,1.52,0.03

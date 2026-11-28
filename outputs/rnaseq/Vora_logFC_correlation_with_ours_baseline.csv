@@ -1,0 +1,7 @@
+vora_mutant,subset,n,spearman
+sma3,all genes,27758,0.113
+sma3,Vora FDR<0.05,1809,0.072
+sma3,Vora FDR<0.05 & ours padj<0.05,584,0.295
+sma9,all genes,27758,0.154
+sma9,Vora FDR<0.05,754,0.733
+sma9,Vora FDR<0.05 & ours padj<0.05,479,0.82

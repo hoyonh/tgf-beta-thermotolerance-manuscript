@@ -1,0 +1,9 @@
+set,SMA-3 direct targets (all; activated by SMA-3),SMA-9 direct targets activated by SMA-9,SMA-9 direct targets repressed by SMA-9,"SMA-3-exclusive, activated (Fig 3b)",Co-activated by SMA-3 and SMA-9 (Fig 3c),"Antagonistic: SMA-3 activates, SMA-9 represses (Fig 3d)","SMA-9-exclusive, activated (Fig 3e)","SMA-9-exclusive, repressed (Fig 3f)"
+SMA-3 direct targets (all; activated by SMA-3),1,0.11,0.01,0.65,0.31,0.04,0.01,0
+SMA-9 direct targets activated by SMA-9,0.11,1,0,0.01,0.2,0,0.73,0
+SMA-9 direct targets repressed by SMA-9,0.01,0,1,0,0,0.03,0,0.97
+"SMA-3-exclusive, activated (Fig 3b)",0.65,0.01,0,1,0,0,0.01,0
+Co-activated by SMA-3 and SMA-9 (Fig 3c),0.31,0.2,0,0,1,0,0,0
+"Antagonistic: SMA-3 activates, SMA-9 represses (Fig 3d)",0.04,0,0.03,0,0,1,0,0
+"SMA-9-exclusive, activated (Fig 3e)",0.01,0.73,0,0.01,0,0,1,0
+"SMA-9-exclusive, repressed (Fig 3f)",0,0,0.97,0,0,0,0,1

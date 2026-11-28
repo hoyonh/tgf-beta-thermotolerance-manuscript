@@ -1,5 +1,6 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genotype_labels.R")
 
 outdir <- normalizePath("outputs/figures/supplementary", mustWork = FALSE)
 
@@ -55,7 +56,7 @@ plotdim_combined(
   datz = daty3, dati = dati,
   cxdata100 = cxdata100,
   strain_name = FALSE, 
-  trim = TRUE,
+  trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label",
   cex_ind = 0.25,
   pch_ind = 16, alpha_ind = 0.35,        # NEW
   cex_mean = 1.4,                        # NEW
@@ -77,7 +78,7 @@ plotdim_combined(
   datz = daty3, dati = dati,
   cxdata100 = cxdata100,
   strain_name = FALSE, 
-  trim = TRUE,
+  trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label",
   cex_ind = 0.25,
   pch_ind = 16, alpha_ind = 0.35,        # NEW
   cex_mean = 1.4,                        # NEW
@@ -98,7 +99,7 @@ plotdim_combined(
   datz = daty3, dati = dati,
   cxdata100 = cxdata100,
   strain_name = FALSE, 
-  trim = TRUE,
+  trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label",
   cex_ind = 0.25,
   pch_ind = 16, alpha_ind = 0.35,        # NEW
   cex_mean = 1.4,                        # NEW
@@ -118,7 +119,7 @@ plotdim_combined(
   datz = daty3, dati = dati,
   cxdata100 = cxdata100,
   strain_name = FALSE, 
-  trim = TRUE,
+  trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label",
   cex_ind = 0.25,
   pch_ind = 16, alpha_ind = 0.35,        # NEW
   cex_mean = 1.4,                        # NEW
@@ -151,7 +152,7 @@ plotdim_combined(
   datz = daty3, dati = dati,
   cxdata100 = cxdata100,
   strain_name = FALSE, 
-  trim = TRUE,
+  trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label",
   cex_ind = 0.25,
   pch_ind = 16, alpha_ind = 0.35,        # NEW
   cex_mean = 1.4,                        # NEW
@@ -176,7 +177,7 @@ plotdim_combined(
   datz = daty3, dati = dati,
   cxdata100 = cxdata100,
   strain_name = FALSE, 
-  trim = TRUE,
+  trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label",
   cex_ind = 0.25,
   pch_ind = 16, alpha_ind = 0.35,        # NEW
   cex_mean = 1.4,                        # NEW
@@ -205,7 +206,7 @@ plotdim_combined(
   datz = daty4, dati = dati,
   cxdata100 = cxdata104,
   strain_name = FALSE, 
-  trim = TRUE,
+  trim = FALSE, datg = datg_v2, lookup = TRUE, label_col = "label",
   cex_ind = 0.50,
   pch_ind = 16, alpha_ind = 0.45,        # NEW
   cex_mean = 1.5,                        # NEW

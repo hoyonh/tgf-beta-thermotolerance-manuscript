@@ -1,5 +1,6 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genotype_labels.R")
 
 outdir <- normalizePath("outputs/figures/supplementary", mustWork = FALSE)
 #
@@ -158,7 +159,7 @@ strains <- c("N2", "DHL107")
 temp <- plot_thermo(dt = data, control = "strain", orderlabel = strains, trim = TRUE, hours = c(2, 2.5, 3, 3.5), 
                     colorset = c("gray50", "firebrick2"), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
                     jitter_by = "date_timelapse",
-                    show_legend = TRUE, legendlabel = c("WT", expression("sma-9")), inset = c(0, 0.03))
+                    show_legend = TRUE, legendlabel = c("WT", expression(italic("sma-9(wk55)"))), inset = c(0, 0.03))
 mtext(expression('Image-based scoring'), line = 0.7, side = 3, cex = cex.text) #, col = "green4")
 mtext(expression("(NGM thin lawn — Sync L1)"), line = 0, side = 3, cex = cex.text) #, col = "green4")
 
@@ -184,7 +185,7 @@ temp <- plot_thermo(dt = data, control = "strain", orderlabel = strains, trim = 
                     hours = 3, jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
                     jitter_by = "date_timelapse",
                     colorset = c("gray50", "firebrick2"), legend_pos = "topleft", 
-                    offset_range = 0.1, jitter_factor = 1, xlab = FALSE, legendlabel = c("WT", expression("sma-9")))
+                    offset_range = 0.1, jitter_factor = 1, xlab = FALSE, legendlabel = c("WT", expression(italic("sma-9"))))
 
 
 #####
@@ -341,7 +342,7 @@ strains <- c("N2", "DHL107")
 temp <- plot_thermo(dt = data, control = "strain", orderlabel = strains, trim = TRUE, colorset = c("gray50", "firebrick2"), 
                     hours = c(2, 2.5, 3, 3.5), jitter = TRUE, p_y = 105, p_show_ns = TRUE, limy = c(0, 107),
                     jitter_by = "date_timelapse",
-                    show_legend = TRUE, legendlabel = c("WT", expression("sma-9")), inset = c(0, -0.04))
+                    show_legend = TRUE, legendlabel = c("WT", expression(italic("sma-9"))), inset = c(0, -0.04))
 
 ####
 par(mar = c(1.0, 7.0, 2, 0.4)) #  c(bottom,left,top,right)
@@ -362,7 +363,7 @@ fig_label("C", cex = 1.5, font = 2)
 par(new = TRUE)
 genotypes <- c("wild type", "sma-9(wk55)")
 temp <- plot_thermo(dt = dat1, control = "genotype", hours = 3, legend_only = TRUE, legend_pos = "bottomright",
-                    orderlabel = genotypes, trim = TRUE, legend_ncol = 2, legend_lty = 1, 
+                    orderlabel = genotypes, trim = FALSE, lookup = TRUE, datg = datg_v2, label_col = "label", legend_ncol = 2, legend_lty = 1, 
                     inset = c(-0.10, -0.75))
 text(x = -0.66, y = -0.92, labels = "*", font = 1, cex = cex.text, xpd = NA)
 text(x = -0.65, y = -0.96, labels = "duration 4 °C storage not tracked for enriched plates", 

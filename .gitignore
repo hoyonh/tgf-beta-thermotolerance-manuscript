@@ -25,3 +25,13 @@ manuscript_drafts/
 # Python cache files
 __pycache__/
 *.py[cod]
+
+# Manuscript revision working files (drafts, reply letters, correspondence); never part of the release.
+revision/
+
+# Third-party supplementary files: download them as described in data/external/*/README.md.
+data/external/**/*.xlsx
+
+# PNG copy written by SFIG14.R, and the stand-alone copy of Supplementary Table 4 (included in Supplementary_Tables1-4.xlsx).
+outputs/figures/supplementary/SFIG14.png
+outputs/supplementary_tables/Supplementary_Table_4.xlsx

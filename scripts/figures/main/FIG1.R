@@ -257,7 +257,7 @@ data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C"
 temp <- plot_thermo(dt = data, control = "genotype", hours = c(2, 2.5, 3, 3.5), jitter = TRUE, 
                     orderlabel = genotypes, trim = FALSE, inset = c(0, -0.46), xlab = TRUE, ylab = FALSE,
                     p_y = 105, p_show_ns = TRUE, ypad = 15, limy = c(0, 107), show_legend = FALSE)
-title(main = expression(italic("dbl-1")), cex.main = 0.9, adj = 1, line = 0.4)
+title(main = expression(italic("dbl-1(nk3)")), cex.main = 0.9, adj = 1, line = 0.4)
 
 genotypes <- c("wild type", "sma-4(jj278)")
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C")

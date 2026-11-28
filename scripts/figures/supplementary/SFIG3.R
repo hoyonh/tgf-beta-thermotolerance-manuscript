@@ -1,5 +1,6 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genotype_labels.R")
 
 outdir <- normalizePath("outputs/figures/supplementary", mustWork = FALSE)
 cairo_pdf(file.path(outdir, "SFIG3.pdf"), width = 7.2, height = 1.8*3+0.3) # 10 x 7.5 for slides
@@ -147,7 +148,7 @@ genotypes <- c("wild type", "lin-31(gk569)",
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C")
 temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, legend_only = TRUE, 
                     legend_pos = "bottomright", xpd = NA,
-                    lookup = TRUE, datg = datg, legend_ncol = 3, trim = FALSE, legend_lty = 1)
+                    lookup = TRUE, datg = datg_v2, label_col = "label", legend_ncol = 3, trim = FALSE, legend_lty = 1)
 
 
 dev.off()

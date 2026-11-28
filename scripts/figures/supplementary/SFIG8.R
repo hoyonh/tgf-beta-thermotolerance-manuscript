@@ -1,5 +1,6 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genotype_labels.R")
 
 outdir <- normalizePath("outputs/figures/supplementary", mustWork = FALSE)
 cairo_pdf(file.path(outdir, "SFIG8.pdf"), width = 7.2, height = 0.4 + 1.8 * 2 + 1.7)
@@ -62,7 +63,7 @@ genotypes <- c("wild type", "tax-2(gk117937)", "tax-2(gk117937); sma-9(wk55)",
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "20°C")
 temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, legend_only = TRUE, 
                     legend_pos = "bottomright", inset = c(0, -0.1),
-                    lookup = TRUE, datg = datg, legend_ncol = 1, trim = TRUE, legend_lty = 1)
+                    lookup = FALSE, legend_ncol = 1, trim = FALSE, legend_lty = 1)
 
 #####
 
@@ -123,6 +124,6 @@ genotypes <- c("wild type", "daf-2(e1370)", "daf-2(e1370); dbl-1(nk3)", "daf-2(e
 data <- select_set_unified(datv = datk3, genotype = genotypes, culture = "15°C")
 temp <- plot_thermo(dt = data, control = "genotype", orderlabel = genotypes, legend_only = TRUE, 
                     legend_pos = "topright",
-                    lookup = TRUE, datg = datg, legend_ncol = 1, trim = TRUE, legend_lty = 1)
+                    lookup = FALSE, legend_ncol = 1, trim = FALSE, legend_lty = 1)
 
 dev.off()

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use these data or analysis scripts, please cite this repository and the associated manuscript."
-title: "Branch-specific and context-dependent effects of TGF-beta signaling on acute thermotolerance in Caenorhabditis elegans: data and analysis code"
+title: "Branch-specific effects of TGF-beta signaling on acute thermotolerance across genetic and environmental contexts in Caenorhabditis elegans: data and analysis code"
 type: software
 authors:
   - family-names: Hwang

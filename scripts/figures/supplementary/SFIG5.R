@@ -1,5 +1,6 @@
 source("scripts/common/plot_functions.R")
 source("scripts/common/load_phenotype_data.R")
+source("scripts/common/genotype_labels.R")
 source("scripts/common/genome_figure_maker.R")
 
 annotation_path <- file.path(
@@ -107,7 +108,7 @@ text_ital(x = 0.34, y = 0.76, txt = "sma-6;\nrbm-17", adj = 1, cex = cex.text)
 segments(x0 = 0.35, y0 = 0.45, x1 = 0.35, y1 = 0.01, lty = 1)
 segments(x0 = 0.35, y0 = 0.45, x1 = 0.37, y1 = 0.45, lty = 1)
 segments(x0 = 0.35, y0 = 0.01, x1 = 0.37, y1 = 0.01, lty = 1)
-text_ital(x = 0.34, y = 0.22, txt = "rbm-17", adj = 1, cex = cex.text)
+text_ital(x = 0.34, y = 0.22, txt = "rbm-17\n(ldh101)", adj = 1, cex = cex.text)
 
 fig_label("A", font = 2, cex = 1.5)
 
@@ -180,7 +181,7 @@ text(x = 0.64, y = 0.5, labels = "WGS", adj = 0, cex = cex.text)
 segments(x0 = 0.35, y0 = 0.94, x1 = 0.35, y1 = 0.06, lty = 1)
 segments(x0 = 0.35, y0 = 0.94, x1 = 0.37, y1 = 0.94, lty = 1)
 segments(x0 = 0.35, y0 = 0.06, x1 = 0.37, y1 = 0.06, lty = 1)
-text_ital(x = 0.34, y = 0.50, txt = "dpy-18", adj = 1, cex = cex.text)
+text_ital(x = 0.34, y = 0.50, txt = "dpy-18\n(ldh102)", adj = 1, cex = cex.text)
 
 fig_label("B", font = 2, cex = 1.5)
 
@@ -288,7 +289,7 @@ text_ital(x = 0.34, y = 0.80, txt = "zip-3;\nsma-2", adj = 1, cex = cex.text)
 segments(x0 = 0.35, y0 = 0.64, x1 = 0.35, y1 = 0.16, lty = 1)
 segments(x0 = 0.35, y0 = 0.64, x1 = 0.37, y1 = 0.64, lty = 1)
 segments(x0 = 0.35, y0 = 0.16, x1 = 0.37, y1 = 0.16, lty = 1)
-text_ital(x = 0.34, y = 0.40, txt = "zip-3", adj = 1, cex = cex.text)
+text_ital(x = 0.34, y = 0.40, txt = "zip-3\n(ldh103)", adj = 1, cex = cex.text)
 
 fig_label("C", font = 2, cex = 1.5)
 
@@ -371,7 +372,7 @@ draw_arrows(nodes,
             gap   = -0.02,
             cex_label = cex.text)
 
-text_ital(x = 0.2, y = 0.3, txt = "sma-4", adj = 0.5, cex = cex.text)
+text_ital(x = 0.2, y = 0.3, txt = "sma-4(jj278)", adj = 0.5, cex = cex.text)
 text_ital(x = 0.77, y = 0.6, txt = "rbm-17", adj = 0, cex = cex.text)
 text_ital(x = 0.77, y = 0.4, txt = "sma-4;\nrbm-17", adj = 0, cex = cex.text)
 
@@ -463,7 +464,7 @@ draw_arrows(nodes,
             gap   = -0.02,
             cex_label = cex.text)
 
-text_ital(x = 0.2, y = 0.3, txt = "sma-6", adj = 0.5, cex = cex.text)
+text_ital(x = 0.2, y = 0.3, txt = "sma-6(wk7)", adj = 0.5, cex = cex.text)
 text_ital(x = 0.77, y = 0.6, txt = "rbm-17", adj = 0, cex = cex.text)
 text_ital(x = 0.77, y = 0.4, txt = "sma-6;\nrbm-17", adj = 0, cex = cex.text)
 
@@ -555,7 +556,7 @@ draw_arrows(nodes,
             gap   = -0.02,
             cex_label = cex.text)
 
-text_ital(x = 0.2, y = 0.3, txt = "sma-9", adj = 0.5, cex = cex.text)
+text_ital(x = 0.2, y = 0.3, txt = "sma-9(wk55)", adj = 0.5, cex = cex.text)
 text_ital(x = 0.77, y = 0.6, txt = "rbm-17", adj = 0, cex = cex.text)
 text_ital(x = 0.77, y = 0.4, txt = "rbm-17;\nsma-9", adj = 0, cex = cex.text)
 
