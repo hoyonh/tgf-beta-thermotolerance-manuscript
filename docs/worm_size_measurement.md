@@ -107,7 +107,7 @@ values in the source-data table and the saved overlays are the record of the
 measurements used in the study.
 
 The repository does not contain the original microscopy images or overlays; these
-are to be archived separately in Zenodo. The downstream statistical and
+are archived in Zenodo (https://doi.org/10.5281/zenodo.24642466). The downstream statistical and
 figure-generation analyses use the reviewed measurements in the analysis-ready
 phenotype table.
 

@@ -9,6 +9,11 @@ authors:
   - family-names: Lee
     given-names: Daehan
     affiliation: "Department of Biological Sciences, Sungkyunkwan University"
+version: "1.0.0"
+doi: "10.5281/zenodo.24642466"
+license:
+  - MIT
+  - CC-BY-4.0
 repository-code: "https://github.com/hoyonh/tgf-beta-thermotolerance-manuscript"
 keywords:
   - Caenorhabditis elegans

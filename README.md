@@ -155,3 +155,12 @@ upstream DESeq2 fitting workflow.
 Whole-genome sequencing reads are available under NCBI BioProject
 `PRJNA1496814`. Raw RNA-seq data are available from GEO under accession
 `GSE338100`.
+
+## Archive, license and citation
+
+Version 1.0.0 of this repository, together with the original L4 body-size images and segmentation overlays, is archived in
+Zenodo: https://doi.org/10.5281/zenodo.24642466
+
+Code is licensed under the MIT License ([LICENSE](LICENSE)); data, results, figures and documentation under CC BY 4.0,
+with the exceptions listed in [DATA_LICENSE.md](DATA_LICENSE.md). Citation metadata are in [CITATION.cff](CITATION.cff).
+The interactive thermotolerance viewer is archived separately: https://doi.org/10.5281/zenodo.24640613
